@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T13:45:22.764Z",
-  "sessionDate": "2026-11-29",
+  "generatedAt": "2026-11-29T19:35:13.534Z",
+  "sessionDate": "2026-11-30",
   "status": "ready",
-  "scanGeneratedAt": "2026-11-28T19:17:19.202Z",
+  "scanGeneratedAt": "2026-11-29T19:35:00.984Z",
   "gate": "CAUTION",
   "breadthScore": 48,
   "verdict": "Watch only. Wait for broader confirmation.",
@@ -197,6 +197,11 @@
   ],
   "observations": [
     {
+      "symbol": "AAREYDRUGS",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
       "symbol": "AARTIPHARM",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
@@ -230,124 +235,18 @@
       "symbol": "AETHER",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
-    },
-    {
-      "symbol": "AFFLE",
-      "previousState": "Watch",
-      "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-11-28",
+  "previousSession": "2026-11-29",
   "intelligenceGeneratedAt": "2026-11-29T13:38:51.710Z",
-  "commentary": "With the Nifty facing rejection at the 26,000 threshold and breadth weakening to 48, Stan Weinstein's stage discipline mandates caution: broader index distribution historically pulls down three out of four equities. However, noticeable internal resilience in capital goods and midcaps signals selective institutional rotation. Following William O'Neil's market direction rule, new buying should be highly selective and paced via progressive exposure ahead of the upcoming GDP print and RBI policy meeting. As Jesse Livermore preached, trade only the confirmed market leaders demonstrating tight base structures and accelerating fundamentals, while cutting losses ruthlessly if key pivot lows fail.",
-  "commentaryStatus": "available",
+  "commentary": null,
+  "commentaryStatus": "unavailable",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
-  "model": "gemini-3.8-flash",
-  "analysis": {
-    "analyst": "SEPA / CANSLIM / Stage Analysis",
-    "bySymbol": {
-      "AAREYDRUGS": {
-        "stage": "Stage 1 base",
-        "technical": "Price trades above the 21-EMA, 50-DMA, and 200-DMA within a multi-month base. However, Friday's probe above the 117.02 pivot closed back below it, triggering Livermore's false-breakout danger signal and confirming overhead supply.",
-        "epsGrowth": [
-          "Q2 FY27 +19%",
-          "Q1 FY27 -25%",
-          "Q4 FY26 +232%"
-        ],
-        "revenueGrowth": "+5%",
-        "earningsTrend": "Decelerating",
-        "growthQualified": "No",
-        "fundamental": "Operating margins remain volatile, and multi-year ROE sits below 5%. Top-line growth of 5% fails O'Neil's 15% threshold. While debt is modest, weak interest coverage and dividend omission limit CANSLIM quality.",
-        "verdict": "Watch",
-        "risk": "A breakdown below 106.26 invalidates the double bottom structure, requiring immediate risk cut."
-      },
-      "AARTIPHARM": {
-        "stage": "Stage 2 advancing",
-        "technical": "Maintains constructive Stage 2 alignment above rising 21-day, 50-day, and 200-day moving averages with RSI 68. The double-bottom neckline at 1,048.30 is approaching, but breakout volume confirmation is still pending.",
-        "epsGrowth": [
-          "Q2 FY27 -6%",
-          "Q1 FY27 +12%",
-          "Q4 FY26 -14%"
-        ],
-        "revenueGrowth": "+14%",
-        "earningsTrend": "Negative",
-        "growthQualified": "No",
-        "fundamental": "CDMO expansion and xanthine capacity ramp supported 14% sales growth, but Q2 net profit fell 6% YoY due to elevated operating costs. ROCE of ~11% and negative quarterly EPS growth cap fundamental readiness.",
-        "verdict": "Watch",
-        "risk": "A close below 979.65 breaches prior swing lows, invalidating the base and triggering defensive stop discipline."
-      },
-      "ABCAPITAL": {
-        "stage": "Stage 2 advancing",
-        "technical": "Textbook Stage 2 advancing trend above rising short- and long-term moving averages. The breakout through 427.88 is validated by a 1.82x volume surge and positive MACD, reflecting genuine institutional demand and benchmark decoupling.",
-        "epsGrowth": [
-          "Q2 FY27 +32%",
-          "Q1 FY27 +39%",
-          "Q4 FY26 +30%"
-        ],
-        "revenueGrowth": "+32%",
-        "earningsTrend": "Steady",
-        "growthQualified": "Yes",
-        "fundamental": "Superb CANSLIM fundamental profile with EPS growth exceeding 30% for three consecutive quarters and revenue up 32% YoY. Financing margins hold steady at 13%, backed by clean promoter holding and zero share pledging.",
-        "verdict": "Leading",
-        "risk": "A breach below 405.96 compromises the pivot floor, requiring immediate stop-loss execution."
-      },
-      "ABDL": {
-        "stage": "Stage 2 advancing",
-        "technical": "Constructive Stage 2 posture above key moving averages with a three-day consecutive higher-high sequence off the 21-EMA support. The double-bottom neckline at 855.55 is tested, though breakout volume conviction is absent.",
-        "epsGrowth": [
-          "Q2 FY27 +10%",
-          "Q1 FY27 -20%",
-          "Q4 FY26 +15%"
-        ],
-        "revenueGrowth": "+16%",
-        "earningsTrend": "Decelerating",
-        "growthQualified": "No",
-        "fundamental": "Sales grew 16% YoY driven by premium whisky portfolios, but net profit margins hover near 3% and Q1 earnings experienced a 20% contraction. Moderate leverage and thin profitability prevent a confirmed leadership rating.",
-        "verdict": "Watch",
-        "risk": "Failure below 796.83 breaches the moving average support zone, demanding immediate capital preservation."
-      },
-      "ACE": {
-        "stage": "Stage 2 advancing",
-        "technical": "Prime SEPA breakout clearing a 20-day base to fresh 52-week highs on 1.92x average volume. Demonstrates elite relative strength in a leading sector (capital goods) while fulfilling Minervini's 8-point trend template criteria.",
-        "epsGrowth": [
-          "Q2 FY27 +82%",
-          "Q1 FY27 +22%",
-          "Q4 FY26 -6%"
-        ],
-        "revenueGrowth": "+19%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Partial",
-        "fundamental": "Impressive operational leverage delivered an 82% EPS surge on 19% top-line growth in Q2. Normalized EBITDA margins expanded to ~19% with robust ROCE above 20% and minimal leverage, satisfying institutional growth parameters.",
-        "verdict": "Leading",
-        "risk": "A decline below 1,215.50 violates the breakout launchpad, triggering an automatic risk exit."
-      },
-      "ACMESOLAR": {
-        "stage": "Stage 2 advancing",
-        "technical": "Powerful Stage 2 uptrend pressing against 477.38 pivot highs on heavy volume (3.01x average) and RSI 71. Clean consolidation within 1.5% of the pivot exhibits Darvas-style box absorption ahead of an impending breakout.",
-        "epsGrowth": [
-          "Q2 FY27 +111%",
-          "Q1 FY27 +50%",
-          "Q4 FY26 +5%"
-        ],
-        "revenueGrowth": "+90%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Exceptional CANSLIM acceleration with Q2 EPS vaulting 111% and revenues leaping 90% YoY on rapid operational capacity and storage additions. High capex intensity is offset by strong cash generation and expanding EBITDA.",
-        "verdict": "Leading",
-        "risk": "A drop below 453.71 invalidates the pre-breakout handle, mandating strict stop discipline."
-      }
-    }
-  },
   "history": [
-    {
-      "sessionDate": "2026-11-23",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-11-24",
       "gate": "WEAK",
@@ -375,6 +274,11 @@
     },
     {
       "sessionDate": "2026-11-29",
+      "gate": "CAUTION",
+      "verdict": "Watch only. Wait for broader confirmation."
+    },
+    {
+      "sessionDate": "2026-11-30",
       "gate": "CAUTION",
       "verdict": "Watch only. Wait for broader confirmation."
     }
