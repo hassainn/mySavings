@@ -1,54 +1,53 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-11-30T13:40:58.717Z",
+  "generatedAt": "2026-12-01T21:04:51.167Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Uptrend",
-    "changePct": -1.07,
-    "close": 25607,
-    "asOf": "2026-11-27",
+    "changePct": 2.12,
+    "close": 26151,
+    "asOf": "2026-11-30",
     "headline": "Indian market is advancing today.",
     "reasons": [
       {
         "tag": "Index",
-        "text": "Nifty 50 closed -1.07% at 25,607, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
+        "text": "Nifty 50 closed +2.12% at 26,151, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
       },
       {
         "tag": "Trend",
-        "text": "The index is up 0.4% over the last five sessions — uptrend structure intact."
+        "text": "The index is up 1.4% over the last five sessions — uptrend structure intact."
       },
       {
         "tag": "Breadth",
-        "text": "Market breadth is mixed — 56.9% of scanned NSE stocks advancing, 43.1% above their 50-DMA."
+        "text": "Market breadth is mixed — 57.2% of scanned NSE stocks advancing, 45.6% above their 50-DMA."
       },
       {
         "tag": "Macro/flows",
-        "text": "Confirms decisive index reclaim above 26,000 resistance, expanding risk appetite for high-beta swing breakouts across large-cap and midcap bases."
+        "text": "Index pullback creates an orderly test of the 25,750-25,800 breakout support, offering lower-risk entry points on leading sector bases."
       },
       {
-        "tag": "Order win",
-        "text": "Catalyzes high-volume continuation across aerospace and defence counters attempting multi-week cup-and-handle and ascending base breakouts."
+        "tag": "Macro/flows",
+        "text": "Persistent institutional cash absorption curtails swing pullback depth, validating dip-buying strategies on pullback-to-moving-average setups."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Bullish",
-  "marketSummary": "Indian equity benchmarks recorded a massive recovery on Monday, November 30, 2026, with the Nifty 50 surging 543.35 points (+2.12%) to close above 26,150.55 and the Sensex rallying 1,682 points to top 85,020, sealing their best monthly gain since late 2020. The advance was spearheaded by heavy buying across banking, industrials, power, and defence, underpinned by an uninterrupted 13-session foreign institutional investor (FII) net cash buying streak and strengthening domestic macro parameters. Market breadth expanded decisively as midcap and smallcap indices added up to 1.8%, providing a broad-based structural backdrop for high-tight flags and multi-week base breakouts.",
-  "dailyFocus": "Multi-week consolidation breakouts across defence electronics, heavy electricals, and capital goods backed by expanding FII cash flows and multi-year sovereign procurement visibility.",
+  "marketMood": "Cautious Consolidation",
+  "marketSummary": "Following November's explosive 13.4% monthly advance, Indian equities encountered healthy profit booking on December 1, 2026. The Nifty 50 retreated 257.30 points (-0.98%) to close at 25,893.25, while the BSE Sensex shed 537.94 points (-0.63%) to 84,483.08. Profit-taking was front-loaded in rate-sensitive spaces like Auto (-1.96%) and Realty (-1.60%) ahead of the Reserve Bank of India MPC interest rate decision on December 4. Institutional dynamics remain supportive underneath the surface: Foreign Institutional Investors extended their buying streak to 21 consecutive trading sessions with net cash purchases of ₹604.06 crore, providing structural liquidity support to base breakouts in industrial, capital goods, and defence leaders.",
+  "dailyFocus": "Track swing setups in Defence and Power Transmission leaders (HAL, BEL, CGPOWER) displaying strong relative strength during benchmark pullbacks; protect capital in Auto and Realty names showing post-festive supply overhang ahead of the December 4 RBI policy decision.",
   "sectors": [
     {
-      "name": "Defence & Aerospace",
+      "name": "Aerospace & Defence",
       "momentum": "Leading",
-      "score": 92,
-      "reason": "Fresh procurement pipelines totaling Rs 3.7 lakh crore moving into award phase alongside consistent execution beats and order inflows across major DPSUs.",
+      "score": 88,
+      "reason": "Defence counters showed pronounced relative strength against market weakness, with HAL touching new 52-week highs and BEL resisting broader selloffs on sovereign capex visibility.",
       "catalysts": [
-        "Rs 3.7 lakh crore MoD project pipeline advancing to contract status",
-        "Deliveries and engine visibility improving for Tejas Mk1A and QRSAM systems"
+        "Defence Acquisition Council pipeline approvals",
+        "Strong Q2 revenue expansion and sustained domestic order execution"
       ],
       "risks": [
-        "Component delivery lag from global suppliers like GE",
-        "Valuation multiples sitting near upper historical bands"
+        "Supply chain lead times for aircraft engines and electronic subsystems"
       ],
       "relatedStocks": [
         "HAL",
@@ -58,59 +57,77 @@
       ]
     },
     {
-      "name": "Power & Electrical Equipment",
-      "momentum": "Improving",
-      "score": 86,
-      "reason": "Strong capital expenditure commitments, national grid expansion tenders, and high quarterly order intake in transmission systems and transformers.",
+      "name": "Capital Goods & Power Equipment",
+      "momentum": "Leading",
+      "score": 82,
+      "reason": "Industrial capex and power grid transmission equipment demand remain robust, supported by capacity expansion filings and upbeat institutional analyst initiations.",
       "catalysts": [
-        "Power Grid Rs 45,000 crore FY27 fundraising and $600M external term loan",
-        "Sustained 25-30% YoY revenue and order growth in switchgear and power automation"
+        "Large grid investments in 765kV/1,150kV corridors",
+        "Industrial decarbonisation and captive power capex"
       ],
       "risks": [
-        "Commodity price volatility affecting input margins",
-        "Delays in transmission line right-of-way approvals"
+        "Raw material price volatility in specialized copper and electrical steel"
       ],
       "relatedStocks": [
-        "POWERGRID",
         "CGPOWER",
-        "BHEL"
+        "BHEL",
+        "SIEMENS",
+        "ABB"
       ]
     },
     {
-      "name": "Banking & Financial Services",
-      "momentum": "Leading",
-      "score": 84,
-      "reason": "Blue-chip private and PSU banks spearheading index gains with multi-week range breakouts supported by aggressive FII institutional allocations.",
+      "name": "Private & PSU Banking",
+      "momentum": "Improving",
+      "score": 74,
+      "reason": "Bank Nifty is consolidating constructive cup-and-handle patterns after surging 2.77% on November 30, though momentum paused temporarily ahead of the RBI MPC policy stance.",
       "catalysts": [
-        "Continuous institutional cash inflows",
-        "Favourable asset quality and credit growth momentum"
+        "FII cash buying consistency across largecap private lenders",
+        "Resilient credit growth and stable asset quality"
       ],
       "risks": [
-        "Upcoming RBI monetary policy review on interest rates",
-        "Sticky core inflation prints"
+        "Hawkish commentary or liquidity tightening by the RBI on December 4"
       ],
       "relatedStocks": [
-        "HDFCBANK",
         "ICICIBANK",
+        "KOTAKBANK",
+        "AXISBANK",
         "SBIN"
       ]
     },
     {
-      "name": "Retail & Consumer Discretionary",
+      "name": "Consumer Retail",
       "momentum": "Mixed",
-      "score": 68,
-      "reason": "Selective large-cap retailers stabilizing at key multi-month moving average supports following robust quarterly revenue expansion despite broader consumption divergence.",
+      "score": 65,
+      "reason": "Retail leadership remains bifurcated; premium fashion and multi-format retail operators maintain tight consolidation bases while mass consumption navigates inflation headwinds.",
       "catalysts": [
-        "Store expansion milestones and footprint scaling in value fashion",
-        "Operating margin expansion in modern format retail"
+        "Intense institutional engagement roadshows and wedding-season demand",
+        "Aggressive store footprint expansions across Tier-2/3 cities"
       ],
       "risks": [
-        "High earnings multiples demanding flawless quarter-on-quarter execution",
-        "Corporate governance overhead and parent-group friction"
+        "Moderation in same-store sales growth post-festive peak"
       ],
       "relatedStocks": [
         "TRENT",
-        "TITAN"
+        "DMART",
+        "ABFRL"
+      ]
+    },
+    {
+      "name": "Automobiles",
+      "momentum": "Weakening",
+      "score": 48,
+      "reason": "The Nifty Auto index dropped 1.96% as November wholesale dispatches confirmed a sharp post-festive month-on-month deceleration despite annual volume gains.",
+      "catalysts": [
+        "Strong domestic SUV demand share and steady export volumes"
+      ],
+      "risks": [
+        "Post-Diwali dealer inventory adjustments and discounting pressures"
+      ],
+      "relatedStocks": [
+        "TATAMOTORS",
+        "MARUTI",
+        "M&M",
+        "BAJAJ-AUTO"
       ]
     }
   ],
@@ -118,144 +135,144 @@
     {
       "category": "market",
       "symbol": "NIFTY",
-      "headline": "Nifty Surges Past 26,150 on Cyber Monday as FIIs Extend 13-Day Buying Streak",
-      "summary": "The Nifty 50 surged 543.35 points (2.12%) to settle at 26,150.55 on November 30, 2026, marking an 11-month high and capping a 14% monthly gain. Gains were driven by FII net buying of Rs 1,634 crore on November 27, marking 13 consecutive sessions of foreign institutional accumulation.",
-      "sentiment": "Positive",
+      "headline": "Nifty drops below 25,900 as market digests November rally ahead of RBI MPC decision",
+      "summary": "The Nifty 50 slipped 257.30 points (-0.98%) to close at 25,893.25 on December 1, 2026, as domestic equities engaged in post-rally profit-taking following November's 13.4% surge. De-risking gathered pace across rate-sensitives ahead of the RBI policy outcome scheduled for December 4, 2026.",
+      "sentiment": "Neutral",
       "importance": "High",
       "catalystType": "Macro/flows",
-      "timeHorizon": "Today",
-      "impact": "Confirms decisive index reclaim above 26,000 resistance, expanding risk appetite for high-beta swing breakouts across large-cap and midcap bases.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-11-30T11:58:27Z"
-    },
-    {
-      "category": "sector",
-      "symbol": "BEL",
-      "headline": "India Advances Rs 3.7 Lakh Crore Defence Procurement Pipeline Toward Contract Award",
-      "summary": "A government procurement pipeline of defence contracts estimated at Rs 3.7 lakh crore has cleared early approvals and is advancing toward formal award, boosting outlooks for prime integrators Bharat Electronics, HAL, and Solar Industries.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
       "timeHorizon": "This week",
-      "impact": "Catalyzes high-volume continuation across aerospace and defence counters attempting multi-week cup-and-handle and ascending base breakouts.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-11-30T08:00:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "POWERGRID",
-      "headline": "Power Grid Board Meets to Consider Rs 45,000 Crore Borrowing and $600M Loan",
-      "summary": "Power Grid Corporation of India scheduled a board meeting on November 30, 2026, to approve borrowing up to Rs 45,000 crore for FY27 via domestic bonds and an unsecured term loan facility of up to $600 million from Export Development Canada.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Corporate action",
-      "timeHorizon": "Today",
-      "impact": "Outlines capital commitment for long-term transmission capex, underpinning support at intermediate base pivots for swing accumulators.",
-      "sourceName": "NDTV Profit",
-      "sourceUrl": "https://www.ndtvprofit.com",
-      "publishedAt": "2026-11-26T17:24:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "BEL",
-      "headline": "Bharat Electronics Secures Additional Defence Orders Worth Rs 619 Crore",
-      "summary": "Navratna PSU Bharat Electronics Limited announced the receipt of additional orders worth Rs 619 crore for drones, communication systems, electro-optics, laser range finders, and equipment upgrades, expanding its order backlog past Rs 68,700 crore.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "Provides consistent contract inflow confirmation, offering fundamental support as the stock consolidates near previous swing highs.",
-      "sourceName": "Bharat Electronics Limited",
-      "sourceUrl": "https://bel-india.in",
-      "publishedAt": "2026-11-16T10:00:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "HAL",
-      "headline": "HAL Gains Delivery Clarity as Brokerages Reiterate Bullish Targets Up to Rs 5,943",
-      "summary": "Hindustan Aeronautics reported Q2 revenue up 14.9% YoY with an order pipeline exceeding Rs 1 lakh crore over two years. Brokerages Prabhudas Lilladher and ICICI Securities raised/reiterated targets up to Rs 5,943 as GE F404 engine supplies resume for LCA Tejas Mk1A.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Rating change",
-      "timeHorizon": "This week",
-      "impact": "Clears execution overhang on aircraft deliveries, strengthening technical setups forming flag consolidations near the 50-day moving average.",
-      "sourceName": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com",
-      "publishedAt": "2026-11-16T07:48:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard Bags Rs 498.58 Crore Naval Refit Contract for INS Betwa",
-      "summary": "Cochin Shipyard signed a Rs 498.58 crore contract with the Ministry of Defence for the normal refit and re-powering of Indian Navy frigate INS Betwa, scheduled over a two-year execution window alongside progress on offshore wind CSOVs.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "Enhances naval repair revenue visibility, aiding price stabilization at major base support levels after recent sector profit booking.",
-      "sourceName": "Cochin Shipyard Limited",
-      "sourceUrl": "https://cochinshipyard.in",
-      "publishedAt": "2026-11-11T13:37:27Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "CGPOWER",
-      "headline": "CG Power Demonstrates 85% Order Inflow Surge to Rs 78 Billion; Target Upped to Rs 1,140",
-      "summary": "Motilal Oswal reaffirmed a Buy rating on CG Power with a target of Rs 1,140, citing Q2 order inflows surging 85% YoY to Rs 78 billion and a consolidated backlog of Rs 236 billion driven by robust power systems demand and semiconductor OSAT progress.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Rating change",
-      "timeHorizon": "Watch",
-      "impact": "Substantiates growth durability across industrial and T&D segments, keeping the stock in play for an inverted head-and-shoulders reversal setup.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-11-02T09:13:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "TRENT",
-      "headline": "Trent Sustains 23% Top-Line Growth as Zudio Crosses 1,000-Store Landmark",
-      "summary": "Trent posted standalone Q2 revenue growth of 23% YoY to Rs 5,788 crore and an EBITDA margin jump to 11.6%, supported by the milestone opening of its 1,000th Zudio store, calming concerns over retail footfalls and corporate restructuring.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Earnings",
-      "timeHorizon": "Watch",
-      "impact": "Supports price floor near the Rs 3,250 horizontal base, providing swing trade candidates with clearly defined risk levels.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-10-30T06:00:00Z"
+      "impact": "Index pullback creates an orderly test of the 25,750-25,800 breakout support, offering lower-risk entry points on leading sector bases.",
+      "sourceName": "The Times of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/markets/stock-market-today-live-updates-sensex-nifty-december-1-2026/liveblog/115852445.cms",
+      "publishedAt": "2026-12-01T16:52:30+05:30"
     },
     {
       "category": "market",
       "symbol": "NIFTY",
-      "headline": "Q2 India GDP Outperformance Sets Stage for RBI December Policy Meet",
-      "summary": "India's economic growth momentum and gross fixed capital formation trends for Q2 FY27 have heightened Street focus ahead of the upcoming Reserve Bank of India monetary policy committee review scheduled for early December.",
+      "headline": "FII cash buying streak stretches to 21 sessions with ₹604 crore net inflow on December 1",
+      "summary": "Foreign Institutional Investors continued their uninterrupted net buying streak for the 21st consecutive trading session, pumping net ₹604.06 crore into Indian cash equities on December 1 after injecting ₹6,305.37 crore on November 30, while DIIs booked mild profits of ₹119.36 crore.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "This week",
+      "impact": "Persistent institutional cash absorption curtails swing pullback depth, validating dip-buying strategies on pullback-to-moving-average setups.",
+      "sourceName": "Ventura Securities",
+      "sourceUrl": "https://www.venturasecurities.com/blog/fii-dii-data-fiis-buy-%E2%82%B96305-crore-diis-sell-%E2%82%B92305-crore/",
+      "publishedAt": "2026-12-01T14:00:00+05:30"
+    },
+    {
+      "category": "stock",
+      "symbol": "COCHINSHIP",
+      "headline": "Cochin Shipyard completes 23% Conoship acquisition and incorporates green propulsion JV with HBL",
+      "summary": "Cochin Shipyard Limited finalized the acquisition of a 23% equity stake in Dutch ship designer Conoship International Holding B.V. and established a joint venture with HBL Engineering to commercialize electric marine propulsion systems and battery storage technologies.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Corporate action",
+      "timeHorizon": "This week",
+      "impact": "Strategic European design footprint and green shipping tech diversify revenue base, establishing structural support across its multi-week base.",
+      "sourceName": "Maritime Gateway",
+      "sourceUrl": "https://www.maritimegateway.com/cochin-shipyard-completes-23-conoship-acquisition-and-advances-marine-electrification-with-hbl/",
+      "publishedAt": "2026-12-01T06:19:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "CGPOWER",
+      "headline": "Citi maintains Buy on CG Power with ₹1,100 target following capacity ramp and power equipment upcycle",
+      "summary": "Citi reiterated its Buy recommendation on CG Power & Industrial Solutions with a price target of ₹1,100, citing structural multi-year visibility in domestic and export transmission equipment, high-voltage switchgear capex of ₹392.93 crore, and resilient operating margins of 14-15%.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Rating change",
+      "timeHorizon": "Today",
+      "impact": "Strong institutional conviction cushions the stock near ₹800 support, supporting potential base-retest bounce setups.",
+      "sourceName": "CNBC-TV18",
+      "sourceUrl": "https://www.tradingview.com/news/infinancials:f1e8fe376094b:0-cg-power-shares-rise-as-citi-sees-37-upside-here-s-what-s-driving-the-bullish-call/",
+      "publishedAt": "2026-11-30T23:39:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HAL",
+      "headline": "HAL surges to fresh 52-week high of ₹5,285 on defence procurement push and key management extension",
+      "summary": "Hindustan Aeronautics Limited touched a fresh 52-week peak of ₹5,285 on November 30 to December 1, buoyed by multi-year procurement pipelines for fighter jets and an exchange filing confirming CMD Kota Ravi assumed additional charge as Director (Engineering, R&D) effective December 1, 2026.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "Stock confirms high-volume stage-1 continuation breakout into all-time high territory, invalidating prior overhead resistance.",
+      "sourceName": "India Infoline",
+      "sourceUrl": "https://www.indiainfoline.com/news/defence-stocks-rally-hal-bdl-paras-defence-astra-microwave-shares-surge-up-to-7-what-is-driving-the-gains",
+      "publishedAt": "2026-11-30T12:11:00+05:30"
+    },
+    {
+      "category": "sector",
+      "symbol": "TATAMOTORS",
+      "headline": "Nifty Auto falls 1.96% despite 5% Tata Motors dispatches growth as Maruti leads November SUV volumes",
+      "summary": "Nifty Auto led sector declines on December 1 as November dispatches highlighted post-festive month-on-month cooling. Tata Motors Passenger Vehicles dispatched 62,158 units (+5% YoY), while Maruti Suzuki logged 192,021 total dispatches, surpassing M&M with 61,429 SUV units.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "This week",
+      "impact": "Breakdown below short-term 20-day moving averages in major auto names mandates avoiding swing breakout longs in the sector until supply stabilizes.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/maruti-overtakes-m-m-to-become-india-s-largest-suv-seller-in-november-126120101416_1.html",
+      "publishedAt": "2026-12-01T19:39:00+05:30"
+    },
+    {
+      "category": "stock",
+      "symbol": "BEL",
+      "headline": "Bharat Electronics displays relative strength near record highs on steady defence electronic order pipeline",
+      "summary": "Bharat Electronics traded firmly positive around ₹420, outperforming benchmark declines as market participants favored its ₹68,700+ crore executable order book and consistent radar and communication equipment order wins, including the recent ₹770 crore Ministry of Defence contract.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "Strong relative strength index and resistance to market drop mark BEL as an ideal high-tight flag candidate for momentum breakouts.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/capital-market-news/stock-market-close-sensex-falls-538-pts-nifty-ends-at-25893-realty-auto-decline-over-1-each-126120101111_1.html",
+      "publishedAt": "2026-12-01T15:46:00+05:30"
+    },
+    {
+      "category": "sector",
+      "symbol": "BANKNIFTY",
+      "headline": "Bank Nifty pauses near 64,800 after 1,746-point rally as yields stabilize ahead of RBI policy",
+      "summary": "Bank Nifty consolidated near 64,800 following its massive 2.77% surge on November 30 led by ICICI Bank (+5.76%), with market participants maintaining cautious positioning in private lenders ahead of the central bank's rate decision on December 4.",
       "sentiment": "Neutral",
       "importance": "Medium",
       "catalystType": "Macro/flows",
       "timeHorizon": "Watch",
-      "impact": "Macro trigger that could dictate rate-sensitive banking and realty breakout durability as the index tests all-time high resistances.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-11-30T12:30:00Z"
+      "impact": "Consolidation atop previous swing highs forms a constructive bull pennant, with 64,200 acting as the key swing invalidation floor.",
+      "sourceName": "Finology Ticker",
+      "sourceUrl": "https://ticker.finology.in/market/news-30-nov-2026-sensex-up-1682-nifty-up-543",
+      "publishedAt": "2026-11-30T17:30:00+05:30"
     },
     {
       "category": "stock",
-      "symbol": "POWERGRID",
-      "headline": "Power Grid Seeks SEBI Compliance Fine Waiver from BSE and NSE Over Board Composition",
-      "summary": "BSE and NSE levied fines of Rs 15.05 lakh each on Power Grid for shortfall of independent directors during the September quarter. The Maharatna PSU formally submitted waiver representations on November 28, citing presidential appointment jurisdiction.",
+      "symbol": "CGPOWER",
+      "headline": "CG Power to hold institutional investor conference organized by Nuvama on December 2",
+      "summary": "CG Power and Industrial Solutions confirmed in an exchange disclosure under SEBI LODR Regulations that it will conduct one-to-one institutional investor meetings on Wednesday, December 2, 2026, organized by Nuvama Institutional Equities.",
       "sentiment": "Neutral",
       "importance": "Medium",
-      "catalystType": "Regulatory",
+      "catalystType": "Other",
       "timeHorizon": "This week",
-      "impact": "Administrative overhang with minimal cash impact; price action is unlikely to disrupt prevailing technical trends.",
-      "sourceName": "PSU Connect",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-11-28T09:30:00Z"
+      "impact": "Scheduled engagement may catalyze volume expansion and price discovery as management communicates execution progress on its transformer capacity additions.",
+      "sourceName": "ScanX",
+      "sourceUrl": "https://scanx.trade/news/cg-power-to-host-analyst-meet-with-nuvama-on-december-2",
+      "publishedAt": "2026-11-30T00:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TRENT",
+      "headline": "Trent files schedule for institutional interactions with HDFC AMC and Goldman Sachs Consumer Forum",
+      "summary": "Trent Limited filed a Regulation 30 disclosure scheduling one-on-one and group meetings with HDFC Asset Management Company on December 3, 2026, and the Goldman Sachs India Consumer Forum, confirming robust foreign and domestic institutional appetite following an 17% monthly rally.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Other",
+      "timeHorizon": "This week",
+      "impact": "Tight consolidation near ₹3,350-3,400 provides defined risk parameters for an ascending triangle breakout attempt.",
+      "sourceName": "Kalkine Media",
+      "sourceUrl": "https://kalkinemedia.com/in/news/trent-limited-nsetrent-announces-institutional-investor-meetings-scheduled-for-december-2026",
+      "publishedAt": "2026-11-26T00:00:00Z"
     }
   ],
-  "disclaimer": "This report is compiled strictly for analytical and educational swing-trading pattern observation by Alpha Swing AI. It does not constitute investment advice, financial promotion, or a recommendation to buy or sell any security. All market participants should conduct independent due diligence and practice rigorous risk management.",
+  "disclaimer": "This report is compiled strictly for analytical and educational purposes by Alpha Swing AI and does not constitute financial, investment, or trading advice, or a recommendation to buy or sell any security. All opinions, setups, and impact assessments represent technical and news-flow interpretations under swing trading principles. Indian stock market investments and derivative instruments involve significant financial risk. Consult a SEBI-registered investment adviser before making trading decisions.",
   "sources": []
 }
