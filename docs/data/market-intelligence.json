@@ -1,283 +1,266 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-03T02:17:24.084Z",
+  "generatedAt": "2026-12-04T04:17:14.526Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Uptrend",
-    "changePct": -0.86,
-    "close": 25670,
-    "asOf": "2026-12-02",
+    "changePct": -0.08,
+    "close": 25649,
+    "asOf": "2026-12-03",
     "headline": "Indian market is advancing today.",
     "reasons": [
       {
         "tag": "Index",
-        "text": "Nifty 50 closed -0.86% at 25,670, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
+        "text": "Nifty 50 closed -0.08% at 25,649, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
       },
       {
         "tag": "Trend",
-        "text": "The index is down 0.6% over the last five sessions — uptrend structure intact."
+        "text": "The index is down 0.9% over the last five sessions — uptrend structure intact."
       },
       {
         "tag": "Breadth",
-        "text": "Market breadth is mixed — 61.6% of scanned NSE stocks advancing, 47.9% above their 50-DMA."
+        "text": "Market breadth is cautious — 31.5% of scanned NSE stocks advancing, 46.2% above their 50-DMA."
       },
       {
-        "tag": "Index change",
-        "text": "Technical rebound must contend with impending passive institutional portfolio reallocations into the December 21 effective date."
+        "tag": "Macro/flows",
+        "text": "A 25 bps hike is broadly absorbed, but an unexpected 50 bps front-loading could trigger immediate intraday shakeouts across rate-sensitive swing setups."
       },
       {
-        "tag": "Regulatory",
-        "text": "Potential consolidation buzz acts as an immediate momentum catalyst for multi-week base accumulation in state-run shipbuilders."
+        "tag": "Order win",
+        "text": "Drives immediate gap-and-go momentum on massive volume, triggering a multi-month range breakout across solar infrastructure ancillaries."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautious Consolidation After Multi-Month Rally",
-  "marketSummary": "Following November's robust upsurge pushing benchmark indices above psychological milestones, the Nifty 50 and Sensex are witnessing mild profit booking and sector rotation around 25,700-26,000. Breadth remains constructive in select high-beta pockets like Defence and Power Infrastructure, while rate-sensitive counters face headwinds from elevated crude oil prices, firm bond yields, and pre-RBI MPC positioning.",
-  "dailyFocus": "Track volume confirmation on breakout continuations in capital goods and defence names, monitor index-rebalance positioning ahead of BSE index changes, and observe supply absorption on large block-deal counters.",
+  "marketMood": "Cautious Bullish with Rate-Decision Focus",
+  "marketSummary": "The Nifty 50 trades in a defined consolidation band around 25,650-25,750 as participants await the RBI Monetary Policy Committee rate decision. Heavyweight leadership remains bifurcated: select consumption momentum leaders and defence bellwethers continue to build high-tight flag patterns and multi-week bases, while rate-sensitive sectors exhibit volatility ahead of the central bank's liquidity stance.",
+  "dailyFocus": "Track breakout sustainability around the 10:00 AM IST RBI MPC rate verdict, focusing on high-relative-strength swing leaders in defence engineering, retail consumption, and capital goods.",
   "sectors": [
     {
       "name": "Defence & Aerospace",
       "momentum": "Leading",
       "score": 88,
-      "reason": "Heavy structural tailwinds from domestic order flows, fast-tracked engine deliveries, and news of potential shipyard PSU consolidation.",
+      "reason": "Sustained order visibility from the Defence Acquisition Council pipeline, resolution of engine supply constraints for key aircraft platforms, and expanding export/naval subsystem contracts keep top-tier PSUs firmly in accumulation bases.",
       "catalysts": [
-        "Government consolidation framework for defence shipyards",
-        "LCA Tejas engine shipments from GE by year-end",
-        "Capital procurement allocations"
+        "GE Aerospace engine supply resumption for Tejas Mk1A",
+        "Indian Navy UNICORN mast and naval helicopter flight trial milestones"
       ],
       "risks": [
-        "Valuation stretch across mid-tier defence names",
-        "Execution speed bottlenecks"
+        "Valuation compression if delivery turnaround times stretch further"
       ],
       "relatedStocks": [
-        "BEL",
         "HAL",
-        "COCHINSHIP",
-        "BDL"
+        "BEL",
+        "COCHINSHIP"
       ]
     },
     {
-      "name": "Capital Goods & Power T&D",
+      "name": "Retail & Consumer Discretionary",
       "momentum": "Leading",
       "score": 84,
-      "reason": "Unprecedented power equipment and transformer demand driven by global and domestic data-center grids and transmission buildouts.",
+      "reason": "Resilient festive demand rollover and strong H1 operating leverage have pushed sector frontrunners into fresh all-time-high breakouts above prior stage-1 consolidation tops.",
       "catalysts": [
-        "Transformer order book expansions",
-        "Greenfield plant rollouts",
-        "High-voltage substation capex"
+        "Strong Q3 pre-quarterly updates",
+        "Store network expansion and margin expansion in value fashion"
       ],
       "risks": [
-        "Raw material copper/steel price spikes",
-        "High supplier lead times"
-      ],
-      "relatedStocks": [
-        "CGPOWER",
-        "SIEMENS",
-        "ABB"
-      ]
-    },
-    {
-      "name": "Retail & Discretionary Consumption",
-      "momentum": "Improving",
-      "score": 72,
-      "reason": "Selective volume breakouts from ascending channels and consolidation ranges despite upcoming index reconstitution shifts.",
-      "catalysts": [
-        "Festive wedding season retail demand",
-        "Rapid Tier-2/3 store expansions"
-      ],
-      "risks": [
-        "Passive outflow pressures on index-exclusion names",
-        "Margin compressions"
+        "Sensex rebalancing outflows scheduled for late December"
       ],
       "relatedStocks": [
         "TRENT",
-        "VMART",
-        "ABFRL"
+        "SHRIRAMFIN"
       ]
     },
     {
-      "name": "Oil & Gas / Refining",
+      "name": "Capital Goods & Power Infrastructure",
+      "momentum": "Improving",
+      "score": 76,
+      "reason": "Grid capex expansion and international hyperscale data centre orders provide high multi-year revenue visibility, keeping base patterns orderly near key support levels.",
+      "catalysts": [
+        "Export transformer demand",
+        "Grid transmission package tenders"
+      ],
+      "risks": [
+        "Raw material price fluctuations and capacity absorption constraints"
+      ],
+      "relatedStocks": [
+        "CGPOWER"
+      ]
+    },
+    {
+      "name": "Banking & Financial Services",
       "momentum": "Mixed",
       "score": 58,
-      "reason": "High capex plans and mega-refinery buildouts counterbalanced by volatile crude prices and export windfall tax revisions.",
+      "reason": "Margins face test as the RBI weighs a 25 bps to 50 bps repo hike to combat 6.09% CPI inflation, inducing range-bound consolidation across private and PSU lenders.",
       "catalysts": [
-        "Refinery and petrochemical capacity additions",
-        "Strategic stake sales to global energy majors"
+        "RBI MPC guidance on terminal rate and systemic liquidity"
       ],
       "risks": [
-        "Crude price volatility",
-        "Subdued refining margins (GRMs)"
+        "Net interest margin compression and credit cost tick-up in unsecured portfolios"
       ],
       "relatedStocks": [
-        "BPCL",
-        "IOC",
-        "ONGC"
-      ]
-    },
-    {
-      "name": "Metals & Mining",
-      "momentum": "Weakening",
-      "score": 45,
-      "reason": "Corporate restructuring recalibrations and cooling domestic base metal realization trends impacting multi-week momentum.",
-      "catalysts": [
-        "Domestic infrastructure steel demand",
-        "Selective downstream capacity integrations"
-      ],
-      "risks": [
-        "Global commodity price drag",
-        "Balance sheet leverage scrutiny"
-      ],
-      "relatedStocks": [
-        "TATASTEEL",
-        "APLAPOLLO",
-        "HINDALCO"
+        "HDFCBANK",
+        "SBIN"
       ]
     }
   ],
   "news": [
     {
-      "category": "stock",
-      "symbol": "TRENT",
-      "headline": "Trent Stages Technical Ascending Channel Rebound Ahead of December 21 Sensex Rebalance",
-      "summary": "Trent rebounded off key moving average levels from an ascending channel consolidation, even as BSE Index Services confirmed Trent will be replaced by Shriram Finance in the BSE Sensex effective December 21, 2026.",
+      "category": "market",
+      "symbol": "NIFTY",
+      "headline": "RBI MPC Rate Decision Scheduled for Dec 4 with Inflation at 6.09%",
+      "summary": "The RBI Monetary Policy Committee, led by Governor Sanjay Malhotra, announces its rate decision today at 10:00 AM IST. Markets anticipate potential 25 to 50 bps repo tightening following October retail inflation exceeding 6% and Q2 GDP print coming at 7.9%.",
       "sentiment": "Neutral",
       "importance": "High",
-      "catalystType": "Index change",
-      "timeHorizon": "Watch",
-      "impact": "Technical rebound must contend with impending passive institutional portfolio reallocations into the December 21 effective date.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/trent-loses-sensex-seat-to-shriram-finance-in-index-reshuffle-changes-kick-in-december-21/articleshow/136028511.cms",
-      "publishedAt": "2026-12-02T15:48:00Z"
+      "catalystType": "Macro/flows",
+      "timeHorizon": "Today",
+      "impact": "A 25 bps hike is broadly absorbed, but an unexpected 50 bps front-loading could trigger immediate intraday shakeouts across rate-sensitive swing setups.",
+      "sourceName": "Mint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11733279093847.html",
+      "publishedAt": "2026-12-04T04:00:00Z"
     },
     {
-      "category": "sector",
-      "symbol": "COCHINSHIP",
-      "headline": "Government Evaluates Merging Four Defence PSU Shipyards into Two Coastal Hubs",
-      "summary": "Media reports on December 2 indicate the government is assessing an operational consolidation plan to merge four state-owned shipyards, including Cochin Shipyard, into two coastal entities to enhance global competitive scale and naval build efficiency.",
+      "category": "stock",
+      "symbol": "SHAKTIPUMP",
+      "headline": "Shakti Pumps Surges Following Rs 471.85 Crore MSEDCL Solar Order",
+      "summary": "Shakti Pumps received a Letter of Empanelment valued at Rs 471.85 crore from Maharashtra State Electricity Distribution Co for 20,000 off-grid solar photovoltaic water pumps under the Magel Tyala Saur Krushi Pump Yojana.",
       "sentiment": "Positive",
       "importance": "High",
-      "catalystType": "Regulatory",
-      "timeHorizon": "Today",
-      "impact": "Potential consolidation buzz acts as an immediate momentum catalyst for multi-week base accumulation in state-run shipbuilders.",
-      "sourceName": "ICICI Direct",
-      "sourceUrl": "https://www.icicidirect.com",
-      "publishedAt": "2026-12-02T09:13:00Z"
+      "catalystType": "Order win",
+      "timeHorizon": "This week",
+      "impact": "Drives immediate gap-and-go momentum on massive volume, triggering a multi-month range breakout across solar infrastructure ancillaries.",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://www.tradingview.com/news/moneycontrol:b76e27e80094b:0-buzzing-stocks-shakti-pumps-surges-12-on-order-win-suraksha-diagnostic-jumps-6-after-block-deal/",
+      "publishedAt": "2026-12-03T05:15:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TRENT",
+      "headline": "Trent Hits Fresh 52-Week High on Robust H1 Margin Expansion",
+      "summary": "Trent surged over 3.7% to touch a 52-week peak of Rs 3,463.10 with volume expansion. Total operating income rose 19.9% YoY to Rs 11,628 crore in H1 FY27 with PBILDT margin expanding to 18.98%, positioning the stock at the helm of retail momentum.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Guidance",
+      "timeHorizon": "This week",
+      "impact": "Decisive stage breakout to all-time highs on 1.9x volume establishes a clean continuation pivot for swing traders tracking pullback entries to the 10-EMA.",
+      "sourceName": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/stock-news/trent-share-price-surges-over-4-to-hit-a-fresh-52-week-high-what-is-driving-the-tata-group-stock",
+      "publishedAt": "2026-12-02T08:47:00Z"
     },
     {
       "category": "stock",
       "symbol": "PAYTM",
-      "headline": "Paytm Absorbs ₹2,233 Crore Block Deal Executed in Pre-Open Session",
-      "summary": "Around 1.27 crore shares (1.98% equity) of One 97 Communications traded at ₹1,761.60 per share in a pre-open block deal on December 2, executed by founder-entity Resilient Asset Management with major institutional desks acting as counter-parties.",
+      "headline": "PayTM Pre-Open Block Deal of Rs 2,233 Crore Executed at Rs 1,761.60",
+      "summary": "Roughly 1.27 crore shares (1.98% equity) of One 97 Communications changed hands in a pre-open block transaction at Rs 1,761.60 per share, executed by founder entity Resilient Asset Management B.V. with a 60-day seller lock-in.",
       "sentiment": "Neutral",
       "importance": "High",
       "catalystType": "Block deal",
-      "timeHorizon": "Today",
-      "impact": "Heavy block trade absorption near support provides a critical price discovery anchor for range-bound breakout strategies.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-block-deal-goldman-sachs-kotak-mf-among-top-buyers-in-rs-2233-crore-stake-sale/articleshow/136382493.cms",
-      "publishedAt": "2026-12-02T08:30:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "BEL",
-      "headline": "Bharat Electronics Registers Daily Descending Channel Breakout with Broadening Orders",
-      "summary": "Bharat Electronics cleared resistance near 360 to break out from a multi-week descending channel pattern on rising volume, bolstered by consortia participation in fifth-generation fighter prototype contracts and robust radar subsystems pipeline.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
-      "timeHorizon": "Today",
-      "impact": "A clean channel breakout above overhead resistance positions swing setups for continuation towards previous swing highs.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stock-radar-breakout-from-descending-channel-formation-makes-bel-an-attractive-buy-what-should-investors-do-with-this-sensex-stock/articleshow/136382493.cms",
-      "publishedAt": "2026-12-02T07:18:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "BPCL",
-      "headline": "BPCL Outlines ₹82,326 Crore Debt Plan for Ramayapatnam Greenfield Mega Refinery",
-      "summary": "Bharat Petroleum plans to raise ₹82,326 crore in project finance to fund 65% of its ₹1.26 lakh crore greenfield refining and petrochemical project in Andhra Pradesh, while advancing strategic 20% stake partnership discussions with Saudi Aramco.",
-      "sentiment": "Neutral",
-      "importance": "High",
-      "catalystType": "Macro/flows",
       "timeHorizon": "This week",
-      "impact": "Substantial capital outlay and project leverage create a binary catalyst zone around long-term consolidation boundaries.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/industry/energy/oil-gas/bpcl-taps-aramco-equinor-for-sale-of-andhra-refinery-stake/articleshow/136318180.cms",
-      "publishedAt": "2026-12-01T18:40:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "TATASTEEL",
-      "headline": "Tata Steel Recasts ₹28,000 Crore APL Apollo Deal to De-Risk Balance Sheet",
-      "summary": "Tata Steel cancelled the ₹28,000 crore transfer of its tubes and colour-coated divisions to APL Apollo while capping direct promoter stake purchase at 16.5% and maintaining its 26% open offer, substantially reducing total net cash commitments to ₹26,400 crore.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Corporate action",
-      "timeHorizon": "This week",
-      "impact": "Elimination of internal divisional offloading eases dilution and debt anxiety, providing support at intermediate base supports.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-revises-transaction-terms-for-apl-apollo-tubes/articleshow/136318180.cms",
-      "publishedAt": "2026-12-01T15:52:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "CGPOWER",
-      "headline": "CG Power Expands Grid Pipeline Post ₹900 Crore US Hyperscale Transformer Contract",
-      "summary": "Following its ₹900 crore export order for US hyperscale data-center transformers and commissioning of the Sehore facility, CG Power filed leadership updates on December 1 following the resignation of its CHRO, keeping operating focus intact.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "High export order visibility cements trend strength, keeping pullbacks shallow towards dynamic 20-DMA support levels.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com",
-      "publishedAt": "2026-12-01T15:50:00Z"
+      "impact": "Massive supply absorption near the Rs 1,760 floor resolves near-term promoter entity overhang and provides a distinct benchmark level for range swing traders.",
+      "sourceName": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/stock-news/paytm-block-deal-today-1-27-crore-shares-worth-2233-crore-change-hands",
+      "publishedAt": "2026-12-02T04:26:00Z"
     },
     {
       "category": "stock",
       "symbol": "HAL",
-      "headline": "MoD Assigns Engineering & R&D Charge to CMD Kota Ravi as Engine Deliveries Near",
-      "summary": "The Ministry of Defence appointed HAL CMD Kota Ravi to additional charge of Director (Engineering, R&D) from December 1; meanwhile, GE Aerospace confirmed delivery of five additional F404-IN20 engines by December 31 to unlock Tejas Mk-1A dispatches.",
+      "headline": "GE Aerospace to Ship 5 More F404 Engines by Dec 31 for Tejas Mk1A",
+      "summary": "GE Aerospace confirmed the handover of five additional F404-IN20 engines to HAL before December 31, lifting 2026 deliveries to 20 units. The supply clears manufacturing bottlenecks to fulfill the IAF target of 16-18 aircraft deliveries by March 2027.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "This week",
+      "impact": "Directly mitigates primary delivery penalty overhang, strengthening momentum for an upside breakout from HAL's Rs 5,300-5,480 base.",
+      "sourceName": "Hindustan Times",
+      "sourceUrl": "https://www.hindustantimes.com/india-news/ge-aerospace-to-deliver-5-more-engines-for-lca-mk-1a-by-dec-31-101733078400000.html",
+      "publishedAt": "2026-12-01T15:36:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HAL",
+      "headline": "Indian Navy Confirms December Flight Trials for HAL Naval Rotor Folding",
+      "summary": "The Indian Navy confirmed that tests for HAL's shipborne utility helicopter rotor folding mechanism commence in December 2026, a critical milestone enabling the 5.7-tonne Utility Helicopter-Maritime (UH-M) to operate aboard naval frigates and destroyers.",
       "sentiment": "Positive",
       "importance": "Medium",
       "catalystType": "Other",
       "timeHorizon": "Watch",
-      "impact": "Alleviation of engine supply bottlenecks keeps the medium-term production ramp intact, preventing breakdown of higher low patterns.",
-      "sourceName": "Hindustan Times",
-      "sourceUrl": "https://www.hindustantimes.com/india-news/ge-aerospace-to-deliver-5-more-engines-for-lca-mk-1a-by-dec-31-101733053890251.html",
-      "publishedAt": "2026-12-01T12:30:00Z"
+      "impact": "Successful trials will unlock a substantial pipeline of naval ALH procurement, serving as a secondary multi-week catalyst for the stock.",
+      "sourceName": "idrw.org",
+      "sourceUrl": "https://idrw.org/navy-chief-confirms-december-trial-for-hals-naval-helicopter/",
+      "publishedAt": "2026-12-03T14:45:00Z"
     },
     {
       "category": "stock",
-      "symbol": "ZEEL",
-      "headline": "Zee Entertainment Opens ₹600 Crore Share Buyback Window at ₹91 Per Share",
-      "summary": "Zee Entertainment launched its ₹600 crore tender-route share buyback offering ₹91 per equity share in cash, with the tendering window active from December 1 through December 7, 2026 for eligible shareholders.",
+      "symbol": "BEL",
+      "headline": "Indian Navy to Finalise UNICORN Mast Systems Costing with BEL by Early 2027",
+      "summary": "Chief of Naval Staff Admiral Krishna Swaminathan stated the Navy expects to conclude procurement costing with BEL in early 2027 for eight Japan-collaborated UNICORN integrated antenna systems for next-generation warships.",
       "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Affirms BEL as prime indigenous electronics integrator for advanced naval platforms, underpinning base formation near the 50-day moving average.",
+      "sourceName": "idrw.org",
+      "sourceUrl": "https://idrw.org/bel-to-finalise-unicorn-mast-costing-with-navy-by-early-2027/",
+      "publishedAt": "2026-12-03T12:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "FORTIS",
+      "headline": "Fortis Healthcare Board to Meet on Dec 7 to Consider Fund Raising",
+      "summary": "Fortis Healthcare informed exchanges that its Board of Directors will meet on December 7, 2026, to evaluate fund-raising avenues including QIP, non-convertible debt, rights issue, or preferential allotment.",
+      "sentiment": "Neutral",
       "importance": "Medium",
       "catalystType": "Corporate action",
       "timeHorizon": "This week",
-      "impact": "Cash tender buyback at a premium provides a distinct near-term price floor for short-term range mean-reversion setups.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/zee-entertainment-launches-rs-600-crore-share-buyback-at-rs-91-per-share-window-opens-december-1/articleshow/136289450.cms",
-      "publishedAt": "2026-12-01T06:00:00Z"
+      "impact": "Traders should watch the Dec 7 event date closely; resolution of capital dilution pricing will dictate whether current range consolidation converts into an upward cup pattern.",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://www.tradingview.com/news/moneycontrol:b76e27e80094b:0-buzzing-stocks-shakti-pumps-surges-12-on-order-win-suraksha-diagnostic-jumps-6-after-block-deal/",
+      "publishedAt": "2026-12-03T05:15:00Z"
     },
     {
       "category": "stock",
       "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard Approaching ₹3 Interim Dividend Payout Window Following MoD Refit Order",
-      "summary": "Cochin Shipyard completed record-date formalities for its ₹3 per share interim dividend with distributions scheduled by December 9, following its recent ₹498.6 crore MoD contract win for INS Betwa's propulsion modernisation.",
-      "sentiment": "Neutral",
-      "importance": "Low",
+      "headline": "Cochin Shipyard Advances European Expansion and Green Marine JV",
+      "summary": "Cochin Shipyard has initiated strategic steps including a proposed 23% stake acquisition in Netherlands-based Conoship International and a 40:60 green marine propulsion joint venture with HBL Engineering to diversify away from domestic cyclicality.",
+      "sentiment": "Positive",
+      "importance": "Medium",
       "catalystType": "Corporate action",
       "timeHorizon": "Watch",
-      "impact": "Ex-dividend digestion coupled with shipyard consolidation headlines keeps the stock oscillating within a multi-week consolidation base.",
-      "sourceName": "Financial Express",
-      "sourceUrl": "https://www.financialexpress.com/market/make-in-india-push-cochin-shipyard-wins-rs-500-cr-defence-order-to-upgrade-ins-betwa-3663180/",
-      "publishedAt": "2026-12-01T10:30:00Z"
+      "impact": "Offers structural medium-term margin recovery potential following Q2 operating weakness, helping establish a support base near Rs 1,180.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/company/cochin-shipyard-57124/news",
+      "publishedAt": "2026-12-02T10:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TRENT",
+      "headline": "Trent to Exit BSE Sensex from Dec 21 as Shriram Finance Replaces It",
+      "summary": "BSE Index Services announced semi-annual reconstitution changes effective December 21, 2026, removing Trent from the 30-stock Sensex benchmark to be replaced by Shriram Finance, prompting institutional ETF portfolio rebalancing.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Index change",
+      "timeHorizon": "Watch",
+      "impact": "Passive fund selling into the Dec 21 deadline creates potential institutional supply that swing traders can monitor for tactical pullbacks or exhaustion tests.",
+      "sourceName": "Ventura Securities",
+      "sourceUrl": "https://www.ventura1.com/blogs/shriram-finance-to-substitute-trent-in-sensex-from-december-21/",
+      "publishedAt": "2026-11-30T10:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "CGPOWER",
+      "headline": "CG Power Consolidates near 800 Supported by Rs 900 Cr US Data Centre Order",
+      "summary": "CG Power continues multi-week base contraction around Rs 790-810. Order backlog remains robust at Rs 21,820 crore, underpinned by ongoing execution of its landmark Rs 900 crore transformer export contract for US hyperscale data centers.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Volatility contraction near Rs 800 with sustained order delivery indicates tight constructive base building ahead of the next directional move.",
+      "sourceName": "India Renewable Energy News",
+      "sourceUrl": "https://indiarenews.in/cg-power-wins-a-rs-9bn-transformer-order-for-a-us-hyperscale-data-centre/",
+      "publishedAt": "2026-11-11T10:00:00Z"
     }
   ],
-  "disclaimer": "This document is strictly for informational and educational purposes for swing traders and does not constitute financial, investment, or trading advice. Alpha Swing AI is not a SEBI-registered research analyst. Always apply strict personal risk management and stop-loss disciplines before entering market positions.",
+  "disclaimer": "Alpha Swing AI research content is intended exclusively for educational and workflow illustrative purposes. We do not provide buy, sell, or target recommendations. Securities trading involves substantial risk of loss. Always conduct independent technical and financial due diligence before committing trading capital.",
   "sources": []
 }
