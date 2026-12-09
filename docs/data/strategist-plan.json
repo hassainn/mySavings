@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T23:39:16.339Z",
+  "generatedAt": "2026-12-09T15:33:09.733Z",
   "sessionDate": "2026-12-09",
   "status": "ready",
   "scanGeneratedAt": "2026-12-08T22:42:47.370Z",
@@ -239,7 +239,7 @@
   ],
   "previousSession": "2026-12-08",
   "intelligenceGeneratedAt": "2026-12-08T14:26:36.946Z",
-  "commentary": "With Nifty 50 stalling near 26,100 and market breadth at 48 under a CAUTION gate, O'Neil's market-direction framework demands defensive discipline. The index's late-session fade highlights churn beneath the surface, where rotation favors select capital goods while financials consolidate. Applying Weinstein's stage criteria, new exposure must be confined to Stage 2 leaders holding above rising 30-week averages. Minervini's progressive exposure rules dictate keeping pilot allocations small and enforcing immediate stops at prior swing lows. We heed Jesse Livermore's guidance: sit tight with capital until leading stocks demonstrate high-volume institutional follow-through rather than chasing extended pivots.",
+  "commentary": "Benchmark indices exhibit distribution near psychological hurdles with breadth at 48 and the scanner gate signaling CAUTION. In accordance with Stan Weinstein's stage discipline and William O'Neil's market-direction framework, new long exposure must be handled with heightened selectivity. In a market showing late-session profit taking and mixed sector rotation, Jesse Livermore's principle of respecting market direction demands strict progressive exposure. Cash acts as a vital risk hedge when leaders fail to follow through convincingly. Breakouts emerging from Stage 1 or continuation pivots in Stage 2 require confirmed institutional volume and rigorous initial stops to avoid sudden reversals in indecisive tape.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,41 +248,39 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis & Livermore Discipline",
+    "analyst": "SEPA-CANSLIM-StageAnalysis",
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Consolidating within 1.5% of its 20-session pivot while holding above rising 21 EMA, 50 SMA, and 200 SMA. RSI at 59 reflects constructive momentum, but the base requires volume dry-up before confirming pivot clearance.",
+        "technical": "Price trades constructively above rising 21 EMA, 50 SMA, and 200 SMA, holding within 1.5% of its 20-session pivot. Neckline pressure is forming via two aligned swing lows, but relative strength lacks explosive expansion.",
         "epsGrowth": [
-          "Q2 FY27 -5.5%",
-          "Q1 FY27 +8.6%",
-          "Q4 FY26 -11.1%"
+          "Q2 FY27 -4.4%",
+          "Q1 FY27 +8.6%"
         ],
-        "revenueGrowth": "+4.2%",
-        "earningsTrend": "Negative",
+        "revenueGrowth": "+17.5%",
+        "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Consolidated Q2 FY27 revenue rose 4.2% YoY while net profit slipped 4.9% under transactional headwinds. Operating margin compressed to 59% from 63%. Solid 17% ROCE and negative net debt offer stability, but CANSLIM earnings acceleration is absent.",
+        "fundamental": "Q2 FY27 operating revenue rose 17.5% YoY to INR 896 crores, yet net profit contracted 4.4% YoY due to mark-to-market losses. ROE stands at 14.4%; lack of bottom-line acceleration fails CANSLIM criteria.",
         "verdict": "Watch",
-        "risk": "A close below 1187.74 or breach of the 50-day SMA invalidates the pattern; exit immediately."
+        "risk": "Pattern invalidates below the 1187.74 stop; cut losses immediately if neckline pivot support fails."
       },
       "AARTIDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Completed a SEPA breakout clearing 20-session and trailing 52-week highs on 1.5x average volume. Price is aligned above rising 21 EMA, 50 SMA, and 200 SMA, confirming accumulation and emerging Stage 2 momentum.",
+        "technical": "Clearing a 20-session high to reach fresh 52-week highs on 1.5x average volume, the stock satisfies Minervini Trend Template criteria with price comfortably above rising 21 EMA, 50 SMA, and 200 SMA.",
         "epsGrowth": [
-          "Q2 FY27 +38.0%",
-          "Q1 FY27 +4.2%",
-          "Q4 FY26 -12.4%"
+          "Q2 FY27 +83.2%",
+          "Q1 FY27 -7.1%"
         ],
-        "revenueGrowth": "+22.4%",
+        "revenueGrowth": "+27.0%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Turnaround confirmed in Q2 FY27 with EPS up 38% and revenue rising 22.4%, supported by Sayakha facility backward integration and 58% formulation export growth. EBITDA margin expanded 370 bps to 16.6%, though debt levels require monitoring.",
+        "fundamental": "Q2 FY27 net profit jumped 83% YoY on 27% top-line growth as EBITDA margins expanded 370 bps to 16.6%. Return on equity is 13.4% with manageable debt, though multi-quarter consistency is developing.",
         "verdict": "Constructive",
-        "risk": "Failure back below the 492.98 pivot trigger marks a false breakout; cut losses swiftly."
+        "risk": "Thesis fails on a reversal below the 492.98 stop; exit immediately to preserve capital."
       },
       "ABGSEC": {
         "stage": "Stage 2 advancing",
-        "technical": "Gilt ETF holding above rising 21 EMA, 50 SMA, and 200 SMA within 1.5% of its pivot. Low-volatility trend structure with RSI 54 and positive MACD reflecting steady sovereign debt yield movements.",
+        "technical": "Sovereign gilt ETF holds tight consolidation above 21 EMA, 50 SMA, and 200 SMA within 1.5% of its pivot. MACD is positive, though relative strength reflects low-volatility fixed-income characteristics.",
         "epsGrowth": [
           "not verified"
         ],
@@ -291,11 +289,11 @@
         "growthQualified": "Not verified",
         "fundamental": "not verified",
         "verdict": "Watch",
-        "risk": "Violation of 113.75 support triggers stop; thesis fails on sudden sovereign yield spikes."
+        "risk": "Setup invalidates below the 113.75 stop level; exit promptly if support cracks."
       },
       "ABSLNN50ET": {
         "stage": "Stage 2 advancing",
-        "technical": "Nifty Next 50 ETF trading tightly within 1.5% of 20-session pivot, positioned above rising 21 EMA, 50 SMA, and 200 SMA. RSI at 58 and positive MACD show steady broader-market participation without extension.",
+        "technical": "Next 50 ETF trends steadily above rising 21 EMA, 50 SMA, and 200 SMA within 1.5% of its pivot, reflecting broad large-cap consolidation without individual institutional sponsorship footprints.",
         "epsGrowth": [
           "not verified"
         ],
@@ -304,37 +302,35 @@
         "growthQualified": "Not verified",
         "fundamental": "not verified",
         "verdict": "Watch",
-        "risk": "A breakdown below 75.48 breaches structural ETF support; cut exposure on broad market distribution."
+        "risk": "Position fails on a close below 75.48; enforce stop strictly against index drag."
       },
       "ACE": {
         "stage": "Stage 2 advancing",
-        "technical": "Formed a classic double-bottom/cup-with-handle base with a 25.7% depth and tight 4.5% handle. Price holds above rising 21 EMA, 50 SMA, and 200 SMA with MACD above zero, testing 1369.37 neckline.",
+        "technical": "Displays exemplary Stage 2 continuation out of a double-bottom base with a 25.7% depth and 4.5% handle. Price holds well above rising 21 EMA, 50 SMA, and 200 SMA with strong RS momentum.",
         "epsGrowth": [
           "Q2 FY27 +82.3%",
-          "Q1 FY27 +22.3%",
-          "Q4 FY26 -6.5%"
+          "Q1 FY27 +22.3%"
         ],
-        "revenueGrowth": "+19.1%",
+        "revenueGrowth": "+20.5%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Strong CANSLIM metrics as Q2 FY27 EPS surged 82.3% on 19.1% revenue growth. Normalized EBITDA margins reached 19.3%, backed by a dominant 63% mobile crane market share, near debt-free balance sheet, and robust 31.6% ROCE.",
+        "fundamental": "Robust CANSLIM profile with Q2 FY27 diluted EPS up 82.3% YoY and revenue rising 20.5% YoY. Company is virtually debt-free with superior operational efficiency evidenced by 31.6% ROCE and 22.8% ROE.",
         "verdict": "Constructive",
-        "risk": "Breaching 1289.25 invalidates the handle structure; execute Minervini stop discipline immediately."
+        "risk": "Breakout invalidates below the 1289.25 pivot support; exit immediately upon breach."
       },
       "ACI": {
         "stage": "Stage 1 base",
-        "technical": "Clearing a 20-day high on massive 21.75x average volume, indicating strong institutional buying off base lows. Price reclaimed short-term moving averages with MACD turning positive, though overhead supply from past declines persists.",
+        "technical": "Emerging from an extended base, price cleared a 20-session high on exceptional 21.75x average volume thrust. While MACD confirmed momentum, overhead supply from prior consolidation requires disciplined follow-through.",
         "epsGrowth": [
           "Q2 FY27 +10.2%",
-          "Q1 FY27 -22.1%",
-          "Q4 FY26 -35.2%"
+          "Q1 FY27 -23.7%"
         ],
         "revenueGrowth": "+28.0%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Top line jumped 28% YoY in Q2 FY27 driven by bromine volumes, but net profit grew just 10% as power interruptions and freight overhead squeezed EBITDA margins to 23.6%. Sub-10% ROCE signals early-stage turnaround.",
+        "fundamental": "Q2 FY27 revenue grew 28% YoY while EPS rose 10.2% YoY. However, operating margins compressed to 23.6% amid input cost inflation, and subdued 5.4% ROE lags CANSLIM thresholds.",
         "verdict": "Watch",
-        "risk": "A drop below 469.01 invalidates the high-volume bottoming pivot; exit without hesitation."
+        "risk": "Thesis fails if price breaks down below the 469.01 pivot stop; cut losses immediately."
       }
     }
   },
