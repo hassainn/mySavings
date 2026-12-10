@@ -2,208 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "sessionDate": "2026-11-10",
-      "generatedAt": "2026-11-10T11:14:26.299Z",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital.",
-      "ideas": [
-        {
-          "symbol": "AAREYDRUGS",
-          "name": "AAREY DRUGS & PHARM LTD",
-          "pattern": "Double bottom",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 109,
-          "entryTrigger": 114.91,
-          "stop": 104.11,
-          "target2R": 136.52,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "1.49× 20-day average volume",
-            "Two aligned swing lows with neckline pressure",
-            "Contracting ranges with volume dry-up"
-          ]
-        },
-        {
-          "symbol": "AARON",
-          "name": "AARON INDUSTRIES",
-          "pattern": "20-day breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 141,
-          "entryTrigger": 148.04,
-          "stop": 134.59,
-          "target2R": 174.94,
-          "evidence": [
-            "Close cleared the prior 20-session high",
-            "1.21× 20-day average volume",
-            "MACD is above signal and zero line",
-            "Two aligned swing lows with neckline pressure"
-          ]
-        },
-        {
-          "symbol": "AARTIDRUGS",
-          "name": "Aarti Drugs",
-          "pattern": "SEPA breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Triggered",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 499.75,
-          "entryTrigger": 497.45,
-          "stop": 441.76,
-          "target2R": 608.82,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Close cleared the prior 20-session high",
-            "23.57× 20-day average volume",
-            "MACD is above signal and zero line"
-          ]
-        },
-        {
-          "symbol": "ABCAPITAL",
-          "name": "Aditya Birla Capital",
-          "pattern": "20-day breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 401.65,
-          "entryTrigger": 416.87,
-          "stop": 391.92,
-          "target2R": 466.75,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Close cleared the prior 20-session high",
-            "RSI 72 supports momentum without extreme extension",
-            "MACD is above signal and zero line"
-          ]
-        },
-        {
-          "symbol": "ABDL",
-          "name": "ALLIED BLEND N DISTILS L",
-          "pattern": "Double bottom",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 719.1,
-          "entryTrigger": 767.67,
-          "stop": 712.35,
-          "target2R": 878.31,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "RSI 59 supports momentum without extreme extension",
-            "Two aligned swing lows with neckline pressure",
-            "Leader eased to the rising 21-EMA near highs, then a bullish reclaim candle"
-          ]
-        },
-        {
-          "symbol": "ABSLBANETF",
-          "name": "ABSL Bank Nifty ETF",
-          "pattern": "20-day breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Triggered",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 61.08,
-          "entryTrigger": 60.76,
-          "stop": 58.68,
-          "target2R": 64.93,
-          "evidence": [
-            "Close cleared the prior 20-session high",
-            "1.44× 20-day average volume",
-            "MACD is above signal and zero line",
-            "Two aligned swing lows with neckline pressure"
-          ]
-        },
-        {
-          "symbol": "ABSLLIQUID",
-          "name": "ABSL CRISIL Liquid Overnight ETF",
-          "pattern": "Near breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 1000.01,
-          "entryTrigger": 1006,
-          "stop": 1005.25,
-          "target2R": 1007.51,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Within 1.5% of the 20-session pivot",
-            "RSI 63 supports momentum without extreme extension",
-            "MACD is above signal and zero line"
-          ]
-        },
-        {
-          "symbol": "ADANIGREEN",
-          "name": "Adani Green",
-          "pattern": "20-day breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Triggered",
-          "asOf": "2026-11-09T00:00:00+05:30",
-          "close": 1448.9,
-          "entryTrigger": 1436.43,
-          "stop": 1347.12,
-          "target2R": 1615.06,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Close cleared the prior 20-session high",
-            "MACD is above signal and zero line",
-            "Two aligned swing lows with neckline pressure"
-          ]
-        }
-      ],
-      "observations": [
-        {
-          "symbol": "AARTIPHARM",
-          "previousState": "Watch",
-          "observation": "Latest scanned close 921.4; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-        },
-        {
-          "symbol": "ABGSEC",
-          "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
-        },
-        {
-          "symbol": "ABSLBANETF",
-          "previousState": "Watch",
-          "observation": "Latest scanned close 61.08; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
-        },
-        {
-          "symbol": "ABSLLIQUID",
-          "previousState": "Watch",
-          "observation": "Latest scanned close 1000.01; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-        },
-        {
-          "symbol": "ACE",
-          "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
-        },
-        {
-          "symbol": "ADANIENSOL",
-          "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
-        },
-        {
-          "symbol": "ADANIGREEN",
-          "previousState": "Watch",
-          "observation": "Latest scanned close 1448.9; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
-        },
-        {
-          "symbol": "ADANIPORTS",
-          "previousState": "Watch",
-          "observation": "Latest scanned close 1942.7; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-        }
-      ]
-    },
-    {
       "sessionDate": "2026-11-11",
       "generatedAt": "2026-11-11T10:59:35.606Z",
       "gate": "WEAK",
@@ -6058,6 +5856,208 @@
           "symbol": "AETHER",
           "previousState": "Watch",
           "observation": "Latest scanned close 1974.7; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
+        }
+      ]
+    },
+    {
+      "sessionDate": "2026-12-10",
+      "generatedAt": "2026-12-10T01:51:05.331Z",
+      "gate": "CAUTION",
+      "verdict": "Watch only. Wait for broader confirmation.",
+      "ideas": [
+        {
+          "symbol": "360ONE",
+          "name": "360 One Wam",
+          "pattern": "20-day breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Triggered",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 1285,
+          "entryTrigger": 1256.25,
+          "stop": 1188.55,
+          "target2R": 1391.65,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Close cleared the prior 20-session high",
+            "New trailing-year price high",
+            "1.18× 20-day average volume"
+          ]
+        },
+        {
+          "symbol": "63MOONS",
+          "name": "63 Moons Technologies",
+          "pattern": "Near breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 1003,
+          "entryTrigger": 1006,
+          "stop": 912.78,
+          "target2R": 1192.45,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Within 1.5% of the 20-session pivot",
+            "26.24× 20-day average volume",
+            "RSI 63 supports momentum without extreme extension"
+          ]
+        },
+        {
+          "symbol": "AAREYDRUGS",
+          "name": "AAREY DRUGS & PHARM LTD",
+          "pattern": "Double bottom",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 111.75,
+          "entryTrigger": 117.02,
+          "stop": 105.77,
+          "target2R": 139.51,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "1.56× 20-day average volume",
+            "RSI 56 supports momentum without extreme extension",
+            "Two aligned swing lows with neckline pressure"
+          ]
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "name": "Aarti Drugs",
+          "pattern": "Double bottom",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 533.8,
+          "entryTrigger": 551.3,
+          "stop": 515.31,
+          "target2R": 623.29,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "RSI 63 supports momentum without extreme extension",
+            "MACD is above signal and zero line",
+            "Two aligned swing lows with neckline pressure"
+          ]
+        },
+        {
+          "symbol": "ABGSEC",
+          "name": "ABSL CRISIL Broad Based Gilt",
+          "pattern": "Near breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 114.38,
+          "entryTrigger": 115.58,
+          "stop": 113.83,
+          "target2R": 119.06,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Within 1.5% of the 20-session pivot",
+            "1.51× 20-day average volume",
+            "RSI 64 supports momentum without extreme extension"
+          ]
+        },
+        {
+          "symbol": "ACE",
+          "name": "Action Const Equip",
+          "pattern": "Double bottom",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 1332.2,
+          "entryTrigger": 1369.37,
+          "stop": 1288.06,
+          "target2R": 1531.98,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "MACD is above signal and zero line",
+            "Two aligned swing lows with neckline pressure",
+            "Rounded cup 25.7% deep with a 4.5% handle in the upper half of the base"
+          ]
+        },
+        {
+          "symbol": "ACUTAAS",
+          "name": "ACUTAAS CHEMICALS LIMITED",
+          "pattern": "Near breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 4350,
+          "entryTrigger": 4381.38,
+          "stop": 4116.38,
+          "target2R": 4911.38,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Within 1.5% of the 20-session pivot",
+            "MACD is above signal and zero line",
+            "Two aligned swing lows with neckline pressure"
+          ]
+        },
+        {
+          "symbol": "AETHER",
+          "name": "Aether Industries",
+          "pattern": "Near breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-09T00:00:00+05:30",
+          "close": 1961.2,
+          "entryTrigger": 1986.78,
+          "stop": 1828.94,
+          "target2R": 2302.47,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Within 1.5% of the 20-session pivot",
+            "MACD is above signal and zero line",
+            "Two aligned swing lows with neckline pressure"
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "symbol": "360ONE",
+          "previousState": "Watch",
+          "observation": "Latest scanned close 1285; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "previousState": "Watch",
+          "observation": "Latest scanned close 533.8; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+        },
+        {
+          "symbol": "ABGSEC",
+          "previousState": "Watch",
+          "observation": "Latest scanned close 114.38; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+        },
+        {
+          "symbol": "ABSLNN50ET",
+          "previousState": "Watch",
+          "observation": "No newer scan observation; outcome unknown."
+        },
+        {
+          "symbol": "ACE",
+          "previousState": "Watch",
+          "observation": "Latest scanned close 1332.2; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+        },
+        {
+          "symbol": "ACI",
+          "previousState": "Watch",
+          "observation": "No newer scan observation; outcome unknown."
+        },
+        {
+          "symbol": "AERONEU",
+          "previousState": "Watch",
+          "observation": "No newer scan observation; outcome unknown."
+        },
+        {
+          "symbol": "AETHER",
+          "previousState": "Watch",
+          "observation": "Latest scanned close 1961.2; scanner state Armed. This is not an executed trade or an intraday stop/target check."
         }
       ]
     }
