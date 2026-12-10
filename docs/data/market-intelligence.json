@@ -1,310 +1,308 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-09T16:44:50.637Z",
+  "generatedAt": "2026-12-10T18:11:43.103Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Uptrend",
-    "changePct": 0.05,
-    "close": 25935,
-    "asOf": "2026-12-08",
+    "changePct": 0.11,
+    "close": 25963,
+    "asOf": "2026-12-09",
     "headline": "Indian market is advancing today.",
     "reasons": [
       {
         "tag": "Index",
-        "text": "Nifty 50 closed +0.05% at 25,935, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
+        "text": "Nifty 50 closed +0.11% at 25,963, above its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
       },
       {
         "tag": "Trend",
-        "text": "The index is up 0.2% over the last five sessions — uptrend structure intact."
+        "text": "The index is up 1.1% over the last five sessions — uptrend structure intact."
       },
       {
         "tag": "Breadth",
-        "text": "Market breadth is mixed — 51.4% of scanned NSE stocks advancing, 48.3% above their 50-DMA."
+        "text": "Market breadth is mixed — 42.4% of scanned NSE stocks advancing, 48.9% above their 50-DMA."
       },
       {
-        "tag": "Block deal",
-        "text": "Stock held key technical demand despite a 3% deal discount; high-volume stabilization sets up a defined swing risk level at ₹1,695."
+        "tag": "Corporate action",
+        "text": "Discounted supply creates short-term price drag toward the Rs 148 floor level, setting up an absorption test."
       },
       {
-        "tag": "Block deal",
-        "text": "Expect sharp intraday volatility; swing traders should wait for secondary supply digestion around the ₹2,390 floor before initiating base breakout setups."
+        "tag": "Order win",
+        "text": "Provides decisive accumulation support near the upper boundary of its short-term consolidation shelf."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautiously Bullish with Sector Rotation",
-  "marketSummary": "The Nifty 50 and BSE Sensex consolidated near pivotal resistance at 25,963 and 84,512 respectively as traders positioned ahead of the US FOMC interest-rate outcome. Strong domestic institutional liquidity and a sharp rebound in FII buying (+₹3,412 crore) cushioned volatility caused by large secondary block placements in Paytm and Adani Power. Swing participation continues to favor breakout setups in defence electronics, IT heavyweights, and transmission capex leaders, while extended retail names face rebalancing supply.",
-  "dailyFocus": "Monitor continuation follow-through in HAL and defence ancillaries following the fresh ₹650-crore MoD sensor order and Tejas engine deliveries, track high-volume block absorption in Paytm and Mphasis, and manage exposure in Trent ahead of the December 21 BSE Sensex reconstitution.",
+  "marketMood": "Cautious Consolidation",
+  "marketSummary": "Indian benchmark indices snapped a four-day winning streak on December 10, 2026, with the Nifty 50 declining 243.90 points (-0.94%) to close at 25,719.45 and the BSE Sensex tumbling 672.68 points (-0.80%) to 83,839.77. The decline was triggered by global headwinds following the US Federal Reserve's 25 bps interest rate increase and a hawkish outlook projecting further hikes in 2027, pressuring IT, metal, and heavyweights like Reliance Industries. In contrast, defence, railway, and select capital goods counters demonstrated relative strength on strong domestic order awards.",
+  "dailyFocus": "Track high-relative-strength setups breaking out of multi-week bases in Defence, Capital Goods, and restructuring plays, while avoiding rate-sensitive IT and managing liquidity overhangs around large-scale block deals and index rebalancings.",
   "sectors": [
     {
-      "name": "Information Technology",
+      "name": "Aerospace & Defence",
       "momentum": "Leading",
-      "score": 84,
-      "reason": "IT majors (HCLTech, Infosys, TCS) demonstrated decisive relative strength, breaking out of multi-week sideways bases to shield the benchmark indices ahead of global rate decisions.",
+      "score": 86,
+      "reason": "Continues to lead market breadth on repeated multi-hundred crore contract wins from the Ministry of Defence, IAF Make-II project sanctions, and inter-PSU technological partnerships.",
       "catalysts": [
-        "Strong institutional inflows into Tier-1 IT names",
-        "Currency tailwinds supporting margin expansion expectations"
+        "Ministry of Defence order flow for naval and aviation upgrades",
+        "Make-II indigenous weapons programs",
+        "Railway technology joint ventures"
       ],
       "risks": [
-        "Sudden hawkish surprise or guidance slowdown from global central banks",
-        "Block deal supply absorption across midcap IT"
-      ],
-      "relatedStocks": [
-        "HCLTECH",
-        "INFY",
-        "TCS",
-        "MPHASIS"
-      ]
-    },
-    {
-      "name": "Defence & Aerospace",
-      "momentum": "Improving",
-      "score": 78,
-      "reason": "Contract flow remains buoyant with fresh ₹650 crore order execution for HAL, alongside resolving supply bottlenecks on Tejas engines, offsetting prototype consortium reallocations.",
-      "catalysts": [
-        "Ministry of Defence procurement order clearances under Buy (Indian)",
-        "Accelerating F404 engine shipments from GE Aerospace"
-      ],
-      "risks": [
-        "Execution delay penalties and raw material cost spikes",
-        "F&O ban restrictions capping leverage in select shipyard names"
+        "Intraday mean-reversion pullbacks following contract news spikes",
+        "Long execution and conversion cycles"
       ],
       "relatedStocks": [
         "HAL",
         "BEL",
         "COCHINSHIP",
-        "BDL"
+        "PTCIL"
       ]
     },
     {
-      "name": "Power & Capital Goods",
+      "name": "Capital Goods & Industrial Power",
       "momentum": "Improving",
-      "score": 74,
-      "reason": "Transmission and distribution capex continues to expand with massive renewable evacuation schemes and steady industrial equipment order intake backing heavy electricals.",
+      "score": 72,
+      "reason": "Benefiting from strong domestic manufacturing capex, structural order execution, and healthy balance sheet positioning.",
       "catalysts": [
-        "Mega interstate transmission system allocations",
-        "Macquarie upbeat capex cycle upgrade across T&D equipment manufacturers"
+        "Transmission and distribution capex awards",
+        "Capacity expansions in specialized industrial electricals"
       ],
       "risks": [
-        "High valuations creating susceptibility to profit booking",
-        "Promoter and PE secondary market stake offloading"
+        "Valuation stretch after multi-month rallies",
+        "Broader market liquidity contractions"
       ],
       "relatedStocks": [
-        "POWERGRID",
         "CGPOWER",
         "LT",
-        "SIEMENS"
+        "BHEL"
       ]
     },
     {
-      "name": "Real Estate & Infrastructure",
-      "momentum": "Mixed",
-      "score": 60,
-      "reason": "Large multi-year state capex agreements provide headline support, but major realty counters are displaying mixed momentum near prior swing supply zones.",
+      "name": "Telecom & Infrastructure Technology",
+      "momentum": "Improving",
+      "score": 66,
+      "reason": "Corporate restructurings and value-unlocking demergers separating EPC contract execution from high-margin manufacturing arms.",
       "catalysts": [
-        "Substantial multi-year state MoU announcements and redevelopment loan sanctions",
-        "Healthy urban residential pre-sales trajectory"
+        "Demergers unlocking value for parent shareholders",
+        "Rising global and domestic optical connectivity demand"
       ],
       "risks": [
-        "Elevated cost of project financing",
-        "Exhaustion volume on daily pivot breakouts"
+        "Working capital intensity in EPC segments",
+        "Regulatory approvals timeline"
       ],
       "relatedStocks": [
-        "GODREJPROP",
-        "HUDCO",
-        "DLF"
+        "HFCL",
+        "RVNL"
       ]
     },
     {
-      "name": "Consumer Discretionary & Retail",
+      "name": "Retail & Discretionary",
       "momentum": "Weakening",
       "score": 46,
-      "reason": "Retail and consumer durables underperformed broader markets, weighed down by heavy index-exclusion rebalancing in leadership names and selective post-festive volume tapering.",
+      "reason": "Facing headwinds from upcoming headline index exclusion rebalancing outflows and selective consumer spending trends.",
       "catalysts": [
-        "Long-term retail store network expansions across tier-2 and tier-3 cities"
+        "Festive footfall momentum",
+        "Store footprint expansions"
       ],
       "risks": [
-        "Passive ETF selling pressures linked to index reshuffles",
-        "Margin compression in downstream consumer durable manufacturers"
+        "Passive ETF rebalancing outflows ahead of mid-December index updates",
+        "Multiple compressions across high P/E retail baskets"
       ],
       "relatedStocks": [
         "TRENT",
-        "DIXON",
-        "AMBER"
+        "DMART"
+      ]
+    },
+    {
+      "name": "Information Technology",
+      "momentum": "Weakening",
+      "score": 35,
+      "reason": "Aggressively sold off following the Federal Reserve's hawkish rate projection for 2027, compounded by large promoter block deal distributions.",
+      "catalysts": [
+        "Long-term enterprise AI services spending"
+      ],
+      "risks": [
+        "Prolonged elevated interest rates dampening US tech discretionary spending",
+        "Institutional supply overhangs from private equity block deals"
+      ],
+      "relatedStocks": [
+        "MPHASIS",
+        "HCLTECH",
+        "INFY",
+        "TCS"
       ]
     }
   ],
   "news": [
     {
       "category": "stock",
-      "symbol": "PAYTM",
-      "headline": "Paytm Shares Absorb ₹2,000-Crore Block Deal as Elevation Capital Trims 1.82% Stake",
-      "summary": "Over 1.17 crore shares (1.82% equity) of One 97 Communications changed hands in NSE block trade windows at ₹1,709.15 per unit, sold by funds linked to Elevation Capital and SAIF Partners, with institutional buyers including Morgan Stanley stepping in.",
-      "sentiment": "Neutral",
-      "importance": "High",
-      "catalystType": "Block deal",
-      "timeHorizon": "Today",
-      "impact": "Stock held key technical demand despite a 3% deal discount; high-volume stabilization sets up a defined swing risk level at ₹1,695.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/rs-2000-crore-paytm-block-deal-saif-partners-elevation-capital-sell-shares-morgan-stanley-among-top-buyers/articleshow/136587702.cms",
-      "publishedAt": "2026-12-09T16:03:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "MPHASIS",
-      "headline": "Blackstone to Sell 9% Stake in Mphasis via ₹4,158-Crore Block Deal",
-      "summary": "Private equity firm Blackstone plans to offload approximately 1.74 crore equity shares (9% stake) in IT midcap Mphasis via secondary block deals on December 10, 2026, with the floor price set at ₹2,390 per share.",
+      "symbol": "SAIL",
+      "headline": "SAIL slides 5% as Government kicks off Rs 4,279-crore OFS at Rs 148 floor price; institutional portion oversubscribed",
+      "summary": "The Government of India launched a 7% Offer for Sale (OFS) in Steel Authority of India Ltd (SAIL) on December 10, 2026, comprising a 3.5% base issue and full green-shoe option at a floor price of Rs 148 per share. Institutional demand reached 6.74x subscription on Day 1, with retail bidding scheduled for December 11.",
       "sentiment": "Mixed",
       "importance": "High",
-      "catalystType": "Block deal",
-      "timeHorizon": "This week",
-      "impact": "Expect sharp intraday volatility; swing traders should wait for secondary supply digestion around the ₹2,390 floor before initiating base breakout setups.",
-      "sourceName": "Upstox",
-      "sourceUrl": "https://upstox.com/news/market-news/stocks/mphasis-shares-likely-to-change-hands-in-block-deal-on-dec-10/",
-      "publishedAt": "2026-12-09T14:44:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "ADANIPOWER",
-      "headline": "GQG Partners Sells 2.91% Stake in Adani Power for Over ₹10,150 Crore",
-      "summary": "US investment firm GQG Partners offloaded 56 crore shares (2.91% equity) of Adani Power at ₹181.12 per share in open-market transactions, which domestic institutions absorbed to stabilize the counter after steep early-week pressure.",
-      "sentiment": "Mixed",
-      "importance": "High",
-      "catalystType": "Block deal",
-      "timeHorizon": "This week",
-      "impact": "The massive clean-up trade relieves seller overhang, establishing a structural swing pivot at ₹180-₹182.",
-      "sourceName": "CNBC-TV18",
-      "sourceUrl": "https://www.tradingview.com/news/cnbctv18:713e06929094b:0/",
-      "publishedAt": "2026-12-09T14:44:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "HAL",
-      "headline": "GE Aerospace Delivers 16th F404 Engine for Tejas Mk1A, Easing Production Bottlenecks",
-      "summary": "GE Aerospace delivered the 16th F404-IN20 engine to HAL for the Tejas Mk1A fighter programme, with four additional engines scheduled by end-December 2026, setting the stage for aircraft induction to begin by February 2027.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Guidance",
-      "timeHorizon": "This week",
-      "impact": "Clears a critical overhang on delivery milestones, likely encouraging institutional accumulation on pullbacks.",
-      "sourceName": "Businessworld",
-      "sourceUrl": "https://www.tradingview.com/news/businessworld:713e06929094b:0/",
-      "publishedAt": "2026-12-09T13:44:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "HAL",
-      "headline": "Defence Ministry Inks ₹650-Crore Contract with HAL for Coast Guard Dornier Sensor Upgrades",
-      "summary": "The Ministry of Defence signed a ₹650-crore contract with Hindustan Aeronautics Limited (HAL Kanpur) under the Buy (Indian) category to procure, install, and integrate upgraded Electro-Optical Infra-Red (EO/IR) systems on 32 Indian Coast Guard Dornier aircraft, generating 30,000-35,000 man-hours.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
+      "catalystType": "Corporate action",
       "timeHorizon": "Today",
-      "impact": "Provides immediate order-book accretion and reinforces base support near key moving averages for multi-day continuation.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/news/defence/defence-ministry-hal-sign-650-crore-deal-for-advanced-sensors-aboard-dornier-aircraft/articleshow/136587702.cms",
-      "publishedAt": "2026-12-09T09:36:14Z"
+      "impact": "Discounted supply creates short-term price drag toward the Rs 148 floor level, setting up an absorption test.",
+      "sourceName": "The Financial Express",
+      "sourceUrl": "https://www.financialexpress.com/market/institutional-portion-of-sail-ofs-oversubscribed-on-day-1-4071375/",
+      "publishedAt": "2026-12-10T14:19:00Z"
     },
     {
       "category": "stock",
       "symbol": "BEL",
-      "headline": "Bharat Forge Consortium Selected for AMCA 5th-Gen Prototype Over BEL-L&T Team",
-      "summary": "The Ministry of Defence and DRDO selected a private-sector consortium comprising Bharat Forge, BEML, and Data Patterns for the ₹15,000-crore AMCA prototype development phase, edging out competing bids from HAL and the L&T-BEL partnership.",
+      "headline": "Bharat Electronics secures Rs 755 crore fresh defence orders; signs railway technology MoU with RVNL",
+      "summary": "Bharat Electronics Limited announced on December 10, 2026, that it received additional defence orders totaling Rs 755 crore since November 13 across electronic warfare, communication systems, avionics, and tank subsystems. Concurrently, BEL inked a strategic MoU with Rail Vikas Nigam Limited (RVNL) to collaborate on railway electronics, metro signaling, and AI systems.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "Provides decisive accumulation support near the upper boundary of its short-term consolidation shelf.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-close-ril-financials-drag-sensex-673-pts-lower-126121000854_1.html",
+      "publishedAt": "2026-12-10T10:15:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HAL",
+      "headline": "HAL hits fresh 52-week high after bagging Rs 650-crore Coast Guard Dornier upgrade contract from Defence Ministry",
+      "summary": "The Ministry of Defence signed a Rs 650-crore contract under the 'Buy (Indian)' category with Hindustan Aeronautics Limited on December 9, 2026, for procuring, installing, and integrating upgraded Electro-Optical Infra-Red (EO/IR) systems on 32 Indian Coast Guard Dornier aircraft, boosting HAL's Kanpur unit workload by up to 35,000 man-hours.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "Confirms multi-week base breakout above previous swing highs with substantial turnover expansion.",
+      "sourceName": "Livemint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/hal-share-price-jumps-5-to-52-week-high-after-650-crore-defence-contract-stock-up-32-in-6-months-what-lies-ahead-11765345717462.html",
+      "publishedAt": "2026-12-10T09:30:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "PTCIL",
+      "headline": "PTC Industries surges after securing IAF Project Sanction Order for 1,000 kg Aerial Bomb under Make-II",
+      "summary": "The Indian Air Force on December 10, 2026, issued a Project Sanction Order to PTC Industries under the Ministry of Defence's Make-II initiative and DAP 2020 to design, develop, and manufacture complete prototypes of an indigenous 1,000 kg Aerial Bomb over a 24-month horizon.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "This week",
+      "impact": "Expands company scope from sub-tier parts supplier to tier-1 defense system integrator, sustaining breakout momentum.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/defence/ptc-industries-gets-iaf-order-to-develop-1000-kg-aerial-bomb-24-month-timeline/articleshow/136625828.cms",
+      "publishedAt": "2026-12-10T09:25:23Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HFCL",
+      "headline": "HFCL hits 5% upper circuit as board approves demerger of EPC and Systems business into listed subsidiary",
+      "summary": "HFCL's board approved a Scheme of Arrangement on December 9, 2026, to demerge its Engineering, Procurement, and Construction (EPC) and System Integration unit into HFCL Connectivity Systems Ltd (HCSL). Shareholders are set to receive 1 share of HCSL for every 10 HFCL shares held upon regulatory clearances, allowing HFCL to operate purely as an optical fibre and telecom product manufacturer.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Corporate action",
+      "timeHorizon": "This week",
+      "impact": "Triggers a high-volume gap-up reversal off key swing support, reigniting upside momentum on structural restructuring.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/hfcl-hits-5-upper-circuit-on-board-nod-for-hfcl-connectivity-demerger-126121000293_1.html",
+      "publishedAt": "2026-12-10T05:28:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "MPHASIS",
+      "headline": "Mphasis slides 3% following Rs 5,545 crore block deal as promoter Blackstone divests stake",
+      "summary": "Nearly 2.26 crore equity shares of Mphasis, representing approximately 11.8% of the company's equity capital, traded on the NSE block window on December 10, 2026, at an average execution price of Rs 2,450.1 per share as promoter entity Blackstone trimmed its holding to roughly 20%.",
       "sentiment": "Negative",
       "importance": "High",
-      "catalystType": "Other",
-      "timeHorizon": "This week",
-      "impact": "Missing the headline prototype contract caps near-term valuation re-rating, forcing BEL into range-bound base consolidation.",
-      "sourceName": "MiGFlug",
-      "sourceUrl": "https://migflug.com/jetflights/amca-prototypes-bharat-forge-team-wins-indias-stealth-fighter-bid/",
-      "publishedAt": "2026-12-08T12:00:00Z"
+      "catalystType": "Block deal",
+      "timeHorizon": "Today",
+      "impact": "Heavy volume distribution at a discount breaks the immediate 20-day moving average support, initiating a corrective drift.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/blackstone-to-divest-9-in-mphasis-for-rs-4-2k-crore/articleshow/136618451.cms",
+      "publishedAt": "2026-12-10T04:17:00Z"
     },
     {
       "category": "stock",
       "symbol": "TRENT",
-      "headline": "Trent Faces Supply Overhang Ahead of BSE Sensex Exclusion on December 21",
-      "summary": "Trent saw profit booking after touching 52-week highs near ₹3,487 as passive fund rebalancing looms. Shriram Finance will replace Trent in the 30-share BSE Sensex effective December 21, 2026, triggering anticipated passive institutional outflows.",
-      "sentiment": "Negative",
-      "importance": "High",
+      "headline": "Trent schedules JP Morgan investor meet amid impending BSE Sensex exclusion on December 21",
+      "summary": "Trent Limited filed a SEBI Regulation 30 disclosure confirming a one-on-one institutional interaction with JP Morgan scheduled for December 10, 2026. The stock faced soft trading as passive institutional funds position ahead of the December 21, 2026 BSE index rebalancing, where Shriram Finance replaces Trent in the 30-stock Sensex.",
+      "sentiment": "Mixed",
+      "importance": "Medium",
       "catalystType": "Index change",
       "timeHorizon": "Watch",
-      "impact": "Index-related selling pressure favors patient pullback watching rather than aggressive breakout buying until post-reconstitution settlement.",
-      "sourceName": "ET BFSI",
-      "sourceUrl": "https://bfsi.economictimes.indiatimes.com/news/financial-services/shriram-finance-to-enter-bse-sensex-trent-to-exit-from-december-21/136050106",
-      "publishedAt": "2026-11-22T04:30:00Z"
+      "impact": "Index exclusion supply overhang suggests range-bound consolidation between Rs 3,250 and Rs 3,450 rather than an immediate breakout.",
+      "sourceName": "Livemint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/trent-share-price-today-10-dec-2026-11765343468514.html",
+      "publishedAt": "2026-12-10T11:00:00Z"
     },
     {
       "category": "stock",
-      "symbol": "POWERGRID",
-      "headline": "Power Grid Advances ₹31,427-Crore Leh Green Energy Transmission Corridor Project",
-      "summary": "Power Grid Corporation of India reinforced order visibility after securing the massive ₹31,427.54-crore transmission network scheme to evacuate 7.5 GW of solar and wind power from Leh (Ladakh), alongside approving ₹373.86 crore regional optical ground-wire capex.",
+      "symbol": "OLAELEC",
+      "headline": "Ola Electric extends two-day surge to 12% following Mukul Agrawal's 1.09% stake acquisition disclosure",
+      "summary": "Exchange shareholding disclosures revealed prominent investor Mukul Mahavir Agrawal accumulated 5.43 crore shares (1.09% equity) in Ola Electric Mobility, sparking a 12% two-session rebound despite broader pressure from lower month-on-month Vahan vehicle registrations reported for November.",
       "sentiment": "Positive",
       "importance": "Medium",
-      "catalystType": "Order win",
+      "catalystType": "Ownership",
       "timeHorizon": "This week",
-      "impact": "Major order expansion reinforces leadership in defensive power cyclicals, keeping price action tight near resistance pivots.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/sensex-jumps-500-points-as-nifty-crosses-26000-today-126120900331_1.html",
-      "publishedAt": "2026-12-09T10:44:00Z"
-    },
-    {
-      "category": "market",
-      "symbol": "NIFTY50",
-      "headline": "FIIs Turn Net Buyers of ₹3,412 Crore as Indices Await US Federal Reserve Verdict",
-      "summary": "Foreign institutional investors broke a multi-day outflow streak by purchasing ₹3,412.23 crore in Indian cash equities on December 9, keeping Nifty holding above the 25,950 mark ahead of the FOMC policy rate decision.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "This week",
-      "impact": "Renewed institutional cash buying reduces the probability of deep index drawdowns, keeping dip-buying tactics valid on tight bases.",
-      "sourceName": "Upstox",
-      "sourceUrl": "https://upstox.com/news/market-news/market-wrap-dec-9-sensex-nifty50-close-flat-nifty-smallcap-100-outshines-eternal-hcltech-lead-gains/",
-      "publishedAt": "2026-12-09T10:44:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "GODREJPROP",
-      "headline": "Godrej Properties Inks ₹10,000-Crore Telangana Residential Development Agreement",
-      "summary": "Godrej Properties entered a memorandum of understanding with the Government of Telangana to invest ₹10,000 crore across four major residential ventures over the next six years, generating substantial regional employment.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Corporate action",
-      "timeHorizon": "Watch",
-      "impact": "Massive pipeline expansion creates long-term pre-sales visibility, though immediate price action remains range-bound pending launch schedules.",
-      "sourceName": "Financial Express",
-      "sourceUrl": "https://www.financialexpress.com/market/stocks-to-watch-today-vedanta-aluminium-godrej-properties-hudco-and-more-in-focus-4069812/",
-      "publishedAt": "2026-12-09T02:44:00Z"
+      "impact": "High-profile marquee investor entry triggers strong short-covering volume off historical cycle lows.",
+      "sourceName": "Livemint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/ola-electric-shares-jump-12-in-2-days-after-mukul-agrawals-entry-up-20-in-1-week-is-a-turnaround-coming-do-you-own-11765352467140.html",
+      "publishedAt": "2026-12-10T09:45:00Z"
     },
     {
       "category": "stock",
       "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard Navigates High F&O MWPL Levels Amid Mega-Shipyard Headwinds",
-      "summary": "Cochin Shipyard remains restricted near F&O ban position thresholds (>105% MWPL) while industrial reports highlight hurdles in formalizing the proposed large-scale container shipbuilding joint venture with South Korea's HD Hyundai at Thoothukudi.",
+      "headline": "Cochin Shipyard pares early morning gains to settle lower amid sector rotation and market pullbacks",
+      "summary": "Shares of Cochin Shipyard rose 1.5% in early trade on December 10, 2026, before paring gains to trade down nearly 1% around Rs 1,136. While HAL led aerospace defence upward, naval shipbuilders experienced profit booking, with COCHINSHIP currently consolidating roughly 38% below its 52-week peak.",
       "sentiment": "Neutral",
       "importance": "Medium",
-      "catalystType": "Other",
+      "catalystType": "Macro/flows",
       "timeHorizon": "This week",
-      "impact": "Derivative leverage constraints and uncertain tie-up timelines mean swing breakout trades lack institutional volume confirmation.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/news/hyundai-cochin-shipyard-setback-exposes-gaps-in-india-s-maritime-ambitions-126120801261_1.html",
-      "publishedAt": "2026-12-08T17:17:00Z"
+      "impact": "Testing the horizontal Rs 1,120-1,130 support base; requires higher-volume accumulation before attempting a breakout.",
+      "sourceName": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/stock-news/defence-stocks-pare-early-gains-as-cochin-shipyard-and-mazagon-dock-slip-while-hal-hits-52-week-high/",
+      "publishedAt": "2026-12-10T07:17:00Z"
+    },
+    {
+      "category": "market",
+      "symbol": "NIFTY",
+      "headline": "NSE circular approves 7 new stocks for F&O entry effective December 30, 2026",
+      "summary": "The National Stock Exchange announced through a circular on December 9, 2026, that seven additional securities—including Groww, Cupid, Lenskart, TD Power Systems, Wockhardt, HBL Engineering, and Lloyds Metals—will become eligible for derivative trading starting December 30, 2026, upon quarter sigma verification.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Regulatory",
+      "timeHorizon": "Watch",
+      "impact": "Derivatives inclusion typically enhances institutional liquidity and narrows bid-ask spreads for potential swing setups.",
+      "sourceName": "Upstox",
+      "sourceUrl": "https://upstox.com/news/market-news/stocks/cupid-groww-lenskart-among-7-stocks-set-to-enter-nses-fo-segment-from-dec-30/",
+      "publishedAt": "2026-12-09T18:20:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "PCJEWELLER",
+      "headline": "PC Jeweller concludes Rs 520 crore QIP allotment at Rs 13.65 per share",
+      "summary": "PC Jeweller Limited's QIP committee approved the allotment of 38.11 crore equity shares on December 10, 2026, to qualified institutional buyers, successfully raising Rs 520.30 crore at Rs 13.65 per share (a 4.75% discount to the SEBI floor price of Rs 14.33).",
+      "sentiment": "Neutral",
+      "importance": "Low",
+      "catalystType": "Corporate action",
+      "timeHorizon": "Watch",
+      "impact": "Dilution discount absorbs immediate buying pressure, anchoring near-term price action near the issue price band.",
+      "sourceName": "Mint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/pc-jeweller-shares-up-75-in-6-months-stock-dips-as-hawkish-us-fed-puts-pressure-on-gold-silver-rates-buy-or-sell-11765345759795.html",
+      "publishedAt": "2026-12-10T05:24:00Z"
     },
     {
       "category": "stock",
       "symbol": "CGPOWER",
-      "headline": "Macquarie Backs CG Power on T&D Upside as Stock Consolidates at ₹800 Resistance",
-      "summary": "Macquarie reaffirmed an Outperform outlook on capital goods leaders, pointing to up to 33% upside for CG Power on accelerating power transmission and distribution capex, even as short-term technical oscillators signal sideways consolidation.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Rating change",
-      "timeHorizon": "This week",
-      "impact": "Bullish institutional research provides underlying accumulation support while price forms the right side of a multi-week cup base.",
-      "sourceName": "Financial Express",
-      "sourceUrl": "https://www.financialexpress.com/market/lt-cg-power-to-bel-macquarie-sees-up-to-33-upside-in-select-power-defence-stocks-4067323/",
-      "publishedAt": "2026-12-07T05:02:00Z"
+      "headline": "CG Power executes ESOP share allotment as stock consolidates inside multi-week base",
+      "summary": "CG Power and Industrial Solutions notified exchanges on December 9, 2026, of an allotment of 18,000 equity shares under its 2021 ESOP scheme at an exercise price of Rs 722.50. The stock continues to coil between Rs 800 and Rs 830 with 29-Dec option implied volatility hovering near 31.7%.",
+      "sentiment": "Neutral",
+      "importance": "Low",
+      "catalystType": "Corporate action",
+      "timeHorizon": "Watch",
+      "impact": "Tight price volatility contraction within an ascending channel indicates an ongoing base-building phase.",
+      "sourceName": "Chola Securities",
+      "sourceUrl": "https://www.cholasecurities.com/wealth-management/stocks/cg-power-and-industrial-solutions-ltd-cgpower/stock-overview/INE067A01029",
+      "publishedAt": "2026-12-09T05:28:00Z"
     }
   ],
-  "disclaimer": "This intelligence brief is published solely for educational and research purposes within swing trading frameworks. Alpha Swing AI does not provide financial advice, stock recommendations, or price targets. Securities trading involves substantial capital risk.",
+  "disclaimer": "This report is compiled strictly for informational, educational, and analytical workspace purposes by Alpha Swing AI. It does not constitute investment advice, equity research, financial endorsement, or buy/sell recommendations under SEBI regulations. Swing trading carries substantial capital risks.",
   "sources": []
 }
