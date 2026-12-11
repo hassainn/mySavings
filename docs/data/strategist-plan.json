@@ -1,87 +1,68 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:14:28.971Z",
-  "sessionDate": "2026-12-10",
+  "generatedAt": "2026-12-11T04:45:49.235Z",
+  "sessionDate": "2026-12-11",
   "status": "ready",
-  "scanGeneratedAt": "2026-12-10T01:50:51.424Z",
-  "gate": "CAUTION",
-  "breadthScore": 46,
-  "verdict": "Watch only. Wait for broader confirmation.",
+  "scanGeneratedAt": "2026-12-11T04:45:35.539Z",
+  "gate": "WEAK",
+  "breadthScore": 40,
+  "verdict": "No new buys. Observe and protect capital.",
   "ideas": [
     {
       "symbol": "360ONE",
       "name": "360 One Wam",
-      "pattern": "20-day breakout",
-      "confidence": 99,
-      "state": "Watch",
-      "scanState": "Triggered",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 1285,
-      "entryTrigger": 1256.25,
-      "stop": 1188.55,
-      "target2R": 1391.65,
-      "evidence": [
-        "Price above EMA21, SMA50 and SMA200",
-        "Close cleared the prior 20-session high",
-        "New trailing-year price high",
-        "1.18× 20-day average volume"
-      ]
-    },
-    {
-      "symbol": "63MOONS",
-      "name": "63 Moons Technologies",
-      "pattern": "Near breakout",
+      "pattern": "Double bottom",
       "confidence": 99,
       "state": "Watch",
       "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 1003,
-      "entryTrigger": 1006,
-      "stop": 912.78,
-      "target2R": 1192.45,
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 1264,
+      "entryTrigger": 1286.28,
+      "stop": 1217.48,
+      "target2R": 1423.9,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
-        "Within 1.5% of the 20-session pivot",
-        "26.24× 20-day average volume",
-        "RSI 63 supports momentum without extreme extension"
+        "1.49× 20-day average volume",
+        "RSI 62 supports momentum without extreme extension",
+        "MACD is above signal and zero line"
       ]
     },
     {
       "symbol": "AAREYDRUGS",
       "name": "AAREY DRUGS & PHARM LTD",
-      "pattern": "Double bottom",
+      "pattern": "SEPA breakout",
       "confidence": 99,
       "state": "Watch",
-      "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 111.75,
+      "scanState": "Triggered",
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 117.21,
       "entryTrigger": 117.02,
-      "stop": 105.77,
-      "target2R": 139.51,
+      "stop": 105.94,
+      "target2R": 139.17,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
-        "1.56× 20-day average volume",
-        "RSI 56 supports momentum without extreme extension",
-        "Two aligned swing lows with neckline pressure"
+        "Close cleared the prior 20-session high",
+        "New trailing-year price high",
+        "4.49× 20-day average volume"
       ]
     },
     {
-      "symbol": "AARTIDRUGS",
-      "name": "Aarti Drugs",
-      "pattern": "Double bottom",
+      "symbol": "AARTIPHARM",
+      "name": "Aarti Pharmalabs",
+      "pattern": "SEPA breakout",
       "confidence": 99,
       "state": "Watch",
-      "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 533.8,
-      "entryTrigger": 551.3,
-      "stop": 515.31,
-      "target2R": 623.29,
+      "scanState": "Triggered",
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 1165,
+      "entryTrigger": 1154.15,
+      "stop": 1060.22,
+      "target2R": 1342.01,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
-        "RSI 63 supports momentum without extreme extension",
-        "MACD is above signal and zero line",
-        "Two aligned swing lows with neckline pressure"
+        "Close cleared the prior 20-session high",
+        "New trailing-year price high",
+        "2.27× 20-day average volume"
       ]
     },
     {
@@ -91,16 +72,54 @@
       "confidence": 99,
       "state": "Watch",
       "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 114.38,
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 114.6,
       "entryTrigger": 115.58,
-      "stop": 113.83,
-      "target2R": 119.06,
+      "stop": 113.95,
+      "target2R": 118.82,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
         "Within 1.5% of the 20-session pivot",
-        "1.51× 20-day average volume",
-        "RSI 64 supports momentum without extreme extension"
+        "RSI 59 supports momentum without extreme extension",
+        "MACD is above signal and zero line"
+      ]
+    },
+    {
+      "symbol": "ABSLLIQUID",
+      "name": "ABSL CRISIL Liquid Overnight ETF",
+      "pattern": "Near breakout",
+      "confidence": 99,
+      "state": "Watch",
+      "scanState": "Armed",
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 1000.01,
+      "entryTrigger": 1006,
+      "stop": 1005.96,
+      "target2R": 1006.08,
+      "evidence": [
+        "Price above EMA21, SMA50 and SMA200",
+        "Within 1.5% of the 20-session pivot",
+        "RSI 56 supports momentum without extreme extension",
+        "MACD is above signal and zero line"
+      ]
+    },
+    {
+      "symbol": "ABSLNN50ET",
+      "name": "ABSL NN50 ETF",
+      "pattern": "Near breakout",
+      "confidence": 99,
+      "state": "Watch",
+      "scanState": "Armed",
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 77.66,
+      "entryTrigger": 78.69,
+      "stop": 75.34,
+      "target2R": 85.39,
+      "evidence": [
+        "Price above EMA21, SMA50 and SMA200",
+        "Within 1.5% of the 20-session pivot",
+        "1.57× 20-day average volume",
+        "RSI 59 supports momentum without extreme extension"
       ]
     },
     {
@@ -110,11 +129,11 @@
       "confidence": 99,
       "state": "Watch",
       "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 1332.2,
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 1337.9,
       "entryTrigger": 1369.37,
-      "stop": 1288.06,
-      "target2R": 1531.98,
+      "stop": 1288,
+      "target2R": 1532.1,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
         "MACD is above signal and zero line",
@@ -123,83 +142,74 @@
       ]
     },
     {
-      "symbol": "ACUTAAS",
-      "name": "ACUTAAS CHEMICALS LIMITED",
+      "symbol": "AEGISVOPAK",
+      "name": "AEGIS VOPAK TERMINALS LTD",
       "pattern": "Near breakout",
       "confidence": 99,
       "state": "Watch",
       "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 4350,
-      "entryTrigger": 4381.38,
-      "stop": 4116.38,
-      "target2R": 4911.38,
+      "asOf": "2026-12-10T00:00:00+05:30",
+      "close": 313.6,
+      "entryTrigger": 321.27,
+      "stop": 299.04,
+      "target2R": 365.74,
       "evidence": [
         "Price above EMA21, SMA50 and SMA200",
         "Within 1.5% of the 20-session pivot",
-        "MACD is above signal and zero line",
-        "Two aligned swing lows with neckline pressure"
-      ]
-    },
-    {
-      "symbol": "AETHER",
-      "name": "Aether Industries",
-      "pattern": "Near breakout",
-      "confidence": 99,
-      "state": "Watch",
-      "scanState": "Armed",
-      "asOf": "2026-12-09T00:00:00+05:30",
-      "close": 1961.2,
-      "entryTrigger": 1986.78,
-      "stop": 1828.94,
-      "target2R": 2302.47,
-      "evidence": [
-        "Price above EMA21, SMA50 and SMA200",
-        "Within 1.5% of the 20-session pivot",
-        "MACD is above signal and zero line",
-        "Two aligned swing lows with neckline pressure"
+        "1.32× 20-day average volume",
+        "MACD is above signal and zero line"
       ]
     }
   ],
   "cautions": [
     {
-      "symbol": "TCS",
-      "reason": "Near breakout"
+      "symbol": "VSSL",
+      "reason": "SEPA breakout"
     },
     {
-      "symbol": "SIGMAADV",
+      "symbol": "SHALPAINTS",
+      "reason": "SEPA breakout"
+    },
+    {
+      "symbol": "ZENTEC",
       "reason": "Double bottom"
     },
     {
-      "symbol": "ITCHOTELS",
+      "symbol": "ASTRAMICRO",
       "reason": "Double bottom"
     },
     {
-      "symbol": "LIQUIDADD",
-      "reason": "20-day breakout"
-    },
-    {
-      "symbol": "CRAFTSMAN",
+      "symbol": "RKFORGE",
       "reason": "Near breakout"
     },
     {
-      "symbol": "KPRMILL",
+      "symbol": "HAL",
+      "reason": "Double bottom"
+    },
+    {
+      "symbol": "SBC",
       "reason": "Near breakout"
     },
     {
-      "symbol": "HEALTHIETF",
-      "reason": "Near breakout"
-    },
-    {
-      "symbol": "NIFTYADD",
-      "reason": "Near breakout"
+      "symbol": "ALBERTDAVD",
+      "reason": "Double bottom"
     }
   ],
   "observations": [
     {
       "symbol": "360ONE",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1285; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
+      "observation": "Latest scanned close 1264; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+    },
+    {
+      "symbol": "63MOONS",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "AAREYDRUGS",
+      "previousState": "Watch",
+      "observation": "Latest scanned close 117.21; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
     },
     {
       "symbol": "AARTIDRUGS",
@@ -209,37 +219,27 @@
     {
       "symbol": "ABGSEC",
       "previousState": "Watch",
-      "observation": "Latest scanned close 114.38; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "ABSLNN50ET",
-      "previousState": "Watch",
-      "observation": "No newer scan observation; outcome unknown."
+      "observation": "Latest scanned close 114.6; scanner state Armed. This is not an executed trade or an intraday stop/target check."
     },
     {
       "symbol": "ACE",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1332.2; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "Latest scanned close 1337.9; scanner state Armed. This is not an executed trade or an intraday stop/target check."
     },
     {
-      "symbol": "ACI",
+      "symbol": "ACUTAAS",
       "previousState": "Watch",
-      "observation": "No newer scan observation; outcome unknown."
-    },
-    {
-      "symbol": "AERONEU",
-      "previousState": "Watch",
-      "observation": "No newer scan observation; outcome unknown."
+      "observation": "Latest scanned close 4277; scanner state Armed. This is not an executed trade or an intraday stop/target check."
     },
     {
       "symbol": "AETHER",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1961.2; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-09",
+  "previousSession": "2026-12-10",
   "intelligenceGeneratedAt": "2026-12-10T18:11:43.103Z",
-  "commentary": "With breadth at 46 and the Nifty falling 243 points amid hawkish central bank headwinds, William O'Neil's market-direction rules dictate strict defensive capital preservation. Stan Weinstein's stage analysis prohibits chasing breakouts during distribution days in benchmark indices. While general market weakness exerts downward drag, authentic market leaders display relative strength by refusing to break lower and consolidating tightly above rising 30-week averages. In this cautious climate, Mark Minervini's progressive exposure strategy demands waiting for genuine institutional confirmation, rationing risk, and strictly capping candidates showing earnings deceleration or poor bottom-line fundamentals at Watch status.",
+  "commentary": "With market breadth deteriorating to a weak score of 40 and benchmark indices breaking lower on hawkish central bank headwinds, William O'Neil's market-direction discipline dictates capital preservation and progressive exposure. Stan Weinstein's stage analysis cautions against buying breakouts in a market undergoing distribution, as even constructive setups face elevated failure rates. When the general tide recedes, leading stocks often decouple briefly before succumbing. Traders must stay defensive, refrain from aggressive deployment, restrict watchlist candidates to confirmed Stage 2 leaders showing accelerating earnings, and ruthlessly cut losses if designated pivots fail.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -252,96 +252,88 @@
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Trading above EMA21, SMA50, and SMA200 after clearing a 20-session high on 1.18× volume. Relative strength remains resilient near 52-week highs, though the pattern lacks a tight multi-contraction VCP signature ahead of the breakout.",
+        "technical": "Completing a double-bottom structure with price positioned above rising 21 EMA, 50 SMA, and 200 SMA. Volume expanded to 1.49x average, while RSI at 62 confirms constructive momentum without being overbought. Relative strength remains resilient.",
         "epsGrowth": [
-          "Q2 FY27 -6%",
-          "Q1 FY27 +16%"
+          "Q2 FY27 -5%",
+          "Q1 FY27 +12%"
         ],
         "revenueGrowth": "+14%",
         "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "AUM scaled to ₹9 lakh crore with ARR rising 27.5%, but mark-to-market treasury drags lowered reported PAT by 5% and diluted EPS by 6% in Q2 FY27. Despite a 60% operating margin, earnings deceleration breaches O'Neil CANSLIM requirements.",
+        "fundamental": "Annual recurring revenue provides stability, but recent net profit contracted by 4.88% YoY in Q2 FY27 due to MTM headwinds. Operating profit margin remains robust near 59%, yet sub-15% top-line expansion fails CANSLIM criteria.",
         "verdict": "Watch",
-        "risk": "Failure below 1188.55 invalidates the 20-day breakout pivot; cut immediately to protect capital."
-      },
-      "63MOONS": {
-        "stage": "Stage 2 advancing",
-        "technical": "Consolidating within 1.5% of its 1006 pivot, supported by a massive 26.24× volume surge. Holds firmly above EMA21, SMA50, and SMA200 with RSI at 63, exhibiting powerful pocket pivot volume accumulation characteristics.",
-        "epsGrowth": [
-          "Q2 FY27 Negative",
-          "Q1 FY27 Negative"
-        ],
-        "revenueGrowth": "+650%",
-        "earningsTrend": "Negative",
-        "growthQualified": "No",
-        "fundamental": "Explosive top-line surge (+650% YoY to ₹153 crore) driven by cybersecurity subsidiary 63SATS is offset by persistent operating losses (EBITDA loss of ₹88 crore) and negative ROE (-2.0%). Fails CANSLIM net profitability hurdles.",
-        "verdict": "Watch",
-        "risk": "Violation of the 912.78 stop level confirms a failed breakout; exit immediately to avert steep drawdowns."
+        "risk": "Thesis breaks on a drop below the 1217.48 swing low; enforce strict stop discipline if broader financial indices weaken."
       },
       "AAREYDRUGS": {
-        "stage": "Stage 1 base",
-        "technical": "Forming a double-bottom base with neckline resistance at 117.02, trading above EMA21, SMA50, and SMA200 on 1.56× volume. RSI 56 shows constructive momentum, though the base structure remains within a cyclical accumulation zone.",
+        "stage": "Stage 2 advancing",
+        "technical": "Cleared prior 20-session highs to print a fresh 52-week peak on huge volume expansion of 4.49x average. Moving average alignment satisfies Minervini's Trend Template, though high beta increases whipsaw risk.",
         "epsGrowth": [
-          "Q2 FY27 +19%",
-          "Q1 FY27 -25%",
-          "Q4 FY26 +231%"
+          "Q2 FY27 +34%",
+          "Q1 FY27 -18%"
         ],
         "revenueGrowth": "+5%",
-        "earningsTrend": "Decelerating",
-        "growthQualified": "No",
-        "fundamental": "Operating margins remain razor-thin at ~2-3% alongside modest 5% top-line growth. While Q2 FY27 EPS rebounded 19% YoY, the erratic profit trajectory and low institutional sponsorship fail Minervini and O'Neil growth qualification thresholds.",
-        "verdict": "Watch",
-        "risk": "Close below 105.77 breaches the double-bottom swing support; cut losses immediately."
-      },
-      "AARTIDRUGS": {
-        "stage": "Stage 2 advancing",
-        "technical": "Emerging from a double bottom above all key moving averages with RSI 63 and positive MACD alignment. Volume expansion supports neckline clearance near 551.30, marking an early Stage 2 breakout from a sound base.",
-        "epsGrowth": [
-          "Q2 FY27 +83%",
-          "Q1 FY27 -7%"
-        ],
-        "revenueGrowth": "+27%",
-        "earningsTrend": "Accelerating",
+        "earningsTrend": "Steady",
         "growthQualified": "Partial",
-        "fundamental": "Delivered a stellar Q2 FY27 turnaround with EPS surging 83% and sales climbing 27% YoY. Operating margins expanded 370 bps to a multi-year peak of 16.6% on export formulation strength. Manageable leverage and improving ROCE support the rebound.",
-        "verdict": "Constructive",
-        "risk": "Breach below 515.31 invalidates the base pattern and support; cut without hesitation."
+        "fundamental": "While Q2 profit surged 34% YoY, top-line growth was sluggish at 5%. Subdued ROCE of 5.6%, operating margins under 2%, and high trading mix expose weak institutional quality.",
+        "verdict": "Watch",
+        "risk": "Fails if price slips below the 105.94 support pivot; exit immediately to prevent deep drawdowns in low-liquidity small caps."
+      },
+      "AARTIPHARM": {
+        "stage": "Stage 2 advancing",
+        "technical": "Textbook SEPA breakout to fresh 52-week highs on 2.27x volume. Price trades comfortably above rising 21 EMA, 50 SMA, and 200 SMA, displaying dominant relative strength against a declining benchmark.",
+        "epsGrowth": [
+          "Q2 FY27 +156%",
+          "Q1 FY27 +65%"
+        ],
+        "revenueGrowth": "+46%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Exceptional CANSLIM credentials driven by CDMO expansion. Q2 revenue leaped 46% YoY to ₹610 Cr while net profit surged 156% YoY with strong operating margins exceeding 20% and controlled leverage.",
+        "verdict": "Leading",
+        "risk": "Invalidated if price breaches 1060.22 pivot support; cap risk tightly under Minervini rules given the weak broader market gate."
       },
       "ABGSEC": {
         "stage": "Unclear",
-        "technical": "Trading above EMA21, SMA50, and SMA200 on 1.51× volume within 1.5% of its 115.58 pivot. However, as an exchange-traded sovereign bond instrument, it lacks the speculative volatility and accumulation dynamics of true equity market leaders.",
+        "technical": "Trading above key moving averages near a 20-session consolidation pivot with neutral momentum (RSI 59). Lacks individual stock momentum characteristics due to its sovereign debt mandate.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "ABGSEC is a debt ETF tracking sovereign Government of India bonds, possessing no corporate earnings, revenue, margins, or ROE. It falls completely outside CANSLIM and SEPA equity growth criteria.",
+        "fundamental": "not verified",
         "verdict": "Avoid",
-        "risk": "Break below 113.83 signals bond yield spikes or duration loss; close exposure promptly."
+        "risk": "Thesis fails if yields spike sharply, breaching the 113.95 pivot floor."
       },
-      "ACE": {
-        "stage": "Stage 2 advancing",
-        "technical": "Textbook 25.7% cup with a 4.5% handle in the upper half of its base. Price holds firmly above rising EMA21, SMA50, and SMA200 with MACD confirmation, demonstrating exceptional relative strength while the general market pulls back.",
+      "ABSLLIQUID": {
+        "stage": "Unclear",
+        "technical": "Flat baseline typical of overnight money market instruments. Moving averages compress tightly with minimal price variance and negligible directional beta.",
         "epsGrowth": [
-          "Q2 FY27 +83%",
-          "Q1 FY27 +22%"
+          "not verified"
         ],
-        "revenueGrowth": "+19%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Partial",
-        "fundamental": "Commands a dominant 63% crane market share with robust ~20% operating margins and ROCE of 31.6%. Accelerating Q2 FY27 EPS growth (+83%) and virtually debt-free balance sheet make it a premier CANSLIM capital goods beneficiary.",
-        "verdict": "Leading",
-        "risk": "Drop beneath 1288.06 violates the handle low and moving averages; execute strict exit."
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "not verified",
+        "verdict": "Avoid",
+        "risk": "Non-directional cash proxy; risk is purely opportunity cost below 1005.96."
+      },
+      "ABSLNN50ET": {
+        "stage": "Unclear",
+        "technical": "Hovering near a 20-session pivot above major moving averages on 1.57x volume. RSI at 59 shows stability, but broader market weakness limits immediate index beta upside.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "not verified",
+        "verdict": "Avoid",
+        "risk": "Setup invalidates if index selling drags price below the 75.34 swing stop."
       }
     }
   },
   "history": [
-    {
-      "sessionDate": "2026-12-04",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-12-05",
       "gate": "CAUTION",
@@ -371,6 +363,11 @@
       "sessionDate": "2026-12-10",
       "gate": "CAUTION",
       "verdict": "Watch only. Wait for broader confirmation."
+    },
+    {
+      "sessionDate": "2026-12-11",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
     }
   ]
 }
