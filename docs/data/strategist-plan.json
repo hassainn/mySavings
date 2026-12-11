@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T06:00:07.807Z",
-  "sessionDate": "2026-12-11",
+  "generatedAt": "2026-12-11T18:42:24.561Z",
+  "sessionDate": "2026-12-12",
   "status": "ready",
   "scanGeneratedAt": "2026-12-11T04:45:35.539Z",
   "gate": "WEAK",
@@ -199,47 +199,47 @@
     {
       "symbol": "360ONE",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1264; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "63MOONS",
-      "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "AAREYDRUGS",
       "previousState": "Watch",
-      "observation": "Latest scanned close 117.21; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "AARTIDRUGS",
+      "symbol": "AARTIPHARM",
       "previousState": "Watch",
-      "observation": "Latest scanned close 533.8; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "ABGSEC",
       "previousState": "Watch",
-      "observation": "Latest scanned close 114.6; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ABSLLIQUID",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ABSLNN50ET",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "ACE",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1337.9; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "ACUTAAS",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 4277; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "AETHER",
+      "symbol": "AEGISVOPAK",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-10",
+  "previousSession": "2026-12-11",
   "intelligenceGeneratedAt": "2026-12-10T18:11:43.103Z",
-  "commentary": "With market breadth deteriorating to a weak score of 40 and the Nifty 50 posting a sharp distribution day down 0.94% amid Fed tightening headwinds, disciplined risk management takes absolute priority. Stan Weinstein's stage framework and O'Neil's market-direction rule instruct that when the general market gate is weak, institutional distribution rises and breakout failure rates spike. We enforce progressive exposure, sharply constrain position sizes, and demand flawless alignment of Stage 2 technical pivots with verified accelerating fundamentals. Only pristine leadership with true CANSLIM earnings acceleration deserves capital consideration; unverified or decelerating candidates are capped at watch or avoided, keeping cash preservation paramount.",
+  "commentary": "With market breadth deteriorating to a weak 40% score and benchmark indices retreating sharply under global monetary tightening, O'Neil's market-direction discipline and Weinstein's Stage Analysis dictate defensive restraint. A confirmed market pullback places an uphill battle on prospective breakouts, as three out of four equities ultimately track the broader averages. Jesse Livermore's timeless rule to respect general market currents takes precedence over isolated patterns. In this WEAK gate environment, exposure must remain strictly throttled, cash preserved, and stops kept razor-sharp. Only select names with accelerating institutional-grade earnings warrant attention, while broad index and debt trackers offer portfolio shelter rather than CANSLIM leadership.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,97 +248,95 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "analyst": "SEPA, CANSLIM, Stage Analysis, Darvas Box & Livermore Discipline",
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Completing a constructive double bottom base above rising 21-day EMA, 50-day SMA, and 200-day SMA. Volume expansion of 1.49x on entry trigger with RSI at 62 confirms bullish momentum, but the broader weak market demands tight pivot validation.",
+        "technical": "Forming a constructive double-bottom pivot above rising 21 EMA, 50 SMA, and 200 SMA. Volume is 1.49x average with RSI 62 and positive MACD confirming steady upside momentum.",
         "epsGrowth": [
-          "Q2 FY27 -4.4%",
-          "Q1 FY27 +14.8%"
+          "Q2 FY27 -6%",
+          "Q1 FY27 +15%",
+          "Q4 FY26 +12%"
         ],
-        "revenueGrowth": "+4.8%",
+        "revenueGrowth": "+4%",
         "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Wealth management ARR assets remain resilient, but latest net profit dipped 4.4% YoY while top-line expansion slowed to 4.8%. Return on equity sits near 16.9%, yet decelerating quarterly bottom-line metrics fail O'Neil's stringent CANSLIM baseline.",
+        "fundamental": "AUM grew 31% YoY to INR 9 lakh crore, but quarterly net profit fell ~5.5% YoY due to mark-to-market hits. Sales growth slowed to 4%, missing CANSLIM acceleration criteria.",
         "verdict": "Watch",
-        "risk": "Fails below stop trigger at 1217.48. Cut loss immediately if price breaches the 50-day SMA on distribution volume."
+        "risk": "Failure to hold stop trigger at 1217.48 invalidates double-bottom structure, requiring immediate defensive stop execution."
       },
       "AAREYDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Surging into a fresh 52-week high on an explosive 4.49x volume breakout above its 20-day base. Price is aligned above all key moving averages, demonstrating exceptional short-term relative strength against a slipping benchmark.",
+        "technical": "Cleared 20-session resistance to mark a fresh 52-week high backed by heavy 4.49x volume. Upward trend template remains intact above advancing 21 EMA, 50 SMA, and 200 SMA.",
         "epsGrowth": [
-          "Q2 FY27 +19.4%",
-          "Q1 FY27 -25.6%"
+          "Q2 FY27 +19%",
+          "Q1 FY27 +80%",
+          "Q4 FY26 +11%"
         ],
-        "revenueGrowth": "+7.2%",
+        "revenueGrowth": "+5%",
         "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Despite recent volume surge, operating metrics show structural vulnerability with sub-4% ROE, erratic quarterly net earnings, thin 1.5% margins, and low interest coverage, lacking CANSLIM institutional quality.",
+        "fundamental": "Operates as a trading-heavy API merchant with thin 2% operating margins, weak 5.6% ROCE, and 3% ROE. Sub-15% sales expansion fails institutional CANSLIM quality filters.",
         "verdict": "Watch",
-        "risk": "Fails if price closes under 105.94. Micro-cap volatility requires strict adherence to stop without hesitation."
+        "risk": "A breakdown below 105.94 breaches pivot support, demanding strict Minervini stop discipline to avoid extended losses."
       },
       "AARTIPHARM": {
         "stage": "Stage 2 advancing",
-        "technical": "Textbook SEPA breakout to fresh 52-week highs on 2.27x volume. Stock exhibits dominant relative strength, holding clean alignment above rising 21 EMA, 50 SMA, and 200 SMA while clearing prior overhead resistance.",
+        "technical": "High-conviction SEPA breakout to new all-time highs on 2.27x volume. Price demonstrates pristine relative strength, trading cleanly above rising 21 EMA, 50 SMA, and 200 SMA.",
         "epsGrowth": [
-          "Q2 FY27 +180.0%",
-          "Q1 FY27 +42.0%"
+          "Q2 FY27 +156%",
+          "Q1 FY27 +54%",
+          "Q4 FY26 -31%"
         ],
-        "revenueGrowth": "+46.8%",
+        "revenueGrowth": "+46%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Outstanding CANSLIM profile with Q2 FY27 net profit surging 180% YoY on 46.8% revenue growth. Operating margins expanded to 22.2% driven by CDMO scaling and robust xanthine derivative pricing.",
+        "fundamental": "Powerful CANSLIM profile driven by expanding CDMO capacity. Q2 FY27 sales surged 46% YoY to INR 610 crore, with EPS surging 156% and operating margins reaching an efficient 20%.",
         "verdict": "Leading",
-        "risk": "Violated if price undercuts 1060.22 stop level. Protect capital if breakout reverses into base on heavy distribution."
+        "risk": "Violation of the 1060.22 stop level punctures breakout support; cut exposure immediately without hesitation."
       },
       "ABGSEC": {
         "stage": "Stage 2 advancing",
-        "technical": "Trading constructively within 1.5% of its 20-session pivot above all primary moving averages. Technical momentum is neutral with RSI 59 and positive MACD, reflecting steady sovereign debt accumulation.",
+        "technical": "Consolidating tightly within 1.5% of its 20-session pivot above key moving averages with RSI 59. Volatility remains characteristically compressed for a sovereign bond ETF.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "not verified",
+        "fundamental": "Debt instrument tracking CRISIL Broad Based Gilt Index. Lacks corporate income statements, quarterly revenue, margins, or ROE necessary for CANSLIM fundamental screening.",
         "verdict": "Watch",
-        "risk": "Fails on a breakdown below 113.95 stop level if sovereign yield spikes reverse the trend."
+        "risk": "Drop below 113.95 violates consolidation floor, triggering capital preservation rules."
       },
       "ABSLLIQUID": {
-        "stage": "Unclear",
-        "technical": "Flat price action within an ultra-tight band, pinned near pivot 1006.00. Moving averages converge flatly without actionable momentum or relative strength expansion.",
+        "stage": "Stage 1 base",
+        "technical": "Ultra-low volatility horizontal consolidation above moving averages with RSI 56. Technical structure reflects an overnight cash-equivalent product rather than an equity momentum vehicle.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "not verified",
+        "fundamental": "Overnight liquid fund instrument tracking the CRISIL Liquid Overnight Index. Does not report corporate earnings, sales growth, or commercial balance sheet metrics.",
         "verdict": "Avoid",
-        "risk": "Overnight cash proxy offering zero equity alpha or stage advancement setup; stop is placed tightly at 1005.96."
+        "risk": "Price falling under 1005.96 signals abnormal liquidity disruption in short-term money markets."
       },
       "ABSLNN50ET": {
         "stage": "Stage 2 advancing",
-        "technical": "Coiling tightly within 1.5% of its breakout pivot at 78.69 with volume expanding to 1.57x. Price tracks above rising 21 EMA, 50 SMA, and 200 SMA, displaying firm index-level resilience.",
+        "technical": "Setting up near a 78.69 continuation pivot with 1.57x volume and RSI 59. Price action remains supported above rising 21 EMA, 50 SMA, and 200 SMA.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "not verified",
+        "fundamental": "Exchange-traded fund mirroring the Nifty Next 50 index. Company-specific earnings acceleration, margins, and ROCE are not applicable across an index aggregate.",
         "verdict": "Watch",
-        "risk": "Setup fails on breach of the 75.34 stop level if broader index liquidation escalates."
+        "risk": "A close below 75.34 breaks the base floor, mandating immediate risk mitigation."
       }
     }
   },
   "history": [
-    {
-      "sessionDate": "2026-12-05",
-      "gate": "CAUTION",
-      "verdict": "Watch only. Wait for broader confirmation."
-    },
     {
       "sessionDate": "2026-12-06",
       "gate": "WEAK",
@@ -366,6 +364,11 @@
     },
     {
       "sessionDate": "2026-12-11",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
+    },
+    {
+      "sessionDate": "2026-12-12",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital."
     }
