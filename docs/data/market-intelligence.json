@@ -1,7 +1,7 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-13T19:19:58.901Z",
+  "generatedAt": "2026-12-14T19:15:57.886Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Uptrend",
@@ -23,264 +23,481 @@
         "text": "Market breadth is cautious — 42.4% of scanned NSE stocks advancing, 46.6% above their 50-DMA."
       },
       {
-        "tag": "Macro/flows",
-        "text": "Five consecutive sessions of accumulation accompanied by falling input costs position the stock for a breakout test of the Rs 465–470 resistance level."
+        "tag": "Regulatory",
+        "text": "Unscheduled liability shock breaks key ascending moving averages across PSU bank swing setups, elevating downside risk."
       },
       {
-        "tag": "Macro/flows",
-        "text": "Firm domestic institutional demand establishes 25,760–25,790 as key support, keeping the 26,050–26,100 range breakout attempt in play."
+        "tag": "Corporate action",
+        "text": "Stock pushed to 3-month highs on heavy volume; breakout traders should watch for base expansion above key psychological hurdles."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautiously Bullish with Sector Rotation",
-  "marketSummary": "Indian equities staged a sharp recovery into the weekend as the Nifty 50 rebounded +0.79% to settle at 25,921.80, while the BSE Sensex rose 765 points to 84,605. Institutional participation showed strong domestic resilience, with DIIs absorbing foreign selling via net purchases of Rs 1,272.32 crore against FII net sales of Rs 444.45 crore. Momentum remains tightly coiled beneath the crucial 26,050–26,100 overhead supply band, while sector-specific breakouts in Defence, Auto Ancillaries, and Select Large-Cap Retail offer active multi-day swing opportunities.",
-  "dailyFocus": "Monitor high-volume base breakouts in Defence leaders (HAL, BEL) following substantial government contract flows, alongside crude-beneficiary auto ancillaries (Apollo Tyres) pushing through resistance.",
+  "marketMood": "Cautious Consolidation",
+  "marketSummary": "The Nifty 50 finished virtually flat (+0.04% at 25,931.50) while the Sensex ended at 84,602.55, pausing beneath stiff overhead resistance at the 26,050–26,080 zone. Market breadth tilted negative (2:3 advance-decline ratio) as sharp profit booking in PSU Banks and two-wheelers offset rotational strength in Pharma and Auto Ancillaries. The Nifty PSU Bank index dropped over 2.5% to 3% following a Supreme Court ruling ordering pension revisions retroactive to March 2019, while auto ancillaries rallied after the transport ministry released a draft notification proposing mandatory ABS on two-wheelers.",
+  "dailyFocus": "Prioritize defensive base breakouts in large-cap Pharma (SUNPHARMA) and high-volume swing setups in Auto Ancillaries (ENDURANCE) while avoiding public sector lenders facing sudden balance-sheet liability revisions; track Watchlist defence anchors (HAL, BEL) as they test support levels within their multi-month bases.",
   "sectors": [
     {
-      "name": "Aerospace & Defence",
+      "name": "Pharmaceuticals & Healthcare",
       "momentum": "Leading",
-      "score": 88,
-      "reason": "Clear volume accumulation backed by fresh Ministry of Defence contract announcements, AMCA vendor positioning, and DRDO technology transfer milestones.",
+      "score": 84,
+      "reason": "Nifty Pharma advanced >1% led by heavyweight buying in Sun Pharma following the completion of its landmark $11.75 billion Organon acquisition and steady defensive rotation away from financials.",
       "catalysts": [
-        "MoD awarding Rs 650-crore sensor modernisation contracts",
-        "BEL bagging Rs 755 crore in multiple equipment contracts",
-        "DRDO LAToT agreements for missile technology"
+        "Closing of Sun Pharma's Organon buyout unlocking scale in women's health and dermatology",
+        "Institutional defensive inflows amid broader benchmark consolidation"
       ],
       "risks": [
-        "Intraday profit taking near multi-week highs",
-        "Shipbuilding segment margin compression in select peers"
+        "Currency fluctuations affecting export realisations",
+        "USFDA compliance audits on domestic formulations facilities"
+      ],
+      "relatedStocks": [
+        "SUNPHARMA",
+        "CIPLA",
+        "DRREDDY"
+      ]
+    },
+    {
+      "name": "Auto Ancillaries",
+      "momentum": "Leading",
+      "score": 80,
+      "reason": "Massive volume expansion across braking and component makers after MoRTH issued a draft notification mandating ABS and dual helmets for L2 category two-wheelers from April 2028.",
+      "catalysts": [
+        "MoRTH safety draft proposing mandatory ABS systems",
+        "Aggressive manufacturing capex and capacity expansions among tier-1 brake suppliers"
+      ],
+      "risks": [
+        "Stakeholder objections during the 30-day public commentary window",
+        "Delay in regulatory implementation timelines"
+      ],
+      "relatedStocks": [
+        "ENDURANCE",
+        "BOSCHLTD",
+        "MOTHERSON"
+      ]
+    },
+    {
+      "name": "Aerospace & Defence",
+      "momentum": "Improving",
+      "score": 73,
+      "reason": "Sustained order flow, including HAL's Dornier upgrade contract and an active ₹1.1 lakh crore DAC procurement pipeline, provides resilient multi-year order backlog visibility.",
+      "catalysts": [
+        "MoD project approvals and Acceptance of Necessity clearances",
+        "Accelerating Tejas Mk1A avionics and engine delivery timelines"
+      ],
+      "risks": [
+        "Extended testing and prototype commissioning schedules",
+        "Lumpy quarterly revenue recognition on large defense platforms"
       ],
       "relatedStocks": [
         "HAL",
         "BEL",
-        "COCHINSHIP",
-        "BEML"
+        "COCHINSHIP"
       ]
     },
     {
-      "name": "Automobile & Auto Ancillaries",
-      "momentum": "Leading",
-      "score": 84,
-      "reason": "Nifty Auto outperforming benchmark indices (+1.64%) on the back of sharp downward pressure on crude oil and synthetic rubber input costs.",
+      "name": "Public Sector Banks",
+      "momentum": "Weakening",
+      "score": 28,
+      "reason": "The Nifty PSU Bank index fell ~3% after the Supreme Court ordered public sector lenders to revise pensioner payouts to match RBI structures retroactive to March 2019, triggering sudden unquantified liability concerns.",
       "catalysts": [
-        "Drop in Brent crude lowering raw material expenses for tyre and component makers",
-        "Consistent 5-session accumulation in institutional midcap ancillaries"
+        "Possible legal review petitions or clarifying directives from the Indian Banks' Association",
+        "Continued stability in underlying asset quality metrics"
       ],
       "risks": [
-        "Global demand slowdown impacting export order books",
-        "Near-term currency volatility"
+        "Sizeable one-time provision hits for historical arrears over the next three months",
+        "Recurring operational expense increases curbing return on assets"
       ],
       "relatedStocks": [
-        "APOLLOTYRE",
-        "CRAFTSMAN",
-        "BOSCHLTD",
-        "EICHERMOT"
-      ]
-    },
-    {
-      "name": "Banking & Financial Services",
-      "momentum": "Improving",
-      "score": 76,
-      "reason": "Nifty Bank rebounded +1.07% to close at 64,552.90, leading the index recovery supported by steady institutional liquidity and stabilizing credit quality.",
-      "catalysts": [
-        "Strong DII cash inflows absorbing foreign institutional outflows",
-        "Relative strength in private and public sector banking majors"
-      ],
-      "risks": [
-        "Global interest rate trajectory concerns",
-        "Overhead supply zone near 65,000 index psychological mark"
-      ],
-      "relatedStocks": [
+        "UNIONBANK",
+        "PNB",
         "SBIN",
-        "HDFCBANK",
-        "ICICIBANK",
-        "AXISBANK"
-      ]
-    },
-    {
-      "name": "Retail & Consumer Discretionary",
-      "momentum": "Improving",
-      "score": 72,
-      "reason": "Tier-2/3 store expansions and tactical rationalisation in delivery burn rates supporting constructive base building among high-beta retail counters.",
-      "catalysts": [
-        "Trent sustaining above 20 and 50-day EMAs amid 240+ planned annual store additions",
-        "Quick commerce footprint optimization driving bottom-line recovery expectations"
-      ],
-      "risks": [
-        "Discretionary demand normalization post-festive cycle",
-        "Competitive discounting across regional apparel footprints"
-      ],
-      "relatedStocks": [
-        "TRENT",
-        "SWIGGY",
-        "TITAN",
-        "ZOMATO"
-      ]
-    },
-    {
-      "name": "Capital Goods & Power",
-      "momentum": "Mixed",
-      "score": 65,
-      "reason": "Healthy long-term order books offset by consolidation in high-PE multiples and facility-specific regulatory scrutiny.",
-      "catalysts": [
-        "Strategic semiconductor packaging forays and high court relief on plant operations",
-        "Steady domestic industrial capex allocations"
-      ],
-      "risks": [
-        "Extended valuation multiples limiting short-term breakout momentum",
-        "F&O short buildup around overhead technical swing resistance"
-      ],
-      "relatedStocks": [
-        "CGPOWER",
-        "SIEMENS",
-        "ABB",
-        "HAVELLS"
+        "CANBK"
       ]
     }
   ],
   "news": [
     {
-      "category": "stock",
-      "symbol": "APOLLOTYRE",
-      "headline": "Apollo Tyres Jumps Over 5% Led by Crude Oil Slide and SEBI Transfer Compliance Notice",
-      "summary": "Apollo Tyres surged +5.10% to Rs 457.90 accompanied by substantial volume as sliding international crude prices reduced synthetic rubber cost projections. The company also published an intimation regarding a SEBI-directed window for re-lodgement of physical shares.",
-      "sentiment": "Positive",
+      "category": "sector",
+      "symbol": "UNIONBANK",
+      "headline": "Supreme Court Orders PSU Banks to Revise Employee Pensions on RBI Lines; Sector Crumbles",
+      "summary": "The Supreme Court overturned earlier High Court rulings in M.C. Singla vs Union of India, mandating IBA-member state-run banks to update pensions on par with the RBI formula and disburse arrears retroactive to March 1, 2019 within three months. The verdict triggered a 3% plunge in the Nifty PSU Bank index, led by Union Bank (-5.7%) and PNB (-4.4%).",
+      "sentiment": "Negative",
       "importance": "High",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "Today",
-      "impact": "Five consecutive sessions of accumulation accompanied by falling input costs position the stock for a breakout test of the Rs 465–470 resistance level.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETDfsXZDb1iN0Qghodim0e6lQ_B3Qb4UjcqioC-1AeS0-mXUAo2IsupJUV3HXu-7SJSlpP80oHLi2m8MXGn2Io8Ho1IXAl6yddWlOO0mHC4eMp4xeRNy5IBfaHkNReDFjxnpb4VR66Ja8iY48F9VHBOGWJv1J2v9A_Vh0Po2cwEaiwx5jpfAxuiosPy3ZQAew9NHWRuPj5z2NomtFtSpXEmY--A8LxsdWpmOLZLnmoVRyWrvQKnLrUr_idpsaCHP4inHJr3g==",
-      "publishedAt": "2026-12-12T14:23:10Z"
-    },
-    {
-      "category": "market",
-      "symbol": "NIFTY",
-      "headline": "DIIs Inject Rs 1,272 Crore Countering FII Outflows as Nifty Bounces Toward 26,000",
-      "summary": "Domestic institutional investors absorbed foreign selling with net equity purchases of Rs 1,272.32 crore against provisional FII outflows of Rs 444.45 crore, providing strong support for Nifty's late-week rally to 25,921.80.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Macro/flows",
+      "catalystType": "Regulatory",
       "timeHorizon": "This week",
-      "impact": "Firm domestic institutional demand establishes 25,760–25,790 as key support, keeping the 26,050–26,100 range breakout attempt in play.",
-      "sourceName": "Livemint",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvbwZ8-HlsC-woSwCp08iG0CeqvQ79kgnkrSeUe8w6U8yG7VJDEXq5VlcJn8DRD9EBd1n-pMR2yGiGvCv5jISbMVcV553Rfs3fX4bhOiUJDUVhGY1EBbnQSMWQHn47Z7AZ_ufiEd1alYoiggDk7bkMVmCVKZ_OkxDkA1XISILa4AMXFq-c1DvluEpvtb8ykrrK0Zdk21_3r-qZLTY1cIbKv3bl5X86fNKZjPDKknHMwtKMzkJoo2eXAxM84AR1WuTuMDsFdrI30gsL82i9R5i1FC9xXjyUmNIa5xr7xhPP",
-      "publishedAt": "2026-12-11T17:00:00Z"
+      "impact": "Unscheduled liability shock breaks key ascending moving averages across PSU bank swing setups, elevating downside risk.",
+      "sourceName": "The Financial Express",
+      "sourceUrl": "https://www.financialexpress.com/market/psb-shares-tumble-on-scs-pension-ruling-3732684/",
+      "publishedAt": "2026-12-14T14:39:00Z"
     },
     {
       "category": "stock",
-      "symbol": "BEL",
-      "headline": "Bharat Electronics Bags Rs 755 Crore in Fresh Orders and DRDO Missile Technology Transfers",
-      "summary": "BEL announced additional defence contracts totaling Rs 755 crore covering electronic warfare, communication systems, and avionics. Separately, Defence Minister Rajnath Singh awarded LAToT agreements to BEL for the Pralay and QRSAM missile systems at RCI Hyderabad.",
+      "symbol": "SUNPHARMA",
+      "headline": "Sun Pharma Completes $11.75-Billion Acquisition of US-Based Organon & Co.",
+      "summary": "Sun Pharmaceutical Industries announced the completion of its $11.75 billion ($14.00 per share in cash) buyout of US-based Organon, making it a wholly owned subsidiary and propelling Sun Pharma into the global top-25 pharmaceutical firms. Nomura reaffirmed a Buy stance noting potential doubling of sales, EBITDA, and operational cash flow.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Corporate action",
+      "timeHorizon": "Today",
+      "impact": "Stock pushed to 3-month highs on heavy volume; breakout traders should watch for base expansion above key psychological hurdles.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-shares-jump-4-to-3-month-high-as-firm-completes-12-billion-organon-acquisition-strong-earnings-boost-ahead/articleshow/116298512.cms",
+      "publishedAt": "2026-12-14T08:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "PATANJALI",
+      "headline": "Patanjali Foods Board to Consider Share Buyback Proposal on December 16",
+      "summary": "Patanjali Foods informed exchanges that its board of directors will convene on Wednesday, December 16, 2026, to evaluate and approve a proposal for the buyback of fully paid-up equity shares. The company closed its insider trading window from December 13 until 48 hours post-board outcome.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Corporate action",
+      "timeHorizon": "This week",
+      "impact": "The upcoming corporate action catalyst generated an 8% relief bounce, testing descending swing resistance ahead of Wednesday's decision.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/patanjali-foods-soars-8-on-share-buyback-plan-board-to-meet-on-dec-16-126121400465_1.html",
+      "publishedAt": "2026-12-14T07:55:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "BBOX",
+      "headline": "Black Box Bags Record $500-Million US Hyperscaler Data Centre Infrastructure Contract",
+      "summary": "Black Box secured orders exceeding $500 million (~₹5,000 crore) from a leading global hyperscaler for US data center fiber connectivity and network architecture over a 24 to 36 month timeframe. The agreement converts $200 million in interim authorizations into definitive contracts and adds >$300 million in incremental new business.",
       "sentiment": "Positive",
       "importance": "High",
       "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "Order expansion supports consolidation above Rs 410; a decisive high-volume push beyond Rs 422 could trigger a multi-week continuation leg.",
-      "sourceName": "Indian Defence Industries",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVdn94lH6wOaABRok8ZGssMyznOddkeUT3SM7RdPM3rO20Gzp8DlhWV7SoqA31lx8HZR7o4cKaceIYNj601CAniluYjXAhIGOSzyb96-k3kOvOxapv8GisJM5zCa9AAf2nby-YCcSVq-M3QCux5U17d_s5Bw-9_k1D2iWRGdzPEAm_7v53",
-      "publishedAt": "2026-12-11T15:05:00Z"
+      "timeHorizon": "Today",
+      "impact": "Record contract win fuels an 8% volume breakout, establishing strong structural support for multi-week momentum followers.",
+      "sourceName": "The Hindu",
+      "sourceUrl": "https://www.thehindu.com/business/black-box-bags-500-million-data-centre-order/article68984852.ece",
+      "publishedAt": "2026-12-14T06:47:00Z"
     },
     {
       "category": "stock",
-      "symbol": "SWIGGY",
-      "headline": "Swiggy Rallies 11.4% on Instamart Footprint Rationalisation to Stem Cash Burn",
-      "summary": "Swiggy advanced sharply on massive trading volume of over 24 crore shares, closing near Rs 217, as its quick commerce vertical Instamart initiated operational exits and recalibrations across selected tier-2 and tier-3 cities to contain EBITDA bleed.",
+      "symbol": "ENDURANCE",
+      "headline": "Endurance Technologies Rallies 11% to Near Record High on ABS Mandate Tailwinds",
+      "summary": "Endurance Technologies surged 11% to ₹3,064.80, closing in on all-time highs of ₹3,074.85 following the draft two-wheeler ABS notification. The company is aggressively scaling ABS capacity from 6.4 lakh to 15.4 lakh units annually by Q4 FY27 to supply anchor clients Bajaj Auto and Royal Enfield.",
       "sentiment": "Positive",
       "importance": "High",
-      "catalystType": "Other",
+      "catalystType": "Regulatory",
       "timeHorizon": "This week",
-      "impact": "Heavy-volume base reversal off recent lows gives swing setups short-term follow-through potential toward the Rs 225–230 resistance pocket.",
-      "sourceName": "India TV News",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwxiuVVyJgx4VnFvJo0erIHutWJ5KN87jENaG9oir1bUE3IiqU1TAXX-XVN1fOuBbq-UYMoX8PVa4PAG_tUOD-pKXEIaX7XOiXZqmqWR9_t7hmMWzZJSIS5FiLpZ36n6L7kepbP0eO5UWt4WTPf4-X2Yky8VvjHisFJih4qOLf2XdpY3ZsMbEle7an-p0Qk3vLiH09BJpbQ5Gsu-2dEEULBGTAQoJMECNQKi9CM4UTphDqSbdON4DtLd5jCUS-FRekzHYJ21wKKEg5ElM303Y4X2vjNulb7bcpH6VPWLVFaWj4oCo=",
-      "publishedAt": "2026-12-11T12:53:00Z"
+      "impact": "High-volume breakout to near 52-week highs positions the stock as a leading momentum candidate in the automotive supplier cohort.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/endurance-soars-11-nears-record-high-what-s-driving-auto-parts-stock-126121400282_1.html",
+      "publishedAt": "2026-12-14T05:39:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HEROMOTOCO",
+      "headline": "Hero MotoCorp Drops 5% as MoRTH Proposes Mandatory ABS Norms for Two-Wheelers",
+      "summary": "Shares of Hero MotoCorp tumbled up to 5-6% following the Road Transport Ministry's draft notification proposing mandatory Anti-lock Braking Systems (ABS) for L2 category two-wheelers starting April 2028. With entry-level 100cc models comprising over 75% of volumes, analysts flagged heightened product cost and margin pressures.",
+      "sentiment": "Negative",
+      "importance": "High",
+      "catalystType": "Regulatory",
+      "timeHorizon": "This week",
+      "impact": "Regulatory overhang invalidates recent base consolidation near ₹5,500, forcing the stock into an immediate support test around ₹5,150.",
+      "sourceName": "NDTV Profit",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/hero-motocorp-shares-fall-6-as-morth-proposes-mandatory-abs-for-two-wheelers",
+      "publishedAt": "2026-12-14T04:27:00Z"
+    },
+    {
+      "category": "market",
+      "symbol": "NIFTY50",
+      "headline": "Nifty Closes Flat at 25,932 as Stiff 26,050 Resistance Offsets Lower Crude and Firmer Rupee",
+      "summary": "The NSE Nifty 50 finished virtually unchanged at 25,931.50 (+9.7 pts), while Sensex settled at 84,602.55. While the Indian rupee strengthened to ₹92.13/USD and Brent crude softened near $85.40/bbl, profit-taking at higher index levels capped upside below the key 26,050-26,080 hurdle.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "This week",
+      "impact": "Range-bound benchmark action favors selective stock picking over aggressive index beta setups; 25,770 remains immediate floor support.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-close-sensex-ends-flat-nifty-at-25932-realty-pharma-indices-rise-1-each-126121400762_1.html",
+      "publishedAt": "2026-12-14T10:24:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "GMRAIRPORT",
+      "headline": "GQG Partners Sells ₹1,095-Crore Stake in GMR Airports in Large Block Deals",
+      "summary": "GQG Partners Emerging Markets Equity Fund offloaded 11.77 crore shares (1.1% of paid-up equity) in GMR Airports for ₹1,095 crore via open market block transactions on Monday. The total block deal volume on the counter reached 1.8% of equity (~₹1,794 crore), dragging the stock down by ~4%.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Block deal",
+      "timeHorizon": "Today",
+      "impact": "Heavy supply overhang from institutional divestment temporarily halts upside continuation, shifting focus to support at ₹89–90.",
+      "sourceName": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/stocks/gqg-partners-sells-rs-1095-crore-worth-of-gmr-airports-shares-nexus-ventures-pares-0-71-stake-in-delhivery-12889211.html",
+      "publishedAt": "2026-12-14T09:15:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TIPSMUSIC",
+      "headline": "Tips Music Surges 8% Following ₹723-Crore Block Deal with 7.9% Stake Transferred",
+      "summary": "Shares of Tips Music surged 8% to ₹827 after 97.39 lakh shares (7.9% equity) changed hands in block trades at ₹742 per share (3% discount). Promoter family members sold portions of their holding, which were cleanly absorbed by institutional domestic mutual funds including SBI MF and UTI MF.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Block deal",
+      "timeHorizon": "Today",
+      "impact": "Strong absorption of institutional supply at a narrow discount sparked an immediate breakout surge, pointing to durable swing demand.",
+      "sourceName": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/stocks/tips-music-shares-surge-8-after-rs-723-crore-block-deal-7-9-stake-changes-hands-12889045.html",
+      "publishedAt": "2026-12-14T04:48:00Z"
     },
     {
       "category": "stock",
       "symbol": "HAL",
-      "headline": "Ministry of Defence Inks Rs 650-Crore Modernisation Contract with HAL for 32 Coast Guard Dorniers",
-      "summary": "The Ministry of Defence officially signed a Rs 650-crore contract under the Buy (Indian) category with HAL Kanpur to procure, install, and integrate digital Electro-Optical Infra-Red (EO/IR) sensor systems across 32 Indian Coast Guard Dornier aircraft, replacing older CoMPASS-III systems.",
+      "headline": "HAL Signs ₹650-Crore Defence Deal for 32 Coast Guard Dornier Aircraft Upgrades",
+      "summary": "The Ministry of Defence signed a ₹650-crore contract with Hindustan Aeronautics Ltd under the Buy (Indian) category to install advanced digital Electro-Optical Infra-Red (EO/IR) reconnaissance systems on 32 Indian Coast Guard Dornier planes. HAL also remains the prime candidate for upcoming ALH Dhruv orders under the ₹1.1 lakh crore DAC approvals pipeline.",
       "sentiment": "Positive",
-      "importance": "High",
+      "importance": "Medium",
       "catalystType": "Order win",
       "timeHorizon": "This week",
-      "impact": "Stock pushed to fresh 52-week highs near Rs 5,696; sustaining above the previous breakout shelf of Rs 5,450 keeps continuation setups active.",
-      "sourceName": "The Hindu",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH-hlgGXTGKeF5docEP9pINF7SRUJovH1iswNA6IQa17Ne35qJbgQNIGH5xVxs1JdhycrztZHi5_jQqfKxHgZLcd4uTl95MS9TK0cgKLgmlRrJR1-zoxhvf0g5ZoPF2tI_JzRHnEp17vfcOq04Y_FjY-jCcB0NN09bUau6D1l_JjML-K6hyI3RfGJA56OkQEwnA-_DkbnWCd8BrPJaTwYoSO0xRR1U3M5CzkCSbW1rUzSK1cIFcPehmhvkSGPu3l3AhYAcQ3bBBPrZ",
-      "publishedAt": "2026-12-09T23:05:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "CRAFTSMAN",
-      "headline": "Craftsman Automation Surges 6.8% to Record Territory on Strong Institutional Interest",
-      "summary": "Craftsman Automation shares climbed 6.76% to Rs 13,599 on heightened trading volumes following concluded institutional interactions with prominent domestic and foreign asset management funds.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Other",
-      "timeHorizon": "Today",
-      "impact": "Fresh all-time high breakout with expanded volume confirms high momentum; watch for retest support holding around Rs 13,200 on any pullback.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYSgZg7p0GVpl-4VcjDv8F_1-MtKdwp4tUHqT2y8fCCMcj8fWRvr1fEZw_bYBaeW9DdPMG-xElELAqdoR7X927jBkch_Wj0TKoUInGgy2whj1v7VUVOeWMaNohdWjhFp_h",
-      "publishedAt": "2026-12-11T16:00:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "TRENT",
-      "headline": "Trent Consolidates Above Key EMAs Ahead of Scheduled Institutional Interaction",
-      "summary": "Trent traded in a compact range near Rs 3,225 after hitting Rs 3,463 highs earlier this month. Management commentary noted that store cannibalisation is moderating with 80% of expansion in Tier-2 regions, and the company scheduled a one-on-one institutional meet on December 18.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
-      "catalystType": "Corporate action",
-      "timeHorizon": "Watch",
-      "impact": "Stock remains positioned above all major daily moving averages; a multi-day base between Rs 3,200 and Rs 3,250 builds an entry shelf ahead of Dec 18.",
-      "sourceName": "Trendlyne",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLY94uW4vhqBraEAyAiWsRu-m7J_u0qBpIgrLcpjgqIoPepAAj5PJ-x5fZLS2fyIJvNQJSjx75QNLRooIQiiIAA778rtXTLm1ycUlaqgLG10q9opVHtqUURgS7XZ8NGEnFSBwSlygVISZ8Im-O",
-      "publishedAt": "2026-12-11T15:31:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard Commits Rs 14.47 Crore in Deep-Tech Startups as Global Order Pipeline Expands",
-      "summary": "Cochin Shipyard signed equity agreements with three Kerala-based maritime deep-tech startups under its USHUS initiative. This coincides with shipping ministry disclosures highlighting an export pipeline of over 40 international vessels.",
-      "sentiment": "Mixed",
-      "importance": "Medium",
-      "catalystType": "Other",
-      "timeHorizon": "Watch",
-      "impact": "Stock is undergoing base formation near Rs 1,140 after post-Q2 margin compression; needs sustained volume above Rs 1,200 to confirm trend reversal.",
-      "sourceName": "The Hindu",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVTR36tgViapmG5fz510aDp04nohZtMoiRPYg5PzC-2k6uNT3N7KQug97u_UiESet6H6JN-6MraJQcnYeV_M6jRfh3DiTvjUD74nPEtcTTmB4vxqmNCCniXRjzLt626bIWdR6yAHVAJOE5mnmMhWFPjsOn7ur1fPh72KJUYjjbAAYzkV7aFpg-AwtwXN6HjEvAGD9FpSuxRFg06bHF0meUs5q-bs3fXhavaqYyHA==",
-      "publishedAt": "2026-12-10T17:07:00Z"
+      "impact": "Incremental order inflow reaffirms revenue visibility, providing firm base support around the ₹4,200–4,300 consolidation zone.",
+      "sourceName": "Upstox",
+      "sourceUrl": "https://upstox.com/news/business-news/defence-ministry-signs-650-crore-deal-with-hal-to-upgrade-32-coast-guard-aircraft/",
+      "publishedAt": "2026-12-09T08:43:00Z"
     },
     {
       "category": "stock",
       "symbol": "CGPOWER",
-      "headline": "CG Power Completes ESOP Share Allotment Following Judicial Relief on Waluj Facility",
-      "summary": "CG Power informed exchanges that it allotted 18,000 equity shares under its ESOP 2021 on December 9. The stock is consolidating near Rs 784 after recently securing Bombay High Court stay relief against the Waluj plant closure notice.",
-      "sentiment": "Neutral",
+      "headline": "CG Power Slips Below Key Moving Averages to ₹785 as Brokerage Downgrades to Hold",
+      "summary": "CG Power & Industrial Solutions settled lower at ₹785.10, sliding below both its 50-day and 200-day simple moving averages. MarketsMojo downgraded the counter to Hold, citing mixed technical indicators and valuation friction despite recent corporate allotments under ESOP schemes.",
+      "sentiment": "Negative",
       "importance": "Medium",
-      "catalystType": "Corporate action",
-      "timeHorizon": "This week",
-      "impact": "Range compression between Rs 775 and Rs 810 continues; a decisive volume-backed breakout above Rs 815 is required to invalidate short buildup.",
-      "sourceName": "BSE India",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlmNnMIoyixb6LgQz0DxLYXdfDJBzvTFbiKvGsbZdpD0AVCqn8WvmOcVG0BifnBEzBAfUdABPDdt5fqFBpZOXXP2HWLi8hY8wc1xdh-ec7ylz9vZ8cofUNF9YCNvxT-5BL-TMEst2ZilOqpxfh2DBJbsUV2LBqNS-vz2DA-REE",
-      "publishedAt": "2026-12-09T16:59:00Z"
-    },
-    {
-      "category": "market",
-      "symbol": "NIFTY",
-      "headline": "Nomura Projects Nifty at 28,000 by End-2027 Citing Capital Goods and Defence Tailwinds",
-      "summary": "In its India Strategy Outlook 2027, Nomura pegged the Nifty 50 target at 28,000 (implying 9% upside), favoring a bottom-up approach centered on banks, capital goods, defence, and power while highlighting crude fluctuations and global rates as primary swing drivers.",
-      "sentiment": "Positive",
-      "importance": "Low",
       "catalystType": "Rating change",
       "timeHorizon": "Watch",
-      "impact": "Structural target reinforces institutional floor under large-cap capex and defence franchises during index consolidation phases.",
-      "sourceName": "NDTV Profit",
-      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE0p_D_I19q2_cuI2zsGHlopMpri3nUWWYrKbRs5nBbANsz88-LUfMwGU3fhqpyqpMfhiHYcNGjo-D_TUfSTT4aVc_VlCbrpEGiN7qzshYoZZJ91D1iaS36FDIysIwNR4mGTZU8QmqDO4OTWriV9oraEaLAbzWu2vc8Lo5wG1kf6sOa5LpCe2nBOeXIk6uB2TTb5T_iAZHZTPVddHMPDhwURLlKA8VB7g-k9bztM9NaQ==",
-      "publishedAt": "2026-12-07T10:00:00Z"
+      "impact": "Loss of the 200-day moving average weakens the multi-month base setup, requiring confirmation of price recovery above ₹825 before momentum triggers.",
+      "sourceName": "MarketsMojo",
+      "sourceUrl": "https://www.marketsmojo.com/news/stocks-in-action/cg-power-industrial-solutions-ltd-downgraded-to-hold-amid-mixed-technical-and-valuation-signals-3746654",
+      "publishedAt": "2026-12-08T06:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "BEL",
+      "headline": "Bharat Electronics Well-Positioned for ₹1.1 Lakh Crore Defence Procurement Clearances",
+      "summary": "Brokerages noted BEL as a primary beneficiary of the Defence Acquisition Council's ₹1.1 lakh crore Acceptance of Necessity clearances, which feature major outlays for electronic warfare, radar suites, and missile guidance packages including the expected ₹30,000-crore QRSAM program. Antique reiterated a Buy rating with a target of ₹532.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Regulatory",
+      "timeHorizon": "This week",
+      "impact": "Strong structural institutional support cushions pullbacks, keeping the stock situated in an orderly multi-week accumulation channel.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/defence/hal-bel-data-patterns-stand-to-gain-from-1-1-lakh-crore-defence-approvals-jm-financial/articleshow/115948332.cms",
+      "publishedAt": "2026-12-04T12:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TRENT",
+      "headline": "Trent Consolidates Around ₹3,225 as Goldman Sachs Retains Neutral Ahead of Investor Meets",
+      "summary": "Trent traded flat-to-lower around ₹3,225 after Goldman Sachs reiterated a Neutral rating with a target of ₹3,250 on December 11, citing like-for-like sales normalization uncertainty despite ongoing 240-250 annual store additions across Zudio and Westside. The company has scheduled institutional meetings with Aditya Birla Capital on December 18.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Rating change",
+      "timeHorizon": "This week",
+      "impact": "Tight price contraction near 20-day moving averages sets up a volatility squeeze; monitor the ₹3,200 support line closely.",
+      "sourceName": "Kotak Neo",
+      "sourceUrl": "https://www.kotakneo.com/news/stock-news/trent-shares-surge-over-4-percent-fresh-52-week-high",
+      "publishedAt": "2026-12-02T09:36:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "COCHINSHIP",
+      "headline": "Cochin Shipyard Consolidates Around ₹1,115 Following ₹499-Crore INS Betwa Order",
+      "summary": "Cochin Shipyard trades steady in the ₹1,110–1,115 zone after securing a ₹498.58-crore contract from the Ministry of Defence to refit and re-power the naval frigate INS Betwa. Markets continue to monitor the central government's proposed ₹2.2 lakh crore domestic shipbuilding pipeline.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Price is forming a flat base after post-earnings degradation; a volume expansion above ₹1,160 is needed to trigger a meaningful swing reversal.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/cochin-shipyard-shares-fall-7-as-q2-profit-halves-shipbuilding-business-slips-into-loss-126111100588_1.html",
+      "publishedAt": "2026-11-11T10:15:00Z"
     }
   ],
-  "disclaimer": "This intelligence report is prepared solely for informational and educational purposes for swing traders on the National Stock Exchange of India (NSE). It does not constitute investment, trading, or financial advice, nor does it provide recommendations to buy or sell any security. Technical breakout setups carry market risks; traders must evaluate liquidity, position sizing, and stop-loss levels independently.",
-  "sources": []
+  "disclaimer": "Alpha Swing AI provides market research and technical screening data for educational and informational purposes only. It is not registered with SEBI as an Investment Adviser or Research Analyst and does not provide buy, sell, or target recommendations. Users must conduct independent due diligence or consult a SEBI-registered financial adviser before executing any trades.",
+  "sources": [
+    {
+      "title": "business-standard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJsn2ZR2mgGTJ2b6A3xZ4LpE-JocPlR2leyDP6e5U9QkLew_ASOSZyB1Cxx8idWQ7htkBBQBK6nyUzHM4dDlY0RYZoAhMHkhFNOA4wTfCcty6nRfKTIW8g7nAI-C0fkQ-05yi4Q4BYhMP9EiIVK1O6stveLsjX3c3xmO1itLX1126AL3VpDpUqsBplxWYsdoxFFyD060zg0f4uqaY-ok579fJt1GULF3GKWDgEhRnyarVYzIqcp8osVSnduzSxHeMUShht3oXP3hRTGsHy58RT1EdOV0y_LWpb6PI6wgg="
+    },
+    {
+      "title": "apacnewsnetwork.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCJdJHmKvhetQ6sn_UujTQtWf5QG42z1P2V5yL2vXEVv_KSWwBvpZ06R7NvDs3jm_SCgex4IcUgwOuvaFwkqChSWm2pd572tTgdh6iaI61IQHJVMKB3FNGVbLwjESWXm-66kJ2L-0D_zOeesYUgymAYnEiPZDEBcR4e8mlNFD8mBsx3N0KxoRauedi3-EaqVVQt494RHo="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG22bJjpHGmL8maC044MBGy3DJYlI980rbyOdo6XFKAiIQhZRbOOAddCbMHDpga9ReviY5kKN867dd_GgpHqT8-m-CuFVatIWmCp0bWe0y8pRtxuHz9Nw_uq1ncmyj0yoFzp97DHbL2aMTSxvAfsA=="
+    },
+    {
+      "title": "outlookmoney.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSqDISkG7MSUUBxgPlTrT6rfc1eqGtJE_1jyrU1kJjom__xZsnb_uKp_aQAANbDhsae3espn0FZ_I58IvgkaLBNqO6kmNeWarm3anHVeeUsXsfXjSF95u55M_isoJRHkbj50M3rSmL9_HpGC7qzRX5Zr32QPrtlFO4ka1f8M4eR681TSS9ha-dwWRLZ90_mAc-eXbZQ0D8Gj5zEXI363OQHvcok9fz_xhTOD3TJ9hrR33Pf8ncKk7_ZWK_KA=="
+    },
+    {
+      "title": "indmoney.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4lCp7ClLKqFPJIftTpGq5k0ZyrXDTgnkfF3r5jxNW6LbZ8W1uKHctJJRG_2ZHEFFUguTfDlQDNrnCV38ImcnQUMNC1a5lov5d8l0rESWY7UTREJxVqvNdozgE-4KipFIukje9pZjD1WpMoK--GBoXPqk981sg7QHcNw2oFxbmYz6lOj2AXw7CJBlmEL8="
+    },
+    {
+      "title": "sunpharma.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpywjmHyedvkjR9FWsukkkxEcw4oabKra0nFfzU1Iw3gbiEywZO2SLOD3YOVkh-73ELpQ_AEAisKoCUBUyF2sRVKLVc4CoA2lmAdoL527zyCyj"
+    },
+    {
+      "title": "financialexpress.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1qVtcvxyUfLmwQWPQJ0-9TTVUy5PdKKyW0Q8zm3S1sDWIpifVmAEdPsZnv8yiJFNbCLBeYqPU5a6IQ-J-VL4ZNzDc10OveafhM3FSL4NHoODP-5b2n2iZpy07Q4n19VZ0Zjax-h7eFEXowwCHTIuSeH4X3-fQ6ZHsNH9_Pd5XdfNplTBpjvVRirbPoGQd"
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA8-2GXiHkAIyGNZx3404jp3GW6kqyJJFeQTs32_8oiGyIdv-pgWyQD837fMKF81hFrJYldlXPGmmrIXjTzXEAQXKLkF1iOrVBeS3cqFPGGyNxQ_aEGPvYsO15CUVk5grda19Y4bNqBZHKmi3O_w=="
+    },
+    {
+      "title": "substack.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyAvnhfWbfdmoI-9p-hVVQ5hteo8LM09t8MawbYsj0PdRZ7-tZYQ3MCtBB8MZSnzrchwbot4tzvECXws2DD7sYYdmB0xWP5orqedk__cnaCAkVHi51Vyn7_RddlWp97vxsJ0RALbLDDRKD3l3-rlnjTEJ3rBCF1xoT7w=="
+    },
+    {
+      "title": "thehindu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEru6AIBUwqxFlIyZeo7tzQ-_amfHTOnL--cQw_-4RfrTMPpDQKYgpzVV2vhfXWbBNUWWj4ERBH1snbeyMfMZkboiut13aIm0px7NHajdR0hqzjJoOC221zV6LQIas8HNkT-qFapl-RcyZfkDRQ4NohRLpRq78Li6k3TNxGcyQRdyP3RVBJmZIYht_5gmD3QoGQwsFKNMMDks_AjADJ7Y5-iOw6WbglVUIPdrzh4zU1zkaRgGdTixvhGMMPT-K_JGUJQ=="
+    },
+    {
+      "title": "biospace.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvXgjFumrpqeDDP5H-ITnE0lo_H2YzcgjbVyShL9hjPfJ0bxz3no2M2DPzNVWZem9BPuCoWWlI8SSq_sI0rKRI4-HbTucmi5dtjiw0VlT85Aq-vTx7Wcfc4ua9Vvxt29Z9FBrCCg5Wrnd2aGpjpgI_yoZxgR3oQmNWvpa4NVGN4YXum9AgVxaV4Jf1lopJ1xz7l7BJF_tnD3KNeoxR0X817FaoG0falj8W1iEE7mOZQXSOAm4yky_ukKE="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7xk94FCoBJCFqD1dtjY7eXWRN7521YcyOrLkkuudru_QK39Wv8y7fFrfAAppH0d8qhi_hbmArhbEroBr7GtAigpXP1OAQ5WKVqQnlpi3zi4ivPyMB-PwznpfcOJke_HflxKYJkF9JvXxC2jxiE-rIjnJH7IfxLJGg7RVfEJ8CVtSJd1KGOCNeNFtCMhKWbSv1ogS9SgWERsZ-SiGaQS5A3i9aWZKWTflXEGSiWR9bmvPFRzzLQKX1RzePyPKIoOrjmvqIjn5SK87DtbLsBJQ1GCBQg69yssMoDjhU1ElvBZhw43b1qOQqlIttBws="
+    },
+    {
+      "title": "etnownews.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIa3h_C979i0tCCTHaf7pBGqmOgVF8PGXO4pOy_vJ2T1ml1SbZ7WQgDsavsHG8BjRFV37ZUGDS0wXHuN-ET7vAdJZvkafmFfpDp2FvxLE9yonIBmLf8oMxvb72fy9ST0SayIrk1ogU963RVmv-KLrdK8RvdSkOSkGGLmOGZeUWPPeDv1S_jwj1nFPezkITDHTZnUemlKEfES2fd1iDAsni1ad6Yuoglks7RrjDuC_-NmCnkOfVijcWGt6B8oOhVbWSbsB_2Oaecg=="
+    },
+    {
+      "title": "upstox.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_9bVOuZ93TRhtyVaYdyl2Jp-xDUhVAmeVRviuvJ5iQ8UxRYknuWNAePpOK67B_wyVBATB-Iv-BnM7Ly5m1lB6XgfYusejHabE4S0MolZKjtXAqRfGcLiaAeCOEnL4yVRWa-wsyKbbQ2fpHqw8Ca5smuzooGU5XNrX3sWaQHk5ZzhMeM1txlypPAILOmxf8hLAMdCo0uNxFFrxM2Wp84NDexEn8flTioFdFtcIaE7sFdNDNqeDL9EM5KoLbKNdUvt5Emt0UdrKd7O9qzHn"
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq74lf4y7SPf07fO3VYknjwzUo2jNrgcxm6JoNMf70sTZ8nv-S24E0PP9GO5s5rIKi-SIfZ0A50wlmnlD9_Bbv5lHfVyr1Xo3QuXr-zmEom093B1CN9bnF4KLTkR7pgRlIlqMTTtU-FSeDYTf7Uvx6ZKWfJ586UP8jEKJChiqp-DC6ExLjqH264PyGYoH65dOekPBUqQGBeiNwOtHuGJumvzpUj2rfO8De47jz0pkqHy6Xk2-EiMiQBd4up3LAQ5LIYTY4Qk8NUIbXTwt7eNOLCPXcZZGBnu3gyRYMOB4qAog="
+    },
+    {
+      "title": "ndtvprofit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem2Dc82CQfLnVeVYVq8HdWuh2c9SbIQ1SAiWdTQKIiqGmY_D4lHK7XqKsKZUTjV7-GlIMhX4nlHekRF7sHJxTW8frbPrQcaR1GGl3xBrcBM8qV_TSXXZNGK_6JC0_uBjUCmByrMYU9FckzjPlgVav244-4T4LU_VkSLkCOwgMneatR-m-9bM9V6pbdpiA_mJrcOilvcQDXN62gjnz_2BFpNH4GYm6eAkigya6qNfCjRn9wnTRiMl4yShrgO6Y6II="
+    },
+    {
+      "title": "newindianexpress.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqzvmbjc6-qA_3k-Z4V23HR9gixWOk3v3bOLqtOVsVlR6Rt5_IAi5AeCnOaHqXBNzenzuWBfld_Ba1MD35Bx3rpmsHaZqmm5q_LH95hf9FPIQY45kclx6Y99Pi4xGhjFyuLknytK4jN-EqyAhCMVGyfNZe2b_gpIQo_sq2TcboKLEIcgPTedmZphajxL_xBQU8mPlaUTVLRkotoWWR2OxX8qpEpQNa"
+    },
+    {
+      "title": "marketcalls.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_G0UKlI9rCaS_NyDFJJYhQ37MVUAaHBSGEiFkGVo6dSUJL7hGaakHbOwhLFpLiBL7EHXjXCjlGeY2HHNbYJaWhGmhhp3QTTBub_-zFDYaJBhIvtIWBZwO9OaZkI72h-Pp4-AFdZnqrkiOmVNQ-I5LVJimJVYi6IzIoCLsn_fUSkwOoIaZzJg0GxHB-dbnSRPrTx0mhk0aYmz0Ww=="
+    },
+    {
+      "title": "upstox.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaOfDcQC7MYnTLd5RkncIlMiOOZTHAnRpVVYFqZQyAZZKJh0iA9y5-qid_ZCQ61IlTv9pdJa5K7YToFkN0zK6o8y25j1R3lv3aqUITfMC--3XR-lj_RYLt_-4ll9GrEt4__CSQ0kaMhJm6bDOo7r7hBOinQDy8QfARNRM3m-gaC2m8EcJnIEQPI8Qc4mHevYC3-c9UsfaFi9d1e6j8uITZ_rPA1182xm7n0VdFT6ND9td8CfI5MIrSHm8UZvIF5wFwKcxzA5zy7ZzYfrpVXtQn_2fr4XKqmIA="
+    },
+    {
+      "title": "stockgro.club",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd0NYX0ZGibRrmQiNDNjq_LXn_OvqohJyixVr-1Yhii1ifQWbee_h6oUNQoujdTDnVRr72anCeO3Tbp5qH00Ia3XNMy10qN2KyhF5Alwr90FYoE7itoA=="
+    },
+    {
+      "title": "5paisa.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ5xIlUPKddIZ7PvCQfKOVaR8oA-SluSWqC9Btncy1Ef_COX5a1ZOpzxjZ0OKq0_Bw1b5ukMk_XX2pKq9Z9Fu6tZIHAkwmx_FgJ6SNQpoKEMu4R6NtEg6Es86k6BtEuv7XF05AkTIR6R9LV-QXIr2sgIfkbO4w3baMTizHXraKXBRnRI95qFSDm5cN86iZ-aSjdhFaYNRVzyn3t0kQpoMDUGoJ7ehobWxn"
+    },
+    {
+      "title": "economictimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNc-Hj5gF9OLiSQ-9fJO-Ttdom1_pNSbVikYg2XaJSY9-lVKIlf9_iCN-_6LPdXM4gSrqFhqi120jW4A6vHmUi2egnxrKLDpaBHrwHiwhOkZ4VqoYJ8RVlU3NrNTRaTfzuHBd6iYWLfEnacOSiPJ-F97skMLpol7J7VQUOpt-2d2Bcc0mfGe8lbZoDeVXHYo99voRVANlM7Q0s1yCg74NFuYbXZXBn4zVCHDifeGQjVaQNsR6CioZQnKIRXmuPJmDlMT45TQh9nAYSMW8RGUim6xS7xCyseDttqi-U5hcP6NBF-JcuGImE6beRiEzqSgCtL5gajg=="
+    },
+    {
+      "title": "investing.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsuWle9BAzNEgLl89Aw0HzIs5HJ5zcQMYrzYQefpOri6xbGP8botNbh-Ix1wwKNu8_v903LlERNVJBfn5gI7XtK-KL-bg0wtSCw9jORiHFxAmryd7G89QIGg-VM0ia1Jm_IZkT7RfEz-FP3WmQJeqXOjdTrnxRe-41MIhYgaLRNxDga3GUvENdBIbT2VHItB8LGDNECUssB_Durtrr1K6PItS81t6_8RY7d8YU04qu1Q=="
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5llmW_3OUzVFYC-dhGyeNd1F5jozMEQ_eZGZH_4gJ3sLspY4LG2atfB6ULtZrezMkgwzTQ_xtpsMuAUdGYgIXVlLgGRqOdRqyreIRgMRk1nHp8_Q-RIGaaLfpCUYvpcqAY0osBucgBV7lo1erXz4gw1dqcvZtraWS-SaiVNq1XUKslbjBsFxRmYWeYWW_s16n9QCke2IXnnDBx5Q3YxJ6Z0v0ahHNfwF5Yrlo8_SBBBdb9IDD8tp7yqpGkdAowzdRdGbNTA=="
+    },
+    {
+      "title": "rediff.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSE9Y5Py2bdQcs6xN493SGE7cqOjMFcddY4kMfYwNRX9i1AX1JJ43bPwGSPCmrWjzkRzLe4hRvH7CH_HOy2e_eCJByKEemvZ_MCyDHZ-P8qMnvRQxoiy6doiX-iz5TY6M0g0CbxiEAOUsZR-t2usoYa-JAaBKkDIo7iUsPikVySNYdpqZcJ6mhVs0voUIg1UCjmBoNtVjbX5c1iCVKs8B7BGQ="
+    },
+    {
+      "title": "thenextweb.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpnkSzkX2WlN2WdC6DZSOZlDV7jeXFd9zRUjTg139RkWg0O0qZy9ONeF4zK8NB2RazMkH5tbI1pk8XLQqoJUq2T0GesyWIgtttD55P9aGg6tOxOkawSoJ11rili4yMa684rPSyP2RgNj4pwzoF1AE="
+    },
+    {
+      "title": "zeebiz.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELCzrNHHo7Afbszs5yN0SqudjmUuUGYOGQQnlgT55Zs9R2BwmCuYvoRIfJLX8RdDaOUa83LcicocLpL-r2mLZtXGXRbdlEziBUZp7744uJb0RAcsO0-nLBU7GAtt37YzVGWtSV8Xj0FPbsoFFoeTUNKa5apa1kQ5Fq9IU51A0_WIJcINx2E2PhkmHjMLO1R5OLzDd2hSpeMwBxaOCFcE0TGKYWNGGaFoX8pv4eJCTHOyPzucNm-P4Drt2Z"
+    },
+    {
+      "title": "dailyhunt.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmucBlbbB5RCicem8QBOUiH3L7ERz1_4cA4GwQc69cHp2fyxa7vFpAzbi0ayjyZj6hMnMGA_PoqdEfj-vCsXUrLPBusFi1DIqGjiHBiANIhiwZ0o3G70b1ndgT-HIwBgbhxVvi-VXwmd7JVSro35lvhpYoxkweHjz3_V86n5EzhyrxG0I6O-ghJuB98KrmORwUrgkQ-kJFnpbjMFaYvPC8iaBtLv1Z0cbiYgJRKzlPOOz59IRFzMQBbKGacD6iW2IAjKQY976x4rvZmkm28SmSKILgh17aCnX02Z1-bPnKrRv8rpjuhoiC4uU4lp3rIgg4rZtPouRP2Q=="
+    },
+    {
+      "title": "economictimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdYbKaeBjNBbB76GsdsZWxXP4A4Q1s3fQCLuQoZYJkNOwt0mC67JVEeF-NmSu6ImLBZvnoiMamcY5_4MsYPYjag2KXr5y2pkiL7FoD3Ii-QCYN9VVmz2_unACins-Kn5GQorY0rskIRa60c0VCiGpEYXK5pg1MEbUvTJmNHpxgvDnlhqTUuexKyDhn6zZVhi90vHT6f7smuFgH8U4pAAE-omCVeJ9A9oAeBzl-RP6lfx4W4c2iNyadmAOECnziPEN66wvOOGiLsw=="
+    },
+    {
+      "title": "business-standard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkUDRrq9bIP9AWm1iLRtMG4wtkEBl_MqFoTcrdCumxpOo9VIIPsOta7gox04Y2V-wDdKFg2JYhJKNMwlUHi6H061nw7nTI-lb0-fJto8Q1A3Gpul6cMzvM6B_0hjiSQg1NWJgxAxfehN9qjo3TVMEz-dD1XCIX4C3xTSEDHZ9pCZwbcghkokevIIbadtxCl0gwTRGTMph6NkTuugOq0t0pkf4VPB5t7-hHwlQoo_F02nPOpVRXMAmaKubM0udvGw=="
+    },
+    {
+      "title": "angelone.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBUa8HH7HqsEWEDZSFLo6oXmh0A2PwI2yWilLebycXanCWndJf9oGBzNpA2O8-yCsfdbwhO7Wpufry54459K5JX3fKPuJ90BdtodQE1InECtJV_1fjV_RZ4o5u5ZwWK8xFmRrJVEGpKmSVQ0SBzdLqEf6HHFldtdJB5DuvdZ_tPV4SAtrMt9i7f9PUopTRWYqve1wQTegBsoJPrTDGUZXowup--ccnGTX_LaTA9j93kVEi7gXifTBnaIpDyPRqUEMQcEE3zlJ3sjz_iQ=="
+    },
+    {
+      "title": "ndtvprofit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkcnc6k355BZIcBIZ2xTp5WElMb_RgVQ4kIo_a3S0uFFf8K9VvfisFjbVOBNuh1ewUXW6K9NxE6i9b8U8QTRwTFrsC_dJki9XmFHyw0Q1H3sksy8Nhk4LlBSdnfLqvlJ25cOFNSgJ02X_QB-7f8sktrIqEu3o-csLSZA7WF5LL7XYTcwb_DHFa8xN1AMRzRaIX2DIOoOA5F-lDQ5_5qmdr5nYVo3wWajN8DOL8SSugeq6uyAI="
+    },
+    {
+      "title": "nuvamawealth.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEonvdBXaXUYZzIlpo3wNxQ1qvwrq98B4ccmlORDKBM_x-BNetfwUcn_JcsMruKVRy8AenWphVQQiM5y0P39MekZAwkcKuS2GPpC9fu1lnQ5lPzU9MHd3Lb7rEjILq2-k8slf3BYMnwSnV-KjOX_og="
+    },
+    {
+      "title": "phonepeinvest.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6rol7yImh59JBLkTj1PLkdBHwO9Wn2IjMxMddVbL-1w6VQC8B8U5-OJt3iirlXpXF_spg3z1RSYxK-2pH8MQc6iDho7U4Km3RmQDngmP9JSksJSeRjfsup_8k-3hnZWG9MFj25YPknvlP"
+    },
+    {
+      "title": "trendlyne.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbL-2b8h_LlJ6QkVLQCGQ2hF8pmveLA_YQ-hqnCwy0hZUnyHN47jl8MjTLv8SSFq5mdNrTejnPpOn_a8TxTrHcPhJufJcaTMp_K_vrQvC1fG95Qx0I4COgdzRdYt1LQXDbf-YkqkpfX8oKHw60pkg85hwOAtXFzBf-LmlXBCR9eUM8R5INMbtfXwo2W3GcFU-uf0vz4sk="
+    },
+    {
+      "title": "marketsmojo.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF2LZo0jal4_qASrd_cVtwSWaGPrfAtpDnEGLxXxSNyTtlCFo7GYtpg_97aegxA_xoKKjOuR4gQoZIUZb_9vEa7TkG3zLqhUBaoY1rAHa9WtSReq9cTgKc7WLICdsjllOaVbHZcbSJ77fWz3BR7YWx5Ra0gw8fCcA_fBrOWw1ocQ9lqEPQOpUglKSaYIt0r2CSX9TKvBeuU6-IgccCZRvbEzFN0ZjV00VSkOMbrtdhxAKEOp_nZS34ye-t4VzExd7TGc-r0gasq7EJpGlv7FQXOcDLDQ=="
+    },
+    {
+      "title": "kalkinemedia.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVcu4JXEGGXyYi4kdQR2V1RLNcqSwmz_DkV6SLZww_ZI21mH_mjcu17iDKbwip46a_HwShwkKm1jLqo35CIxOcb5hF__pYaWHF8m3eo8qbWTwY7rWyGYyGxEHL3cC82qoe4PdJ08__TIOEc5yFsv45_HUoYmlW6Urac5XwmxrcVSHe-DzfzuicLkkuHFZJ0QgaRCwvMdkkHZvDjK5NLCnolD9lH_TyGm3agR15LwxBq8GsyQ6BzhHL_p84f88="
+    },
+    {
+      "title": "screener.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMooPQII5onXYv3rg6mTqAEhuC2k5ZZ1IiggZQ77sWK2cF8Xrq5soUt2rchACCENneSziLsI70_PNAEg1DLwSakS3Ukyfq-DHiUzZRODHHDPebnNZgN1TSP6c0DpOiAGzx"
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_FmayPiv5TYSjUJEfSDcqTTxG3uvwS6n7jAV9FhK_ga-84wNI6di3BsB1q6LCBY3BhstO1jSuL-HePLS9CFp8rre-MB3a5F-0aGngG5VMHabaZY2l_ae0uLW_a0wxtL_qZmBu3thpHgF1RL8K"
+    },
+    {
+      "title": "livemint.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1ahZB8SNj3OcC1iblOEUCi_Jmvd6fJ03PBlbcaLRgNQI5Ekvl_TplTE16lnCJDn9U5E99of2-IYJ7p1G6ncssM9Ih21IxdCcFSB8y-hQiQFMCxFkcu5tioS06mX43LuhmjP0X5KvCsROFX9HnRHh5TT_EZoSh7cBbUfwRCR8VydV5cjbIraT5t8ypsgJTPC4BMl2Qh-WoCL7lMw5RUN-eM9ClMEwcrCVwJp8R5UMJ-sN4z036h7h3DBkLHqH3f8z-kxi-Z9Vl3myCAm0Eo2ihJTWx0v8XyohW5Few51qfwF4YInO82k7NMMTghIcs_Lg="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwQvksITbviOiouLWoaHg40vbpv_Eu-1oyIucg52_hR_JLsbT0NDuY1NjJEsG84CcNIcAfET1sigcx9ZO8vGI-75_3uNpWtAyc7v6ijLcsFekpw2oQiD1knMBPcZ4YPB5CoF6m3NabbFfNHDvh5F5Gc92tKGzlXaEQaBX_rdVpOw7XE4Lp-lT2i5Tz08M63NczIXZY_iE92TgCblKFFSDIFT8k99AAFoyNAFKp7b-of5VQV3Za46exnxA7aXbAcSmxiwud3kilqV51UiYx-1i_EzCCJZ0cYXZumhlGK2F33cM="
+    },
+    {
+      "title": "stockscans.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhfBdPay-HkPG-3EdNCapSN8X7xWUDifkJZHsGl4gIv2pJ08BHqoYyjWYIHP1VKhLkjilbfCnq5gTLZ-WabnyNxFJokPOFi9QEg6hr3fI3979EoM6lqUu7prhHUDtv0-qtHRqye45tOM3nJowiojqRIiBl6ihoQOZb_sZhoplT"
+    },
+    {
+      "title": "businessworld.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfZ4vfoykDc6hwgMUKRPPZiCaSnPAtH4TiYwPG-jXM685LLvQQMQWvrrZNWsKaihKDwqHT_4lTJadPFwDG6D4HJwseZEFaLrWGqr0usnp0ZVfOeHMXxIBKGBRzBdHBdxYDG4NzR8ktwxrbtio6FcfB0XMYH-zSj1MSUdG3XUgGFNZFVyLn69CJP8i9TDeGhEa6OamFQYCTA605DtWyghc0rmDwd1G_0gU="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRWOgpLElpR4ZCJN4OBtOIn5k0YBlSTf3tfM_LEEue8SD-Ta6Qb0fwatRrPI8AJXBLY5fJ8l7LCz4lt_vm6hT-62FKpNICmSP5SufVLYAptcbmNEB2yb9oYqxvOHJnoSbwnnUtOUsQRIuS51n9XvqW2mX5joLxpbUaf7ZbS7MhChba7ZZBKPUotXPfjFM6ItMivyyUCXEJcEkozAVoC7qAhmsyBqrT8c6Ze75tq7Vxra5X5wStMiVBjWMOAzA_EAw0RD5gUA=="
+    },
+    {
+      "title": "trendlyne.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Ktm3i0d01otFNK_xL_OBCrrzlpzPPONETiCYCNrYJK4cLV32NCLm2QOMbQmXZnypJhJknoYH8MPtW_dPK4X2UbXOp5HCrlXiz9BCaGh-i6za2UxrksYX22yMasmF0fz6wcIujoD7"
+    },
+    {
+      "title": "aninews.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER_WFrvSgKc_-TG33vc_pk6AQ5DYnLkMSdjsXB8mf9KvHhPZG5JqQLFPMafB5goZB1raAlcUeiW76bZ7jAMdZr5O1YGSnPrSW2ddzU_J9QeFpDtely8_LQvr5AVIgEVTsMwDhqgQn1gn4CpHZ0t5TUBg7DLu9wIl5XxE2rWPiX5PjUvhqC5cu86oOrNqs8cdl0bLERB78RaXx9eTgid7nzKIN_rKArrC7_kex4atG2ZjAdWJSe"
+    }
+  ]
 }
