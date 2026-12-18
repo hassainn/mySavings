@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T17:06:18.071Z",
+  "generatedAt": "2026-12-18T17:46:26.031Z",
   "sessionDate": "2026-12-18",
   "status": "ready",
   "scanGeneratedAt": "2026-12-18T17:05:59.759Z",
@@ -239,13 +239,102 @@
   ],
   "previousSession": "2026-12-17",
   "intelligenceGeneratedAt": "2026-12-18T16:14:41.531Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "commentary": "With the Nifty 50 snapping its three-day slide to close at 25,728.55 above its 21-day EMA on net institutional accumulation, top-line index stabilization is evident. However, our internal market breadth score sits at an unconvincing 44% with the deterministic gate classified as WEAK. Stan Weinstein and William O'Neil teach that sustained market leadership cannot thrive on narrow shoulders; over half the market remains out of gear. When market breadth diverges from index price, breakout failure rates multiply. We maintain strict progressive exposure, demanding both Stage 2 technical structure and accelerating CANSLIM earnings power. Non-equity instruments and speculative, unprofitable turnaround candidates must be filtered out until general market breadth decisively broadens.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA / O'Neil CANSLIM / Weinstein Stage Discipline",
+    "bySymbol": {
+      "AAREYDRUGS": {
+        "stage": "Stage 2 advancing",
+        "technical": "Trading above EMA21, SMA50, and SMA200, carving out a double-bottom base with a 122.67 pivot. RSI 59 shows steady momentum without overextension. However, volume characteristics remain pedestrian, lacking the institutional accumulation punch demanded by O'Neil for an authentic high-volume breakout.",
+        "epsGrowth": [
+          "Q2 FY27 +34%",
+          "Q1 FY27 not verified"
+        ],
+        "revenueGrowth": "+5.3%",
+        "earningsTrend": "Steady",
+        "growthQualified": "Partial",
+        "fundamental": "Operates predominantly as a low-margin bulk drug trader with thin operating margins near 1.5% and low 3-year average ROE of ~3.1%. While debt-to-equity is manageable at 0.33x, sluggish 5.3% top-line growth fails CANSLIM criteria for top-tier institutional sponsorship.",
+        "verdict": "Watch",
+        "risk": "Violation of the 110.44 stop breaches key double-bottom support; cut losses immediately without hesitation."
+      },
+      "ABGSEC": {
+        "stage": "Unclear",
+        "technical": "Quotes above 21 EMA, 50 SMA, and 200 SMA on elevated relative volume (3.87x). However, price fluctuations reflect underlying CRISIL sovereign bond yields and NAV movements rather than genuine institutional equity accumulation or supply contraction.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "ABGSEC is an exchange-traded debt fund tracking sovereign Indian G-Secs, not an operating corporate entity. Standard CANSLIM and SEPA equity fundamental metrics, including EPS acceleration, sales expansion, operating margin trends, and ROCE, are entirely inapplicable.",
+        "verdict": "Avoid",
+        "risk": "Break below 113.58 reflects adverse macro bond yield shocks; debt ETFs fall outside equity breakout frameworks."
+      },
+      "ACE": {
+        "stage": "Stage 2 advancing",
+        "technical": "Constructive Stage 2 advance holding firmly above rising 21 EMA, 50 SMA, and 200 SMA. Forming a proper base with double-bottom characteristics and handle consolidation (25.7% depth, 5.5% handle) approaching the 1,369.37 pivot with healthy RSI at 55.",
+        "epsGrowth": [
+          "Q2 FY27 +82%",
+          "Q1 FY27 +22%"
+        ],
+        "revenueGrowth": "+25.0%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Partial",
+        "fundamental": "India's dominant mobile crane player (63% market share) demonstrating powerful capital goods operating leverage. Boasts pristine balance sheet (almost debt-free), high ROCE of 31.6%, strong ROE of 22.8%, and expanding operating margins near 20% on back of infrastructure capex.",
+        "verdict": "Constructive",
+        "risk": "A close below 1,300.45 breaches the 50-day moving average and handle low, triggering mandatory exit."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Displays Stage 2 strength above upward-sloping EMA21, SMA50, and SMA200. Carving a rounded cup-and-handle pattern (27.1% depth, 7% handle) right at upper boundary resistance, backed by positive MACD momentum and RSI 66.",
+        "epsGrowth": [
+          "Q2 FY27 +45%",
+          "Q1 FY27 +72%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Steady",
+        "growthQualified": "Partial",
+        "fundamental": "Leading liquid and gas logistics operator with robust profitability, posting 45% net profit growth, 21% ROE, and low debt-to-equity (0.06x). However, quarterly revenue contracted 3.5% YoY, leaving the CANSLIM sales expansion pillar temporarily unconfirmed.",
+        "verdict": "Constructive",
+        "risk": "Breaching 1,421.80 invalidates the handle structure and signals supply exhaustion, warranting an immediate cut."
+      },
+      "AEGISVOPAK": {
+        "stage": "Stage 2 advancing",
+        "technical": "Clean Stage 2 uptrend characterized by rising EMA21, SMA50, and SMA200. Price tightens constructively against neckline resistance at the 321.17 trigger, accompanied by constructive volume support and positive MACD trajectory.",
+        "epsGrowth": [
+          "Q2 FY27 +59%",
+          "Q1 FY27 +100%"
+        ],
+        "revenueGrowth": "+44.3%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Fires on all CANSLIM cylinders. Q2 FY27 revenues surged 44.3% YoY and profit grew 60.5%, driven by massive EBITDA margins (~78%) across expanding liquid and LPG storage terminals at Pipavav and Mangalore. High valuation multiple is offset by exponential capacity runway.",
+        "verdict": "Leading",
+        "risk": "A break below 300.69 violates pattern pivot support, requiring prompt stop execution to safeguard capital."
+      },
+      "AERONEU": {
+        "stage": "Stage 2 advancing",
+        "technical": "Price trades above EMA21, SMA50, and SMA200 within a deep 39.1% cup and 9.4% handle. Although challenging the 103.69 trigger, price momentum lacks underlying institutional accumulation and is decoupled from deteriorating operational results.",
+        "epsGrowth": [
+          "Q2 FY27 negative",
+          "Q1 FY27 negative"
+        ],
+        "revenueGrowth": "+3.5%",
+        "earningsTrend": "Negative",
+        "growthQualified": "No",
+        "fundamental": "Severely fails fundamental screening. Q2 FY27 slumped into a net loss of Rs 3.92 Cr (-466% YoY) despite nominal 3.56% top-line growth. Negative normalized ROE (-3%), negative interest coverage (-0.13), and negative P/E expose high speculative risk.",
+        "verdict": "Avoid",
+        "risk": "A drop below 97.75 breaches base support; severe fundamental decay demands immediate capital preservation."
+      }
+    }
+  },
   "history": [
     {
       "sessionDate": "2026-12-12",
