@@ -5861,10 +5861,29 @@
     },
     {
       "sessionDate": "2026-12-19",
-      "generatedAt": "2026-12-19T10:17:41.192Z",
+      "generatedAt": "2026-12-19T16:16:25.230Z",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital.",
       "ideas": [
+        {
+          "symbol": "360ONE",
+          "name": "360 One Wam",
+          "pattern": "Double bottom",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Armed",
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 1265,
+          "entryTrigger": 1298.2,
+          "stop": 1230.47,
+          "target2R": 1433.65,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "2.65× 20-day average volume",
+            "RSI 53 supports momentum without extreme extension",
+            "Two aligned swing lows with neckline pressure"
+          ]
+        },
         {
           "symbol": "AAREYDRUGS",
           "name": "AAREY DRUGS & PHARM LTD",
@@ -5872,16 +5891,35 @@
           "confidence": 99,
           "state": "Watch",
           "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 119.26,
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 119.89,
           "entryTrigger": 122.67,
-          "stop": 110.44,
-          "target2R": 147.13,
+          "stop": 110.62,
+          "target2R": 146.78,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
-            "RSI 59 supports momentum without extreme extension",
-            "MACD is above signal and zero line",
-            "Two aligned swing lows with neckline pressure"
+            "2.52× 20-day average volume",
+            "RSI 58 supports momentum without extreme extension",
+            "MACD is above signal and zero line"
+          ]
+        },
+        {
+          "symbol": "AARTIPHARM",
+          "name": "Aarti Pharmalabs",
+          "pattern": "20-day breakout",
+          "confidence": 99,
+          "state": "Watch",
+          "scanState": "Triggered",
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 1240,
+          "entryTrigger": 1234.73,
+          "stop": 1124.5,
+          "target2R": 1455.2,
+          "evidence": [
+            "Price above EMA21, SMA50 and SMA200",
+            "Close cleared the prior 20-session high",
+            "New trailing-year price high",
+            "MACD is above signal and zero line"
           ]
         },
         {
@@ -5891,130 +5929,92 @@
           "confidence": 99,
           "state": "Watch",
           "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
+          "asOf": "2026-12-18T00:00:00+05:30",
           "close": 114.9,
-          "entryTrigger": 115.58,
-          "stop": 113.58,
-          "target2R": 119.56,
+          "entryTrigger": 115.72,
+          "stop": 113.82,
+          "target2R": 119.5,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
             "Within 1.5% of the 20-session pivot",
-            "3.87× 20-day average volume",
-            "RSI 61 supports momentum without extreme extension"
+            "RSI 63 supports momentum without extreme extension",
+            "MACD is above signal and zero line"
           ]
         },
         {
           "symbol": "ACE",
           "name": "Action Const Equip",
-          "pattern": "Double bottom",
+          "pattern": "SEPA breakout",
           "confidence": 99,
           "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 1342.6,
+          "scanState": "Triggered",
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 1380.9,
           "entryTrigger": 1369.37,
-          "stop": 1300.45,
-          "target2R": 1507.21,
+          "stop": 1294.71,
+          "target2R": 1518.68,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
-            "RSI 55 supports momentum without extreme extension",
-            "Two aligned swing lows with neckline pressure",
-            "Rounded cup 25.7% deep with a 5.5% handle in the upper half of the base"
+            "Close cleared the prior 20-session high",
+            "New trailing-year price high",
+            "2.85× 20-day average volume"
           ]
         },
         {
           "symbol": "AEGISLOG",
           "name": "Aegis Logistics",
-          "pattern": "Cup & handle",
+          "pattern": "SEPA breakout",
           "confidence": 99,
           "state": "Watch",
           "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 1396.3,
-          "entryTrigger": 1530.23,
-          "stop": 1421.8,
-          "target2R": 1747.09,
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 1468.6,
+          "entryTrigger": 1510.41,
+          "stop": 1397.92,
+          "target2R": 1735.38,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
-            "RSI 66 supports momentum without extreme extension",
-            "MACD is above signal and zero line",
-            "Rounded cup 27.1% deep with a 7% handle in the upper half of the base"
+            "Close cleared the prior 20-session high",
+            "1.58× 20-day average volume",
+            "MACD is above signal and zero line"
           ]
         },
         {
-          "symbol": "AEGISVOPAK",
-          "name": "AEGIS VOPAK TERMINALS LTD",
+          "symbol": "AEROENTER",
+          "name": "Sat Industries",
           "pattern": "Double bottom",
           "confidence": 99,
           "state": "Watch",
           "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 311.9,
-          "entryTrigger": 321.17,
-          "stop": 300.69,
-          "target2R": 362.14,
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 135.04,
+          "entryTrigger": 143.64,
+          "stop": 133.76,
+          "target2R": 163.42,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
-            "1.17× 20-day average volume",
-            "MACD is above signal and zero line",
-            "Two aligned swing lows with neckline pressure"
-          ]
-        },
-        {
-          "symbol": "AERONEU",
-          "name": "Sah Polymers",
-          "pattern": "Double bottom",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 102.03,
-          "entryTrigger": 103.69,
-          "stop": 97.75,
-          "target2R": 115.58,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Two aligned swing lows with neckline pressure",
-            "Rounded cup 39.1% deep with a 9.4% handle in the upper half of the base",
-            "Stage 2 advancing, above rising 50/150/200 DMA"
+            "2.04× 20-day average volume",
+            "RSI 70 supports momentum without extreme extension",
+            "MACD is above signal and zero line"
           ]
         },
         {
           "symbol": "AETHER",
           "name": "Aether Industries",
-          "pattern": "Near breakout",
-          "confidence": 99,
-          "state": "Watch",
-          "scanState": "Armed",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 1993.9,
-          "entryTrigger": 1996.89,
-          "stop": 1856.69,
-          "target2R": 2277.29,
-          "evidence": [
-            "Price above EMA21, SMA50 and SMA200",
-            "Within 1.5% of the 20-session pivot",
-            "RSI 72 supports momentum without extreme extension",
-            "MACD is above signal and zero line"
-          ]
-        },
-        {
-          "symbol": "AKUMS",
-          "name": "AKUMS DRUGS AND PHARMA L",
           "pattern": "SEPA breakout",
           "confidence": 99,
           "state": "Watch",
           "scanState": "Triggered",
-          "asOf": "2026-12-17T00:00:00+05:30",
-          "close": 920.2,
-          "entryTrigger": 918.92,
-          "stop": 850.32,
-          "target2R": 1056.12,
+          "asOf": "2026-12-18T00:00:00+05:30",
+          "close": 2015.6,
+          "entryTrigger": 1998,
+          "stop": 1853.58,
+          "target2R": 2286.82,
           "evidence": [
             "Price above EMA21, SMA50 and SMA200",
             "Close cleared the prior 20-session high",
             "New trailing-year price high",
-            "1.71× 20-day average volume"
+            "1.62× 20-day average volume"
           ]
         }
       ],
@@ -6022,22 +6022,22 @@
         {
           "symbol": "AAREYDRUGS",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 119.89; scanner state Armed. This is not an executed trade or an intraday stop/target check."
         },
         {
           "symbol": "ABGSEC",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 114.9; scanner state Armed. This is not an executed trade or an intraday stop/target check."
         },
         {
           "symbol": "ACE",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 1380.9; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
         },
         {
           "symbol": "AEGISLOG",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 1468.6; scanner state Armed. This is not an executed trade or an intraday stop/target check."
         },
         {
           "symbol": "AEGISVOPAK",
@@ -6052,12 +6052,12 @@
         {
           "symbol": "AETHER",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 2015.6; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
         },
         {
           "symbol": "AKUMS",
           "previousState": "Watch",
-          "observation": "No newer scan observation; outcome unknown."
+          "observation": "Latest scanned close 937.55; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
         }
       ]
     }
