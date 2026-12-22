@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T18:22:16.175Z",
-  "sessionDate": "2026-12-22",
+  "generatedAt": "2026-12-22T19:29:43.376Z",
+  "sessionDate": "2026-12-23",
   "status": "ready",
   "scanGeneratedAt": "2026-12-22T18:21:58.782Z",
   "gate": "WEAK",
@@ -197,49 +197,49 @@
   ],
   "observations": [
     {
-      "symbol": "360ONE",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 1267.9; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
       "symbol": "AAREYDRUGS",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 122.63; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "AARTIPHARM",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 1183.3; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "ABGSEC",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "ACE",
+      "symbol": "ACUTAAS",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1318.2; scanner state Caution. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "AEGISLOG",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1479; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "AEROENTER",
+      "symbol": "AEGISVOPAK",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "AETHER",
+      "symbol": "AGARWALEYE",
       "previousState": "Watch",
-      "observation": "Latest scanned close 2030.4; scanner state Caution. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "AJAXENGG",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ALEMBICLTD",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ALIVUS",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-21",
+  "previousSession": "2026-12-22",
   "intelligenceGeneratedAt": "2026-12-22T17:35:31.145Z",
-  "commentary": "With a weak market breadth score of 35 and persistent distribution days across the Nifty 50 and Sensex, disciplined risk management takes absolute precedence. Stan Weinstein's stage framework mandates caution as broad benchmarks threaten breakdown below key moving averages, turning the overall environment hostile for fresh breakouts. Jesse Livermore and William O'Neil consistently taught that even the soundest Stage 2 setups experience elevated failure rates when institutional liquidity contracts and FII outflows accelerate. In this defensive environment, exposure must remain strictly progressive, position sizing modest, and stops unyielding. We only consider setups displaying genuine relative strength and earnings acceleration, while capping extended or decelerating profiles at Watch.",
+  "commentary": "With benchmark indices breaking below key moving averages and market breadth sliding to a defensive 35 under persistent FII distribution, Weinstein and O'Neil disciplines mandate capital protection. When the market gate is WEAK, Stage 2 breakouts suffer high failure rates as systemic distribution overwhelms individual momentum. O'Neil's market direction rule demands waiting for confirmed follow-through days before deploying aggressive risk. Minervini's progressive exposure rules dictate keeping pilot position sizes small, raising cash reserves, and cutting losses without hesitation. While select specialty chemicals, terminal infrastructure, and healthcare names exhibit constructive relative strength, their asymmetric reward profiles remain constrained by market headwinds. Preserving mental and financial capital overrides any impulse to chase setups.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,106 +248,96 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box & Livermore Discipline",
+    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box",
     "bySymbol": {
       "AAREYDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Trading above rising 21-EMA, 50-SMA, and 200-SMA, breaking out to new trailing-year highs on RSI 67 momentum. However, consolidation volume patterns remain loose without tight VCP characteristics, signaling fragile demand in a weak tape.",
+        "technical": "Price holds above EMA21, SMA50, and rising SMA200, clearing a 20-session high and printing fresh 52-week highs. RSI at 67 shows firm momentum, but volume expansion on the pivot is unconvincing, and relative strength is mediocre compared to true market leaders.",
         "epsGrowth": [
-          "Q2 FY27 +40%",
-          "Q1 FY27 +13%",
-          "Q4 FY26 +232%"
+          "Q2 FY27 +34%",
+          "Q1 FY27 not verified"
         ],
-        "revenueGrowth": "+6%",
-        "earningsTrend": "Accelerating",
+        "revenueGrowth": "+5%",
+        "earningsTrend": "Steady",
         "growthQualified": "Partial",
-        "fundamental": "Trading-dominated pharmaceutical bulk drug model with razor-thin 1.5% operating margins and a weak 2.7% ROE. While debt-to-equity is manageable at 0.33x and promoter pledge is 0%, top-line growth (+6%) fails O'Neil's 15% minimum threshold.",
+        "fundamental": "Low-margin bulk drug trading structure keeps operating margins under 2% and ROE suppressed at 2.7%. Debt-to-equity is manageable at 0.33x, but muted top-line growth (+5.3%) fails CANSLIM criteria for institutional-grade sales acceleration.",
         "verdict": "Watch",
-        "risk": "Fails on a decisive break below the 110.85 pivot stop; cut immediately to avoid deep drawdowns in low-margin cyclicals."
+        "risk": "Thesis fails if price slips below the SMA50 trigger at 110.85; cut losses immediately."
       },
       "ACUTAAS": {
         "stage": "Stage 2 advancing",
-        "technical": "Textbook Stage 2 continuation within 1.5% of its 20-session pivot at 4,386.68. Demonstrates elite relative strength with volume 1.83x its 20-day average and an RSI of 67 reflecting constructive absorption near all-time highs.",
+        "technical": "Stage 2 uptrend consolidating within 1.5% of its pivot on 1.83x average volume. RSI at 67 reflects bullish momentum without exhaustion. Demonstrates elite relative strength, holding tight boxes while benchmark indices suffer heavy distribution.",
         "epsGrowth": [
           "Q2 FY27 +73%",
           "Q1 FY27 +68%",
           "Q4 FY26 +106%"
         ],
         "revenueGrowth": "+43%",
-        "earningsTrend": "Accelerating",
+        "earningsTrend": "Steady",
         "growthQualified": "Yes",
-        "fundamental": "Exemplary CANSLIM profile in specialty chemicals and semiconductor photoresists. Robust 35.9% operating margins paired with 21.6% ROE and 27.7% ROCE. Debt-free balance sheet (0.00 D/E) with zero promoter pledge and strong institutional backing.",
-        "verdict": "Leading",
-        "risk": "Thesis invalidates below the 4,146.84 swing support; exit promptly to limit capital impairment if the breakout falters."
+        "fundamental": "Textbook CANSLIM profile driven by semiconductor photoresists. Robust quarterly sales growth of 43% and 73% EPS expansion complement an exceptional 35.9% operating margin, zero debt, 27.7% ROCE, and unpledged promoter holding.",
+        "verdict": "Constructive",
+        "risk": "Invalidated if price breaks below the 4146.84 consolidation low; enforce strict stop discipline."
       },
       "AEGISLOG": {
         "stage": "Stage 2 advancing",
-        "technical": "Stage 2 advance clearing a 20-session high above rising 21-EMA, 50-SMA, and 200-SMA, backed by positive MACD. However, absence of dry volume contraction raises risk of breakout exhaustion against market headcurrents.",
+        "technical": "Maintains Stage 2 posture above EMA21, SMA50, and SMA200. Price cleared its 20-session pivot with positive MACD momentum. However, volume expansion on the breakout is lacking, creating overhead supply risks in a choppy market environment.",
         "epsGrowth": [
-          "Q2 FY27 +31%",
-          "Q1 FY27 +140%",
-          "Q4 FY26 +43%"
+          "Q2 FY27 +45%",
+          "Q1 FY27 +116%"
         ],
-        "revenueGrowth": "-3.5%",
+        "revenueGrowth": "0%",
         "earningsTrend": "Decelerating",
         "growthQualified": "Partial",
-        "fundamental": "Prominent liquid logistics operator with sound balance sheet and 22.9% ROE. However, quarterly EPS growth decelerated markedly from +140% to +31%, accompanied by negative quarterly sales growth (-3.5%), capping setup quality under CANSLIM rules.",
+        "fundamental": "Q2 net profit grew 45% YoY, but sales stalled at 0%, missing O'Neil's 15% minimum revenue expansion threshold. Moderate gearing below 0.6x provides stability, but decelerating bottom-line growth velocity caps the leadership rating.",
         "verdict": "Watch",
-        "risk": "Violated if price closes below the 1,396.95 stop level; enforce swift loss cutting to prevent severe pullbacks."
+        "risk": "Setup fails on a close below swing support at 1396.95; exit without hesitation."
       },
       "AEGISVOPAK": {
         "stage": "Stage 2 advancing",
-        "technical": "Forming a double-bottom structure above key moving averages with volume expanding to 2.67x average and RSI at 68. Despite constructive price structure, elevated churn near resistance indicates institutional distribution.",
+        "technical": "High-momentum double bottom breakout confirmed by heavy volume expansion of 2.67x average. Price trades cleanly above all key moving averages with RSI at 68, exhibiting exceptional institutional accumulation and relative strength against weak indices.",
         "epsGrowth": [
-          "Q2 FY27 -4%",
-          "Q1 FY27 +22%",
-          "Q4 FY26 +15%"
+          "Q2 FY27 +59%",
+          "Q1 FY27 +108%"
         ],
-        "revenueGrowth": "+11%",
-        "earningsTrend": "Negative",
-        "growthQualified": "No",
-        "fundamental": "Terminal operator trading at a premium P/E of 114x with modest 11.0% ROE. High capital expenditures from the Tristar acquisition coincide with negative quarterly net profit growth (-4%), failing CANSLIM C+A acceleration standards.",
-        "verdict": "Watch",
-        "risk": "Breach of the 302.00 double-bottom pivot invalidates the setup; execute Minervini stop discipline immediately."
+        "revenueGrowth": "+44%",
+        "earningsTrend": "Steady",
+        "growthQualified": "Yes",
+        "fundamental": "Premier liquid and LPG terminal operator posting 44.3% revenue growth and 78.4% EBITDA margins. A strong balance sheet with gearing below 0.6x and substantial liquidity supports aggressive terminal capex despite a modest 11% ROE.",
+        "verdict": "Constructive",
+        "risk": "Pattern aborts on a breakdown below the 302.00 pivot base; cut losses instantly."
       },
       "AGARWALEYE": {
         "stage": "Stage 2 advancing",
-        "technical": "Stage 2 advancing trend completing a double-bottom base above rising 21-EMA, 50-SMA, and 200-SMA. Positive MACD and an RSI of 64 denote steady accumulation without technical extension ahead of the 618.92 neckline.",
+        "technical": "Constructive double bottom breakout trading firmly above EMA21, SMA50, and SMA200. RSI at 64 and positive MACD histogram verify momentum and relative strength, though volume confirmation requires broader expansion to overcome market drag.",
         "epsGrowth": [
-          "Q2 FY27 +89%",
-          "Q1 FY27 +40%",
-          "Q4 FY26 +9%"
+          "Q2 FY27 +56%",
+          "Q1 FY27 +32%"
         ],
         "revenueGrowth": "+31%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "India's leading eye care hospital network exhibits explosive earnings acceleration from +9% to +89%, propelled by strong surgical volume growth across 324 centers. Sound balance sheet with low leverage and zero promoter pledge.",
-        "verdict": "Leading",
-        "risk": "Pattern breaks down on a close below 588.20; close out the trade without hesitation to protect downside."
+        "fundamental": "Classic earnings acceleration with Q2 PAT jumping 56% on 31.4% top-line growth, powered by 18.8% same-store sales growth and NCR hospital expansion. High institutional ownership and healthy operating cash flows reinforce fundamentals.",
+        "verdict": "Constructive",
+        "risk": "Thesis is negated on a breach below the 588.20 swing low; cut losses fast."
       },
       "AJAXENGG": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructive double-bottom base above all major moving averages, registering RSI of 67. The pattern displays defined neckline resistance at 718.72, though broad industrial sector drag demands strong breakout volume confirmation.",
+        "technical": "Constructive double bottom pattern holding above key moving averages with RSI at 67 and positive MACD. However, price remains within its base structure and has not yet achieved decisive volume breakout confirmation into fresh highs.",
         "epsGrowth": [
           "Q2 FY27 +30%",
-          "Q1 FY27 +5%",
-          "Q4 FY26 +19%"
+          "Q1 FY27 -4%"
         ],
-        "revenueGrowth": "+9.5%",
+        "revenueGrowth": "+11%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Leading concrete equipment manufacturer with 75% market share in SLCMs. Boasts a virtually debt-free balance sheet, 17.8% ROE, and 23.9% ROCE. Earnings re-accelerated to +30%, but top-line growth (+9.5%) remains below CANSLIM's 15% benchmark.",
-        "verdict": "Constructive",
-        "risk": "Invalidated upon a decline below the 667.96 support pivot; trigger disciplined stop execution immediately."
+        "fundamental": "India's leading concrete equipment maker with 23.9% ROCE, 17.8% ROE, and an almost debt-free balance sheet. While Q2 net profit rebounded +30%, revenue expansion of 11.4% misses the CANSLIM 15% threshold.",
+        "verdict": "Watch",
+        "risk": "Violated if price loses the 667.96 support pivot; exit immediately to preserve capital."
       }
     }
   },
   "history": [
-    {
-      "sessionDate": "2026-12-16",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-12-17",
       "gate": "WEAK",
@@ -375,6 +365,11 @@
     },
     {
       "sessionDate": "2026-12-22",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
+    },
+    {
+      "sessionDate": "2026-12-23",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital."
     }
