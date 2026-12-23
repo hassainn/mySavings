@@ -1,293 +1,262 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-22T17:35:31.145Z",
+  "generatedAt": "2026-12-23T09:59:56.207Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Sideways",
-    "changePct": -0.65,
-    "close": 25563,
-    "asOf": "2026-12-21",
+    "changePct": -0.38,
+    "close": 25465,
+    "asOf": "2026-12-22",
     "headline": "Indian market is range-bound today.",
     "reasons": [
       {
         "tag": "Index",
-        "text": "Nifty 50 closed -0.65% at 25,563, below its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
+        "text": "Nifty 50 closed -0.38% at 25,465, below its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
       },
       {
         "tag": "Trend",
-        "text": "The index is down 1.4% over the last five sessions — no clear directional edge (range-bound)."
+        "text": "The index is down 1.7% over the last five sessions — no clear directional edge (range-bound)."
       },
       {
         "tag": "Breadth",
-        "text": "Market breadth is cautious — 28.1% of scanned NSE stocks advancing, 39.2% above their 50-DMA."
+        "text": "Market breadth is cautious — 26.8% of scanned NSE stocks advancing, 39.1% above their 50-DMA."
       },
       {
         "tag": "Order win",
-        "text": "Confirms steady order accretion, reinforcing price support at multi-week breakout consolidation levels near record highs."
+        "text": "Reinforces strong order momentum and improves multi-week setup dynamics as the stock pushes into new intermediate highs."
       },
       {
         "tag": "Macro/flows",
-        "text": "Elevated index-level selling dampens market-wide beta, warranting strict selection and smaller position sizing on swing breakouts."
+        "text": "Heightened index-level volatility and foreign capital outflows increase failure risk on conventional breakout patterns across broad market equities."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautious / Sectoral Rotation",
-  "marketSummary": "Indian benchmark indices remained under pressure on December 22, 2026, with the Nifty 50 slipping 97.35 points (-0.38%) to 25,465.20 and the Sensex losing 446.26 points (-0.54%) to close at 82,831.56, following an initial 166-point slide on Monday. Macro headwinds intensified as Brent crude consolidated above $90/bbl and US 10-year yields hovered near 5%, prompting renewed FII net selling of ₹9,429.67 crore that snapped their five-session buying streak. While PSU banking and media witnessed sharp distribution, relative strength persisted in defence electronics, aerospace, and select EMS names supported by fresh contract flows and institutional block accumulations.",
-  "dailyFocus": "Defensive momentum and capital-goods order execution against overhead benchmark supply. Prioritise high relative strength setups in defence (BEL, HAL) and electronics manufacturing (SYRMA), while avoiding breakdown retests in state-owned financials and conglomerate names facing heavy institutional supply overhang.",
+  "marketMood": "Cautious",
+  "marketSummary": "The Indian equity market is navigating persistent year-end headwinds as the Nifty 50 trades defensively near 25,350–25,450. Elevated crude prices—with Brent crossing $93 per barrel amid geopolitical tensions in the Middle East—coupled with US 10-year Treasury yields sustaining above 5% have prompted sustained foreign institutional outflows. While broad market breadth remains tilted towards declines and rate-sensitive/oil-dependent sectors face margin compression, defence PSUs and heavy electrical equipment counters continue to demonstrate clear relative strength, supported by active domestic order inflows.",
+  "dailyFocus": "Prioritise setups showing strong relative strength versus the benchmark, specifically Aerospace & Defence (HAL, BEL) holding support above short-term moving averages on sovereign contract milestones, while avoiding premature breakout attempts in oil-sensitive and high-multiple discretionary names.",
   "sectors": [
     {
       "name": "Aerospace & Defence",
       "momentum": "Leading",
       "score": 88,
-      "reason": "Consistent high-visibility contract flow from the Ministry of Defence, clearance of stalled fighter delivery pipelines, and robust order backlog multiples (3.4x TTM revenue) are providing clean multi-week relative strength against benchmark turbulence.",
+      "reason": "Demonstrating clear relative strength and decoupling from broad market weakness, bolstered by sovereign contract awards and the removal of technical delivery hurdles on primary indigenous platforms.",
       "catalysts": [
-        "MoD ₹440 crore contract signing for naval electronic warfare systems",
-        "IAF clearance for Tejas Mk-1A induction with first 5 deliveries targeted by year-end",
-        "Long-term requirement indications for up to 180-200 Tejas Mk-2 aircraft"
+        "IAF clearance for Tejas Mk1A induction removing multi-year delivery overhang",
+        "Continuous Ministry of Defence order inflows for naval EW suites and maritime aircraft upgrades",
+        "Expanding domestic capital procurement outlays under Aatmanirbhar Bharat"
       ],
       "risks": [
-        "Supply chain bottlenecks in overseas component/engine deliveries",
-        "Execution milestone delays on complex platform retrofits"
+        "Stretched medium-term valuation multiples across state-run defence units",
+        "Supply chain lead-times for specialised imported avionics and sub-components"
       ],
       "relatedStocks": [
-        "BEL",
         "HAL",
-        "COCHINSHIP",
-        "BDL"
+        "BEL",
+        "COCHINSHIP"
       ]
     },
     {
-      "name": "Capital Goods & Power Infrastructure",
+      "name": "Capital Goods & Power Equipment",
       "momentum": "Improving",
-      "score": 76,
-      "reason": "Strong structural order intake across grid transmission, renewable integration, and semiconductor assembly offsets broader macro consolidation. Multi-quarter revenue visibility keeps base structures intact.",
+      "score": 75,
+      "reason": "Underpinned by robust multi-year unexecuted order books in transmission equipment and industrial power, resisting broader benchmark drawdowns.",
       "catalysts": [
-        "Surge in domestic and export transmission tower bookings past record backlogs",
-        "Domestic OSAT facility commercial ramp-ups and industrial testing partnerships"
+        "National power transmission corridor expansion mandates",
+        "Semiconductor and high-tech manufacturing capacity investments",
+        "Capacity utilization improvements driving operating leverage"
       ],
       "risks": [
-        "Escalating commodity prices and steel input inflation",
-        "Execution lead-times extending on heavy electrical substation projects"
+        "Potential commodity cost inflation if crude and industrial metal spikes persist",
+        "Longer working capital cycles on heavy turn-key projects"
       ],
       "relatedStocks": [
         "CGPOWER",
-        "SKIPPER",
-        "SWSOLAR",
-        "L&T"
+        "SIEMENS",
+        "ABB"
       ]
     },
     {
-      "name": "Retail & Discretionary",
+      "name": "Retail & Consumer Discretionary",
       "momentum": "Mixed",
-      "score": 62,
-      "reason": "Select low-price value fashion plays continue aggressive square-footage rollouts, but sluggish same-store sales growth (SSSG) and premium valuation multiples restrict institutional follow-through.",
+      "score": 56,
+      "reason": "Trading inside multi-week consolidation channels with high valuation multiples; near-term liquidity impacted by index rebalancing reallocations and mandatory results trading window closures.",
       "catalysts": [
-        "Aggressive store additions hitting long-term physical footprint milestones",
-        "Festive-season inventory clearance and wedding season demand support"
+        "Store footprint expansion momentum across value fashion formats",
+        "Q3 wedding and winter apparel volume disclosures"
       ],
       "risks": [
-        "Cannibalisation from rapid store additions in tier-2/3 catchments",
-        "Discretionary consumer spending slowdown amidst elevated inflation"
+        "Valuation fatigue capping aggressive institutional accumulation",
+        "Passive outflow adjustments around benchmark rebalancing events"
       ],
       "relatedStocks": [
         "TRENT",
-        "TITAN",
-        "ABFRL"
+        "TITAN"
       ]
     },
     {
-      "name": "Banking & Financial Services",
+      "name": "Information Technology",
       "momentum": "Weakening",
-      "score": 41,
-      "reason": "State-owned lenders witnessed aggressive selling following reports that the proposal to hike the foreign direct investment (FDI) ceiling from 20% to 49% may face parliamentary committee delays, compounding FII net outflows.",
+      "score": 38,
+      "reason": "Hardened global yields with US 10-year rates above 5% and Nasdaq weakness continue to suppress multiples, causing base breakdowns in front-line IT counters.",
       "catalysts": [
-        "Possible fast-track legislative review during the ongoing parliamentary session",
-        "Resilient domestic credit growth data in private retail segments"
+        "Upcoming Q3 FY27 corporate earnings readouts and discretionary spending commentary",
+        "Enterprise cloud and AI infrastructure integration contracts"
       ],
       "risks": [
-        "Foreign institutional selling pressure on high-beta banking heavyweights",
-        "Margin compression from elevated funding costs and regulatory headwinds"
+        "Higher-for-longer global borrowing costs dampening enterprise discretionary IT budgets",
+        "Currency volatility and delayed decision cycles in North American BFSI"
       ],
       "relatedStocks": [
-        "SBIN",
-        "BANKBARODA",
-        "MAHABANK",
-        "ICICIBANK"
+        "TECHM",
+        "INFY",
+        "TCS"
       ]
     }
   ],
   "news": [
     {
       "category": "stock",
-      "symbol": "BEL",
-      "headline": "Defence Ministry inks ₹440 crore deal with BEL for Indian Navy Shakti electronic warfare suites",
-      "summary": "The Ministry of Defence signed a contract on December 22, 2026, with Bharat Electronics Limited in the presence of Defence Secretary Rajesh Kumar Singh for two indigenous Shakti Electronic Warfare systems. The systems will be manufactured at BEL Hyderabad, involving 75 MSMEs and boosting warship electronic countermeasures.",
+      "symbol": "HAL",
+      "headline": "Defence Ministry Signs ₹650 Crore Contract with HAL to Upgrade Coast Guard Dorniers",
+      "summary": "The Ministry of Defence finalised a ₹650 crore contract with HAL Kanpur for the supply, installation, and integration of upgraded Electro Optical Infra-Red (EO/IR) surveillance systems on 32 Coast Guard Dornier aircraft under the Buy (Indian) category.",
       "sentiment": "Positive",
       "importance": "High",
       "catalystType": "Order win",
-      "timeHorizon": "Today",
-      "impact": "Confirms steady order accretion, reinforcing price support at multi-week breakout consolidation levels near record highs.",
-      "sourceName": "Press Information Bureau",
-      "sourceUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2353124",
-      "publishedAt": "2026-12-22T17:01:50Z"
+      "timeHorizon": "This week",
+      "impact": "Reinforces strong order momentum and improves multi-week setup dynamics as the stock pushes into new intermediate highs.",
+      "sourceName": "PSU Connect",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYCKa6ZBylaVlHqo08g5AM9UzDIk0t3Hy49c7yhkki9TgXesO6kxaJ8n4bjJ8bI3X4QDvwW2D8HhvB8sUq5uzOECtwZ2MS_VlOXoQUjhByJ2Y9TG6ThwMmsR9bEOfbYgzS9Ig8L4LW2mt3NL3lqWk_2G-xWGOMNzq2hcWy_U-0rbK4XEDMpkAe7ygrgodDVKrBAgx8Eyo72IiUpxNT9CM=",
+      "publishedAt": "2026-12-23T07:30:00Z"
     },
     {
       "category": "market",
       "symbol": "NIFTY50",
-      "headline": "Nifty drops for second session to 25,465 as crude tests $90 and FII selling spikes to ₹9,430 crore",
-      "summary": "The Nifty 50 slipped 97.35 points to settle at 25,465.20 on December 22, 2026, driven by broader risk-off sentiment, surging Brent crude above $90/bbl, and elevated US 10-year yields topping 5%. FIIs registered ₹9,429.67 crore in net equity sales on Monday, ending their five-day buying streak.",
+      "headline": "Nifty Slips Below 25,450 as Brent Crude Tops $93 and FII Selling Crosses ₹2,500 Crore",
+      "summary": "Indian benchmark indices fell for a third consecutive session as Brent crude crossed $93/bbl on Middle East supply disruption fears, while US 10-year Treasury yields surpassing 5% triggered over ₹2,534 crore of foreign institutional selling on December 22.",
       "sentiment": "Negative",
       "importance": "High",
       "catalystType": "Macro/flows",
       "timeHorizon": "Today",
-      "impact": "Elevated index-level selling dampens market-wide beta, warranting strict selection and smaller position sizing on swing breakouts.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-live-december-22-2026-sensex-nifty-bse-nse-126122200214_1.html",
-      "publishedAt": "2026-12-22T10:39:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "SYRMA",
-      "headline": "SBI Mutual Fund acquires 2.28% stake in Syrma SGS Technology for ₹710.6 crore via block deals",
-      "summary": "SBI Mutual Fund purchased 44.03 lakh shares of Syrma SGS Technology on December 22, 2026, at ₹1,614 per share in the NSE block deal window from promoter entity Modern Die Casting LLP and key management personnel. The counter absorbed the block smoothly to finish up 1.64% at ₹1,690.20.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Ownership",
-      "timeHorizon": "Today",
-      "impact": "Strong institutional absorption of promoter-adjacent supply confirms high institutional accumulation, supporting cup-and-handle setups.",
-      "sourceName": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/markets/syrma-sgs-shares-rise-1-5-after-rs-711-crore-block-deal-2-3-equity-changes-hands-12898745.html",
-      "publishedAt": "2026-12-22T05:55:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "ADANIENT",
-      "headline": "GQG Partners offloads 2.27% stake in Adani Enterprises for ₹6,702 crore via bulk sales",
-      "summary": "On December 21, 2026, two GQG Partners funds sold 3,06,93,571 equity shares of Adani Enterprises at ₹2,183.57 per share on the NSE, representing a 2.27% stake and triggering a 5.03% tumble in the stock to ₹2,265.80 on 45x average volumes.",
-      "sentiment": "Negative",
-      "importance": "High",
-      "catalystType": "Block deal",
-      "timeHorizon": "This week",
-      "impact": "Massive institutional supply creates heavy resistance above ₹2,250, disqualifying short-term long breakout setups.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-sells-rs-6702-crore-stake-in-adani-enterprises/articleshow/116543210.cms",
-      "publishedAt": "2026-12-22T01:30:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "SWSOLAR",
-      "headline": "Sterling and Wilson Renewable Energy bags ₹2,520 crore solar and battery energy storage orders",
-      "summary": "Sterling and Wilson Renewable Energy secured massive contracts worth ₹2,520 crore for domestic solar and battery storage projects on December 21, 2026, equivalent to roughly 69% of its total market capitalisation, snapping a seven-day losing streak.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "Order size relative to market cap provides a powerful catalyst for a sharp high-volume reversal off multi-month support.",
-      "sourceName": "StockScans",
-      "sourceUrl": "https://stockscans.net/banks-broke-breadth-followed-21-dec/",
-      "publishedAt": "2026-12-21T11:45:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "HAL",
-      "headline": "IAF clears Tejas Mk-1A for immediate induction; initial 5 aircraft slated for handover by late December",
-      "summary": "The Indian Air Force has cleared the delayed Tejas Mk-1A for service induction after resolving radar-missile integration hurdles, with the first five jets scheduled for delivery by late December 2026 and a full 18-jet squadron by March 2027. Concurrent reports confirm IAF intent to seek clearance for up to 180-200 Tejas Mk-2 aircraft.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Regulatory",
-      "timeHorizon": "This week",
-      "impact": "Eliminates the principal overhang on delivery schedules and offers fresh multi-session upside momentum out of multi-week bases.",
-      "sourceName": "The Week",
-      "sourceUrl": "https://www.theweek.in/news/india/2026/12/21/why-india-indigenous-tejas-mk2-fighter-jet-is-not-a-light-combat-aircraft-lca-iaf-set-to-order-180-200-aircraft.html",
-      "publishedAt": "2026-12-21T10:05:00Z"
-    },
-    {
-      "category": "sector",
-      "symbol": "NIFTYPSUBANK",
-      "headline": "Nifty PSU Bank tumbles 4.3% as FDI limit hike proposal faces parliamentary committee delay",
-      "summary": "The Nifty PSU Bank index plunged 4.30% on Monday, led by sharp cuts in Bank of Maharashtra (-6.55%), Bank of India (-6.51%), and SBI (-2.61%), after reports indicated that the legislative proposal to raise the foreign direct investment cap in public sector banks from 20% to 49% may be referred to a parliamentary standing committee.",
-      "sentiment": "Negative",
-      "importance": "Medium",
-      "catalystType": "Regulatory",
-      "timeHorizon": "This week",
-      "impact": "Breaks critical multi-week moving average supports, invalidating recent swing breakout attempts and signalling continued distribution.",
-      "sourceName": "Marketcalls",
-      "sourceUrl": "https://marketcalls.in/post-market-report/psu-banks-sink-4-3-adani-falls-post-market-report-21-december-2026.html",
-      "publishedAt": "2026-12-21T11:00:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "TRENT",
-      "headline": "Trent gains 2.1% against market decline as Zudio store footprint crosses 1,000 outlets",
-      "summary": "Trent shares rallied 2.10% to ₹3,262.90 on December 21, 2026, emerging as one of Nifty's top gainers. The company celebrated a key operating milestone as its value retail brand Zudio crossed 1,000 active outlets, though analysts note mid-single digit like-for-like sales growth warrants caution against 90x+ P/E multiples.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
-      "catalystType": "Corporate action",
-      "timeHorizon": "This week",
-      "impact": "Exhibits strong intraday relative strength, but extended valuation suggests waiting for clean consolidation above the 50-day EMA before entering.",
-      "sourceName": "HDFC Sky",
-      "sourceUrl": "https://hdfcsky.com/market-news/top-gainers-and-losers-december-21-2026",
-      "publishedAt": "2026-12-21T06:33:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "SKIPPER",
-      "headline": "Skipper expands order book past ₹12,000 crore on fresh ₹1,520 crore T&D contract wins",
-      "summary": "Skipper Limited announced new order wins worth ₹1,520 crore across domestic and global transmission and distribution (T&D) markets, alongside a framework agreement with UK-based HAD-FAB Limited for fabricated tower steelwork, taking its total confirmed order book beyond ₹12,000 crore.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Order win",
-      "timeHorizon": "This week",
-      "impact": "Record order backlog provides robust fundamental backing for a continuation breakout from an multi-week ascending triangle.",
-      "sourceName": "TradingView",
-      "sourceUrl": "https://in.tradingview.com/news/moneycontrol:b7d032e18094b:0-buzzing-stocks-adani-enterprises-falls-4-on-block-deal-skipper-gains-3-on-rs-1-520-crore-orders/",
-      "publishedAt": "2026-12-21T04:45:00Z"
+      "impact": "Heightened index-level volatility and foreign capital outflows increase failure risk on conventional breakout patterns across broad market equities.",
+      "sourceName": "The Hindu",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRpSOtPgqPtUJDIPfAZ2jo67hsukaQqMbTV2OaLj7LvNF_gEUIhTbzfV6svkN1amczMJx96suLNexwwDrAt_0DkeCwBkF5Rt57jR0klcMQcYu1sP10oytsVi9wNnkuPIjeuPSnKtA7tQvDTTsgmIA1b7OlrpPGzrl5p4QbqfLHpF_83OzkGjjWadD_mZ_h5Ih4QX5le8NLrnORbiJ8UK41VP1jbAX-OKX8B0T3MQzH0CBK1r_NLrFVIHDgcflldiIWfMF7LBT8U0hxfAi4",
+      "publishedAt": "2026-12-23T05:02:00Z"
     },
     {
       "category": "stock",
       "symbol": "BEL",
-      "headline": "BEL receives ₹633 crore naval combat systems order from Cochin Shipyard",
-      "summary": "Bharat Electronics received a major contract worth ₹633 crore from Cochin Shipyard to supply sensors, weapon systems, fire control suites, and communication equipment for naval shipbuilding programmes, taking BEL's FY26 YTD order inflows to roughly ₹13,500 crore against its ₹27,000 crore guidance.",
+      "headline": "Ministry of Defence Signs ₹440 Crore Deal with BEL for Navy Shakti Systems",
+      "summary": "The Ministry of Defence concluded a ₹440 crore agreement with Bharat Electronics to procure two indigenously manufactured Shakti Electronic Warfare systems for the Indian Navy, generating 3,200 man-hours and involving around 75 domestic MSMEs.",
       "sentiment": "Positive",
-      "importance": "Medium",
+      "importance": "High",
       "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "Adds immediate confirmation to sustained defence electronics inflow, offering technical support around short-term moving average clusters.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkggnaAdXBJ6w1wLdHSBNgKUeEYlRL-dEr1a5JuDylnHq2jDhoV5_vCkQ8YKIoQkS0r8eCS5YbI4UR6H9VEk40haodhJwf45RvX1YI8qUMJOlXNENAnYHWWAlIh9jrpgbnh7u3-gG1oi1IPg4npAQQ-NFBMzTgo2WYpOIBZW6btuk-m6cNU23gsMDBm5zluPPacRU4Y7fiqOsq2JKxskffL6hZSLe1FcIsBPE7LC45W9Nmx3GUb8_4dBpQTcTzJFRYmPWnLT0Wc2qt0kylaYODFav0wq3N8kUNgxTZl_s=",
+      "publishedAt": "2026-12-23T01:50:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HAL",
+      "headline": "IAF Grants Concessional Clearance for Tejas Mk1A Induction; Paves Way for Deliveries",
+      "summary": "The Indian Air Force has cleared the Tejas Mk1A fighter jet for induction with concessions on radar range metrics, resolving a crucial overhang on HAL's ₹1.1 lakh crore order covering 180 aircraft. Handover of the initial batch of aircraft is targeted between late December 2026 and January 2027.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Regulatory",
       "timeHorizon": "This week",
-      "impact": "Underpins steady order book accretion towards 3.4x TTM revenue, sustaining an orderly ascending channel.",
-      "sourceName": "ICICI Direct",
-      "sourceUrl": "https://www.icicidirect.com/research/equity/trending-news/bharat-electronics-bel-wins-633-crore-order-from-cochin-shipyard",
-      "publishedAt": "2026-12-18T03:40:00Z"
+      "impact": "Lifts a major structural overhang, improving probabilities for a continuation breakout from the recent high-volume consolidation base.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwGU8PggHq1itPC3KSpgRB_U3sRcBgCmW8KzdbHfYEknhtXbzarZwoOYiEZ3jr3EYlie3_RcAwlkWK8WpgLTTzjn5BfzpNs_KUsEA2U7UKmHVkaC7nuwGSJXOxEsB3EA9Q79SYNMGDMU_4M_gZP9PKk8nZdidoveh7BzVhfY-4RN297jk5nYatJTvxLeD9YuotxBl_88W9PMvge99E7Na3tZPBpcJBKXk5QaUbFA1-UiWOWAj3EiwEPZQ7ITDMnDuDgu1TsRQIqpFf_tSAY-2ZO6SWZrxLlUFezisfTIcaB6yTM3tVH41suPo=",
+      "publishedAt": "2026-12-21T20:01:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "TRENT",
+      "headline": "Trent Closes Insider Trading Window from December 25 Ahead of Q3 Results",
+      "summary": "Trent Limited notified stock exchanges that its trading window will close on December 25, 2026, until 48 hours post Q3 FY27 results declaration. This follows the stock's scheduled replacement in the BSE Sensex effective December 21, 2026.",
+      "sentiment": "Neutral",
+      "importance": "High",
+      "catalystType": "Index change",
+      "timeHorizon": "This week",
+      "impact": "Index rebalancing supply absorption and upcoming earnings blackout keep price action bounded inside an orderly secondary base.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvA0oBWjvIhi5jrpejN1TAYsKsyRvfUSBV6KBKhkQ5TzbJMBCqLB7jgR0iT2lQHimuL6kmKbdUjkvABm-CFXUNICF4hFTpD5gbpANUEVfRzAvvbeRdz-I1TaCviv85pCH_FB0jRBtq6gXrWj27zI7B5xCu4T5h4tHDw89Cl9spgVOfbPBq",
+      "publishedAt": "2026-12-21T11:47:00Z"
+    },
+    {
+      "category": "sector",
+      "symbol": "NIFTYIT",
+      "headline": "Nifty IT Drops 1% as US 10-Year Yields Cross 5% and Nasdaq Weakens",
+      "summary": "The Nifty IT index declined roughly 1% in early deals on Wednesday, dragged down by Tech Mahindra and large-cap software exporters as US 10-year Treasury yields moved above 5% ahead of US GDP and PCE inflation prints.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "Today",
+      "impact": "Discount-rate pressure dampens valuation expansion, forcing technology leaders into defensive range tests.",
+      "sourceName": "The Hindu BusinessLine",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRI2woYiAnwn0HILSMjCogN7ib19Qxl1AiKuG8G7RtAFP2FNw9wWCopEgs3KMiWrmdHuN7QnHB8JcZ9rQaqocZBhF-aAYRiifI5f4d8JjpqEm5Rc2E0AVcmPQPKY6Xgm4DPHcuw_BghAnEgrKUUJt-DZJHoJTfSZ9KPwW4x0qam2nr-XMh8tnBHb5s9HZ2hkpx4WIeAtOlhs5N8dRr5ij6kEilKKTS_EoIz8S7k4CVpi8KRU-wJDjhoA==",
+      "publishedAt": "2026-12-23T05:37:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "INDIGO",
+      "headline": "InterGlobe Aviation Under Pressure as Overnight Oil Spike Elevates ATF Cost Fears",
+      "summary": "IndiGo shares declined over 2% in early trade on Wednesday as benchmark Brent crude crossed $93/bbl after maritime confrontations in the Strait of Hormuz, overshadowing recent brokerage target revisions predicated on 68% domestic market share.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "Today",
+      "impact": "Aviation fuel cost inflation creates immediate supply overhang, testing key support levels of the prevailing multi-week consolidation flag.",
+      "sourceName": "The Times of India",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXfRC8sOKcyOEKXSUqR9Nd8xmYMN_naAY8lztipxtIZ8JngJTAMi5SWBbbje_T5TlAJZ3LbshhChxLl1VAI6e1Y2RV5vRLTwh8ks3_0LDFWwV0Z0TFvOtBKrPlu2o7ul5y1Q_O7Y9EISojOjEQtmf1SXsQLCGBfTEo81zGRLbR0Pw-1PyzVXs84EttlA-jZ8-m7pVUUtm8a8YvGRt1_aUT7Dz9myL-z1pancT5C-Mjzx9xRmMTmYhhsQtFZ3GKmYYSBEwhBNi9XXiaEDpaoZ_4CwmExTvx2L1taqCqVEkd1Ge8P8Tolojc4_XGTkTW_LtYUvVIHnSAt-5Picih2hKl6wowGG7wQj_JRw==",
+      "publishedAt": "2026-12-23T04:27:00Z"
     },
     {
       "category": "stock",
       "symbol": "CGPOWER",
-      "headline": "CG Power arm CG Semi partners with Cyient Semiconductors for chip testing at Sanand facility",
-      "summary": "Cyient Semiconductors and CG Semi Private Limited, a subsidiary of CG Power and Industrial Solutions, signed an agreement to localise final testing for power, analogue, and mixed-signal semiconductors at CG Semi's OSAT facility in Sanand, Gujarat, enhancing domestic testing turnaround times.",
-      "sentiment": "Positive",
+      "headline": "CG Power Allots 1 Lakh Shares on ESOP Exercise; Share Capital Expands Marginally",
+      "summary": "CG Power and Industrial Solutions disclosed an allotment of 100,000 equity shares of face value ₹2 at an exercise price of ₹305.55 following the exercise of options under ESOP 2021 on December 22, 2026.",
+      "sentiment": "Neutral",
       "importance": "Medium",
-      "catalystType": "Other",
-      "timeHorizon": "Watch",
-      "impact": "Re-energises the structural OSAT growth narrative, helping the stock construct a constructive higher-low base near long-term support.",
-      "sourceName": "Screen Print India",
-      "sourceUrl": "https://screenprintindia.com/cyient-and-cg-semi-plan-final-semiconductor-testing-in-sanand/",
-      "publishedAt": "2026-12-14T08:15:00Z"
+      "catalystType": "Corporate action",
+      "timeHorizon": "This week",
+      "impact": "Routine minor equity dilution leaves price discovery intact near resistance around the ₹800 psychological barrier.",
+      "sourceName": "Mint",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt7rEEvmGHVybBytS-O_YkdrMppg53r_tG-0zfq7X5SaDpfoDHGrOWbHr9UFYXY8rn4OqJ-wbvKg_sRww0CBvFiGhekOT0P0Ir4bxGTaYJKzvsjEdn1KYYDzFUjlDw7tOY1SUwUa0Ope86i0G5d72kEuxF-5DyY8EZAsURC6ENR9F9rAu9ZCUB4OBxoZwzO_rRJuwlE6Vlpbi35pkKtYMCwnKxQ_s73t0=",
+      "publishedAt": "2026-12-22T10:29:00Z"
     },
     {
       "category": "stock",
       "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard advances ₹500 crore INS Betwa refit and accelerates electric vessel construction",
-      "summary": "Cochin Shipyard is actively executing the ₹498.58 crore propulsion conversion of INS Betwa from steam to diesel while ramping up work on its ₹250-500 crore international battery-electric tug export contracts for Svitzer, keeping shipyard dock utilisation near peak levels.",
+      "headline": "Cochin Shipyard Accelerates European Deliveries with Simultaneous Triple Vessel Launch",
+      "summary": "Cochin Shipyard simultaneously launched three advanced vessels from its Kochi drydock for European clients, comprising a hydrogen fuel-cell container feeder for Samskip and two hybrid offshore wind service vessels, confirming execution speed on its ₹22,000+ crore backlog.",
       "sentiment": "Positive",
       "importance": "Medium",
-      "catalystType": "Order win",
-      "timeHorizon": "Watch",
-      "impact": "Supports base-building across the ₹1,070-1,100 support zone, although substantial overhead supply caps rapid breakout potential.",
-      "sourceName": "PortNews IAA",
-      "sourceUrl": "https://en.portnews.ru/news/370908/",
-      "publishedAt": "2026-12-05T07:24:00Z"
+      "catalystType": "Corporate action",
+      "timeHorizon": "This week",
+      "impact": "Validates operational execution speed, providing foundational support as price carves the right side of a rounding consolidation.",
+      "sourceName": "PSU Connect",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrtDNd2TN7zP3PZ5A0maphnvne558gy29gRHRsRC1xI3qyEFHElkLAPR0WGYEl9jW90_lmNX3p19o6lHvEm4NRDCs-DWQPzCpRrtLJJefYHwus9RVamR6wxxjuNu844syyRJ0XA03goat2Dxp9OsQzTjXHfPfNgND4PxMvmx7bW0q244_4czhxHt_cFeDDwmAlpFadAQ==",
+      "publishedAt": "2026-12-15T13:30:00Z"
+    },
+    {
+      "category": "sector",
+      "symbol": "NIFTYREALTY",
+      "headline": "Nifty Realty Rallies 1% Counter-Trend Against Broader Index Drawdown",
+      "summary": "Bucking broad market declines, the Nifty Realty index traded 1% higher during Wednesday morning trade, led by strong institutional pre-sales updates and resilient urban housing registrations.",
+      "sentiment": "Positive",
+      "importance": "Low",
+      "catalystType": "Other",
+      "timeHorizon": "Today",
+      "impact": "Demonstrates selective defensive bid in domestic housing themes, highlighting pockets for relative strength watchlists.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjmV9Eu4Ou7YR7Zf7L0aDbPTBHBWVc1BjpDWSs0y-i1yeRxuSaUwWsBI8QZ1eFrVH5omuo4NL13WppYzVl9ilv3raRG_BCDFHbGRpRlnVo2XIP8kGgxWg32K9fYjm_TVVSw1gZdwSjLTY6Kvl1LHoup6bKTj8yq5wMoDeFjR5GOvVJiANnirSsZuMfriZP1KQvKL-GCXUmXpR8LQR9Uxv9FOnKI_p_wMQu_mI=",
+      "publishedAt": "2026-12-23T04:30:00Z"
     }
   ],
-  "disclaimer": "This research intelligence briefing is prepared strictly for educational and informational purposes for swing-trading workspace analysis. It does not constitute investment advice, financial recommendation, or a solicitation to buy or sell securities. Trading Indian equities and derivatives involves substantial risk of loss.",
+  "disclaimer": "This intelligence dossier is generated strictly for informational and swing-trading analytical purposes and does not constitute investment advice, financial recommendation, or solicitation to buy or sell securities. Capital markets involve substantial risk of loss.",
   "sources": []
 }
