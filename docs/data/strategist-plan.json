@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T19:01:17.895Z",
+  "generatedAt": "2026-12-25T09:32:28.747Z",
   "sessionDate": "2026-12-25",
   "status": "ready",
   "scanGeneratedAt": "2026-12-24T18:05:05.598Z",
@@ -239,7 +239,7 @@
   ],
   "previousSession": "2026-12-24",
   "intelligenceGeneratedAt": "2026-12-24T17:44:41.231Z",
-  "commentary": "With market breadth at a fragile 43% and benchmark indices suffering severe institutional distribution under macroeconomic pressures, Stan Weinstein's stage analysis and William O'Neil's market direction discipline demand defensive caution. In a market under pressure, three out of four breakouts fail regardless of individual chart quality. Jesse Livermore's timeless rule is paramount: respect the general market tide and sit tight until broad institutional selling abates. Even compelling Stage 2 structures require pristine CANSLIM earnings acceleration and airtight Minervini SEPA pivots before risk capital is exposed. For now, overall exposure must remain strictly throttled back, honoring stop-losses without hesitation and reserving capital solely for true leaders emerging with decisive volume.",
+  "commentary": "With the benchmark Nifty dropping 245 points and market breadth slumping to 43, Stan Weinstein's market direction rule demands extreme caution. Three out of four stocks follow the market trend, and heavy institutional distribution across IT, FMCG, and Autos in an environment of elevated yields (>5%) and high crude exposes breakouts to elevated failure rates. Mark Minervini's progressive exposure rule dictates curtailing open risk until an O'Neil follow-through day confirms institutional accumulation. Traders must protect capital, remain largely in cash, and restrict attention to Stage 2 candidates showing undeniable relative strength and genuine CANSLIM earnings acceleration.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,95 +248,93 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box & Livermore Discipline",
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Price maintains posture above rising 21-EMA, 50-SMA, and 200-SMA. RSI at 63 reflects solid momentum without overextension. Constructive double bottom base with neckline pressure, reclaiming over half the prior bearish candle. However, broader index distribution urges patience until a high-volume pivot clearance confirms institutional sponsorship.",
+        "technical": "Constructive double bottom pattern consolidating above rising 21-EMA, 50-SMA, and 200-SMA. RSI at 63 demonstrates positive momentum without overextension. Strong reclaim of previous day's decline indicates buying support, but requires high-volume pivot clearance at 1298.2 to confirm Stage 2 continuation.",
         "epsGrowth": [
-          "Q2 FY27 -4%",
+          "Q2 FY27 -5%",
           "Q1 FY27 +9%"
         ],
-        "revenueGrowth": "+17.5%",
-        "earningsTrend": "Decelerating",
+        "revenueGrowth": "+13.9%",
+        "earningsTrend": "Negative",
         "growthQualified": "No",
-        "fundamental": "AUM expanded 31% YoY to ₹9 lakh crore with recurring revenue up 27.5%, showing robust fee franchise stickiness. However, mark-to-market hits drove net profit down 4.4% YoY. Tangible ROE sits near 18-20% with clean leverage, but recent earnings deceleration violates strict O'Neil quarterly acceleration criteria.",
+        "fundamental": "Operating margins remain robust at 44.6%, but Q2 net profit fell 5% YoY due to mark-to-market losses. ROCE is 12.1% and ROE is 14.4%. Lack of 25%+ EPS growth and low promoter holding (5.88%) fail O'Neil's CANSLIM criteria.",
         "verdict": "Watch",
-        "risk": "Break below double bottom support at 1226.51 violates the structure; exit immediately if selling penetrates the 50-day moving average."
+        "risk": "Close below double-bottom swing pivot and 50-SMA at 1226.51 violates trend template; cut losses immediately."
       },
       "AAREYDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Clearing key averages (EMA21, SMA50, SMA200) with a 1.91x volume expansion on the double bottom neckline test. MACD remains positive and RSI 62 indicates momentum. However, micro-cap liquidity and erratic wide spreads increase execution and slippage risk in a weak tape.",
+        "technical": "Emerging double bottom pattern attempting to clear the 123.91 trigger on 1.91x average volume. Price holds above key moving averages with RSI 62 and positive MACD confirming short-term momentum, though structural base depth exhibits erratic historical volume signatures.",
         "epsGrowth": [
-          "Q2 FY27 -40%",
+          "Q2 FY27 +34%",
           "Q1 FY27 -25%"
         ],
         "revenueGrowth": "+5.3%",
-        "earningsTrend": "Negative",
+        "earningsTrend": "Accelerating",
         "growthQualified": "No",
-        "fundamental": "Operating margins remain frail at 2.4% with subpar capital efficiency (ROE 2.6%, ROCE 6.8%). Net revenue grew a muted 5.3% YoY. Despite low leverage (D/E 0.33) and zero promoter pledge, profitability lacks the institutional-grade quality demanded by CANSLIM standards.",
+        "fundamental": "Tepid fundamentals with net margin under 2%, 3-year ROE of 3.1%, and ROCE of 5.6%. Business remains low-margin chemical trading rather than high-value API manufacturing, lacking institutional sponsorship and the 15% revenue expansion demanded by CANSLIM.",
         "verdict": "Watch",
-        "risk": "A break below 111.36 invalidates base support; execute immediate stop discipline to prevent illiquid downside cascades."
+        "risk": "Failure to break 123.91 or drop below base low stop at 111.36 invalidates pattern; exit swiftly."
       },
       "ABDL": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructive double bottom pattern above rising 21-EMA, 50-SMA, and 200-SMA. The recent orderly pullback on below-average volume followed by a bullish reclaim candle shows institutional supply absorption near highs. Relative strength remains resilient despite benchmark selling.",
+        "technical": "Double bottom setup tracking near recent highs. Tested rising 21-EMA on subdued volume before staging a bullish reclaim candle. Setup remains structurally sound above rising 50 and 200 SMAs, but lacks high-volume accumulation at the 917.67 trigger.",
         "epsGrowth": [
           "Q2 FY27 +15%",
-          "Q1 FY27 +20%",
-          "Q4 FY26 +141%"
+          "Q1 FY27 -14%"
         ],
         "revenueGrowth": "+6.8%",
-        "earningsTrend": "Decelerating",
+        "earningsTrend": "Accelerating",
         "growthQualified": "No",
-        "fundamental": "Post-IPO deleveraging improved balance sheet health, but operating margin is modest at 6.7%. Q2 net profit grew 11.2% on 6.8% sales growth, reflecting ongoing deceleration from prior quarters. Lacks the >=25% explosive earnings threshold required for true CANSLIM leadership.",
+        "fundamental": "Operating margins stand at 4.7% with ROCE of 18.4% and ROE of 14.3%. While Officer's Choice and ICONiQ drive record volume, raw material inflation and high debtor days (168) restrict bottom-line acceleration well below CANSLIM's 25% threshold.",
         "verdict": "Watch",
-        "risk": "Failure to hold the 844.99 pivot support invalidates the setup; close position immediately upon violation of the 50-day average."
+        "risk": "Violation of 21-EMA support and swing low stop at 844.99 negates thesis; cut losses without hesitation."
       },
       "ACE": {
         "stage": "Stage 2 advancing",
-        "technical": "Strong Stage 2 uptrend above 50-SMA and 200-SMA, supported by robust relative strength. However, poking above the 1408.41 pivot before closing below triggers Livermore's classic danger signal. The pullback to the rising 21-EMA was defended, but base requires overhead supply digestion.",
+        "technical": "Well-formed double bottom reclaiming 21-EMA, but printed a Livermore danger signal by piercing the 1408.41 pivot and falling back. While trend template remains intact above rising 50 and 200 SMAs, failure to hold above the pivot warrants strict entry discipline.",
         "epsGrowth": [
           "Q2 FY27 +82%",
-          "Q1 FY27 +22%",
-          "Q4 FY26 -7%"
+          "Q1 FY27 +41%"
         ],
         "revenueGrowth": "+19.1%",
         "earningsTrend": "Accelerating",
-        "growthQualified": "Partial",
-        "fundamental": "India's crane leader (>60% share) exhibits excellent capital efficiency with 22.8% ROE, 31.6% ROCE, and virtually no debt. Operating margins expanded to 19.3%. Q2 PAT surged 82.2% (aided by a ₹50 Cr exceptional JV gain), confirming accelerating operational momentum and strong infrastructure demand.",
+        "growthQualified": "Yes",
+        "fundamental": "Exceptional CANSLIM credentials: 63% market share in mobile cranes, operating margins expanding toward 19.3%, ROCE of 31.6%, and ROE of 22.8%. Virtually debt-free balance sheet paired with a strong defense order book provides durable earnings growth.",
         "verdict": "Constructive",
-        "risk": "Break below 1321.64 pattern floor breaks structure; cut losses instantly if Livermore danger signal translates into institutional distribution."
+        "risk": "Breach of 1321.64 stop invalidates pivot reclaim; cut loss promptly to preserve capital."
       },
       "ACUTAAS": {
         "stage": "Stage 2 advancing",
-        "technical": "Superb SEPA breakout into new all-time highs on 1.57x average volume, completely ignoring broader index weakness. Price maintains flawless alignment above rising EMA21, SMA50, and SMA200 with top-tier relative strength. Minervini trend template is fully satisfied.",
+        "technical": "Textbook SEPA breakout into all-time highs on 1.57x volume, clearing a 20-session base above rising 21-EMA, 50-SMA, and 200-SMA. Outstanding relative strength during severe market distribution exemplifies true market leadership. Tight pre-breakout contraction confirms minimal overhead supply.",
         "epsGrowth": [
-          "Q2 FY27 +86%",
-          "Q1 FY27 +70%",
-          "Q4 FY26 +113%"
+          "Q2 FY27 +73%",
+          "Q1 FY27 +68%",
+          "Q4 FY26 +106%"
         ],
         "revenueGrowth": "+42.7%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Pristine CANSLIM profile with high-margin specialty intermediates driving 42.7% revenue growth and 86% EPS surge in Q2 FY27. Boasts 35.9% operating margins, 24% ROE, 31.6% ROCE, and a virtually debt-free balance sheet with 0% promoter pledge, backed by strong institutional sponsorship.",
+        "fundamental": "Elite CANSLIM metrics: 35.9% operating margin, 27.7% ROCE, 21.6% ROE, and zero net debt. Strong institutional sponsorship in high-barrier specialty chemicals and advanced intermediates with 32.7% unpledged promoter holding.",
         "verdict": "Leading",
-        "risk": "Violation below 4207.30 pivot level breaks the breakout shelf; enforce strict stop-loss without hesitation."
+        "risk": "Close below breakout pivot and stop level at 4207.30 signals failed breakout; cut losses rapidly."
       },
       "AEGISLOG": {
         "stage": "Stage 2 advancing",
-        "technical": "Power breakout to fresh 52-week highs on impressive 2.75x volume, showing commanding relative strength while benchmarks fell. Moving averages (21-EMA, 50-SMA, 200-SMA) are in pristine bullish alignment, signaling strong institutional accumulation.",
+        "technical": "Classic high-volume SEPA breakout to new 52-week highs on 2.75x average volume. Demonstrates tremendous relative strength by advancing while the benchmark index suffered heavy distribution. Price action remains decisively in Stage 2 above all rising moving averages.",
         "epsGrowth": [
           "Q2 FY27 +45%",
-          "Q1 FY27 +140%",
-          "Q4 FY26 +43%"
+          "Q1 FY27 +269%",
+          "Q4 FY26 +46%"
         ],
         "revenueGrowth": "-3.5%",
         "earningsTrend": "Decelerating",
         "growthQualified": "Partial",
-        "fundamental": "Terminal and liquid storage capacity drove Q2 PAT up 31.4% (EPS +45%), with ROE around 17% and prudent gearing. However, revenue contracted 3.5% YoY, and EPS growth decelerated sharply from Q1's 140%, capping fundamental qualification under strict O'Neil C+A criteria despite high-volume chart breakout.",
+        "fundamental": "EBITDA margins expanded to 19.6% on strong terminal throughput with ROCE at 13.3% and ROE at 16.5%. However, negative consolidated sales growth (-3.5%) and decelerating quarterly EPS expansion fail O'Neil's strict top-line acceleration filter.",
         "verdict": "Watch",
-        "risk": "A reversal below the 1395.61 breakout pivot signals a false breakout; exit immediately to preserve capital."
+        "risk": "Breakdown below the 1395.61 breakout foundation negates momentum; execute immediate stop discipline."
       }
     }
   },
