@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:34:58.150Z",
+  "generatedAt": "2026-12-25T17:47:46.120Z",
   "sessionDate": "2026-12-25",
   "status": "ready",
   "scanGeneratedAt": "2026-12-24T18:05:05.598Z",
@@ -238,14 +238,105 @@
     }
   ],
   "previousSession": "2026-12-24",
-  "intelligenceGeneratedAt": "2026-12-25T10:33:44.012Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "intelligenceGeneratedAt": "2026-12-25T17:46:00.501Z",
+  "commentary": "Market breadth remains defensively skewed with a breadth score of 43, while the Nifty slipped 0.96% to test critical 25,150 support on relentless FII distribution. In Stan Weinstein's stage analysis and O'Neil's CANSLIM discipline, a deteriorating market tape acts as a high-tide drag, where three out of four stocks inevitably follow the broad trend regardless of isolated chart merits. Persistent institutional selling and futures long exposure compressed to 23% mandate a defensive posture and progressive exposure. While select Stage 2 leaders show resilient idiosyncratic momentum in specialized sectors, Livermore's core rule commands strict patience: protect capital, honor stop-losses without hesitation, and avoid aggressive new commitments until the broader tape confirms an accumulation follow-through day.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "bySymbol": {
+      "360ONE": {
+        "stage": "Stage 2 advancing",
+        "technical": "Price holds above rising 21-EMA, 50-SMA, and 200-SMA in Stage 2. Double bottom structure is attempting a recovery, with RSI at 63 indicating healthy underlying momentum. However, overhead supply remains near the 1298.20 pivot, and volume has not yet signaled aggressive institutional sponsorship necessary to confirm a fresh advance.",
+        "epsGrowth": [
+          "Q2 FY27 -5%",
+          "Q1 FY27 +28%"
+        ],
+        "revenueGrowth": "+2.6%",
+        "earningsTrend": "Negative",
+        "growthQualified": "No",
+        "fundamental": "Premier wealth and asset management franchise with deep UHNI relationships, yet quarterly earnings momentum has hit a roadblock. Q2 net profit fell 4.9% YoY on sluggish 2.6% revenue growth. While ROCE is 12.1% and ROE is 14.4%, rich valuation (43x P/E) lacks near-term CANSLIM earnings acceleration support. Low promoter holding (5.9%).",
+        "verdict": "Watch",
+        "risk": "Stops trigger on a decisive breakdown below 1226.51, violating 21-EMA support and invalidating the double bottom consolidation thesis."
+      },
+      "AAREYDRUGS": {
+        "stage": "Stage 2 advancing",
+        "technical": "Constructive Stage 2 advance trading above 21-EMA, 50-SMA, and 200-SMA. Formed a double bottom pattern accompanied by 1.91x average volume and positive MACD alignment. RSI at 62 reflects steady accumulation, though the stock faces immediate overhead resistance at the 123.91 trigger level that requires sustained buying.",
+        "epsGrowth": [
+          "Q2 FY27 +34%",
+          "Q1 FY27 -36%"
+        ],
+        "revenueGrowth": "+5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "No",
+        "fundamental": "Micro-cap bulk drug trader showing erratic fundamental quality. Although Q2 PAT rebounded 34% YoY to ₹1.37 Cr, sales grew a meager 5% YoY. Subdued profitability, thin operating margins (~3%), poor historical ROE (3.1%), and low interest coverage fail O'Neil's strict CANSLIM quality filters. Institutional sponsorship remains virtually absent.",
+        "verdict": "Watch",
+        "risk": "Thesis fails if price breaks beneath the 111.36 stop, violating base structure and triggering an immediate risk-management exit."
+      },
+      "ABDL": {
+        "stage": "Stage 2 advancing",
+        "technical": "Clear Stage 2 advance holding structure above rising 21-EMA, 50-SMA, and 200-SMA. The double bottom setup pulled back constructively to the 21-EMA on declining volume before printing a bullish reclaim candle. Momentum is positive, though a high-volume breakout through the 917.67 neckline pivot is needed.",
+        "epsGrowth": [
+          "Q2 FY27 +32%",
+          "Q1 FY27 +17%"
+        ],
+        "revenueGrowth": "+14.4%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Partial",
+        "fundamental": "India's second-largest spirits producer by volume is executing a viable premiumization strategy. Q2 PAT rose 32.3% YoY to ₹63 crore on 14.4% operational revenue growth, with EBITDA margins expanding to 13.1% and ROCE improving to 18.5%. However, elevated debtor days (168 days) warrant scrutiny on cash conversion.",
+        "verdict": "Watch",
+        "risk": "Violation of the 844.99 stop breaches the rising 21-EMA and invalidates the double bottom swing low, demanding strict loss preservation."
+      },
+      "ACE": {
+        "stage": "Stage 2 advancing",
+        "technical": "Long-term Stage 2 structure intact above rising 21-EMA, 50-SMA, and 200-SMA. However, after poking past the 1408.41 double bottom pivot, price reversed lower—flashing a classic Livermore danger signal. While the 21-EMA offers immediate support, overhead supply must be absorbed before any durable breakout can occur.",
+        "epsGrowth": [
+          "Q2 FY27 +24%",
+          "Q1 FY27 +27%"
+        ],
+        "revenueGrowth": "+20.5%",
+        "earningsTrend": "Steady",
+        "growthQualified": "Partial",
+        "fundamental": "Market leader in mobile cranes (63% domestic share) boasting elite fundamentals. Q2 revenue climbed 20.5% YoY with normalized EBITDA margins expanding to 19.3%, underpinned by robust infrastructure and defence order books. Zero-debt balance sheet and pristine return metrics (ROCE 31.6%, ROE 22.8%) reflect top-tier CANSLIM operational strength.",
+        "verdict": "Watch",
+        "risk": "A break below the 1321.64 stop confirms pivot rejection and breaches intermediate moving averages, requiring an immediate cut of exposure."
+      },
+      "ACUTAAS": {
+        "stage": "Stage 2 advancing",
+        "technical": "Premier SEPA Stage 2 advancing candidate exhibiting textbook relative strength. Stock printed a fresh 52-week high, cleanly breaking out of a 20-session base on 1.57x 20-day average volume. Moving averages are in ideal sequential alignment (21-EMA > 50-SMA > 200-SMA), showing strong institutional accumulation during broad market weakness.",
+        "epsGrowth": [
+          "Q2 FY27 +71%",
+          "Q1 FY27 +55%",
+          "Q4 FY26 +40%"
+        ],
+        "revenueGrowth": "+42.7%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Textbook CANSLIM profile with explosive operational momentum. Q2 revenue surged 42.7% YoY while PAT jumped 71.4%, propelled by core specialty chemicals and high-margin battery/semiconductor verticals. Operating margins reached 40%, accompanied by exceptional capital efficiency (ROCE 31.6%, ROE 24.0%) and negligible debt.",
+        "verdict": "Leading",
+        "risk": "Breakout thesis fails if price slips back below the 4207.30 stop into the base, mandating immediate capital protection."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Strong Stage 2 advance staging a classic SEPA new-high breakout on robust volume expansion of 2.75x the 20-day average. Price cleared a 20-session base to set fresh trailing-year highs, maintaining immaculate stacked alignment above the rising 21-EMA, 50-SMA, and 200-SMA in an impressive display of relative strength.",
+        "epsGrowth": [
+          "Q2 FY27 +31%",
+          "Q1 FY27 +28%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Steady",
+        "growthQualified": "Partial",
+        "fundamental": "Leading liquid and gas logistics infrastructure player with strong competitive moats. Q2 PAT rose 31.3% YoY to ₹320.5 crore driven by high-margin liquids terminal expansion and JV gains, though operational revenue contracted 3.5% YoY. Solid balance sheet and healthy ROCE (13.3%), but top-line contraction limits growth qualification.",
+        "verdict": "Constructive",
+        "risk": "Thesis fails on a reversal below the 1395.61 stop, representing a failed breakout back into the consolidation channel."
+      }
+    }
+  },
   "history": [
     {
       "sessionDate": "2026-12-19",
