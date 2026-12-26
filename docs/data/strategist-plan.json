@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T11:15:30.333Z",
+  "generatedAt": "2026-12-26T17:14:22.191Z",
   "sessionDate": "2026-12-26",
   "status": "ready",
-  "scanGeneratedAt": "2026-12-25T18:03:08.893Z",
+  "scanGeneratedAt": "2026-12-26T17:14:04.733Z",
   "gate": "WEAK",
   "breadthScore": 35,
   "verdict": "No new buys. Observe and protect capital.",
@@ -239,104 +239,13 @@
   ],
   "previousSession": "2026-12-25",
   "intelligenceGeneratedAt": "2026-12-26T11:10:29.497Z",
-  "commentary": "With benchmark indices dropping nearly 1% and market breadth deteriorating to a weak 35 score, William O'Neil's market direction discipline demands extreme defensive posture. Stan Weinstein established that broad-market distribution exerts overwhelming gravitational drag, causing approximately three out of four breakouts to fail regardless of base structure. Under Mark Minervini's progressive exposure rules, cash is an active tactical position during market gates rated WEAK. While resilient Stage 2 candidates with triple-digit EPS acceleration like AEROFLEX and ACUTAAS demonstrate relative strength, capital preservation requires sidestepping unconfirmed setups, capping exposures, and strictly cutting losses at predetermined stop thresholds until breadth decisively confirms accumulation.",
-  "commentaryStatus": "available",
+  "commentary": null,
+  "commentaryStatus": "unavailable",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
-  "model": "gemini-3.8-flash",
-  "analysis": {
-    "analyst": "SEPA / CANSLIM / Stage Analysis Multi-Factor Model",
-    "bySymbol": {
-      "AARTIPHARM": {
-        "stage": "Stage 2 advancing",
-        "technical": "Price trades above rising 21-EMA, 50-DMA, and 200-DMA within a double bottom base. However, probing above the 1,246.04 pivot met immediate supply, closing back below the neckline—a classic Jesse Livermore danger signal warning of breakout failure. Relative strength remains constructive with RSI at 61, but immediate overhead resistance stalls momentum.",
-        "epsGrowth": [
-          "Q2 FY27 +113%",
-          "Q1 FY27 +54%"
-        ],
-        "revenueGrowth": "+47%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Robust fundamental inflection driven by Xanthine derivatives and expanding CDMO contracts. Operating margins expanded to 22%, fueling net profit growth above 112% in the latest quarter. Balance sheet leverage remains moderate with debt-to-equity below 0.4x and ROCE near 15%, aligning well with CANSLIM earnings expansion benchmarks.",
-        "verdict": "Watch",
-        "risk": "Thesis fails on a breakdown below the 1,136.97 swing low; exit immediately to prevent capital erosion from an aborted breakout."
-      },
-      "ABDL": {
-        "stage": "Stage 2 advancing",
-        "technical": "Holding above ascending 21-EMA, 50-DMA, and 200-DMA following a 3-up pullback off short-term support. While the double bottom structure holds near highs, volume on recent advances remains unconvincing. Lacks the dynamic institutional accumulation volume needed to power through the 917.67 trigger.",
-        "epsGrowth": [
-          "Q2 FY27 +1.7%",
-          "Q1 FY27 +1.5%"
-        ],
-        "revenueGrowth": "+6%",
-        "earningsTrend": "Decelerating",
-        "growthQualified": "No",
-        "fundamental": "Topline expansion remains sluggish at 6% YoY due to soft mass-market demand. While post-IPO deleveraging reduced finance costs, operating margins of ~12% and low single-digit EPS growth miss O'Neil's 25% threshold. High receivables from state corporations remain an overhang on operational cash flows.",
-        "verdict": "Watch",
-        "risk": "Thesis invalidates below the 849.75 stop level; cut losses swiftly as decelerating fundamentals provide little margin of safety."
-      },
-      "ABGSEC": {
-        "stage": "Unclear",
-        "technical": "Structure reflects fixed-income dynamics rather than equity trend template characteristics. The security trades in a narrow channel within 1.5% of its 115.72 pivot with low volatility and absence of relative strength expansion. Lacks stage-advancement criteria and Darvas-style box breakout momentum.",
-        "epsGrowth": [
-          "not verified"
-        ],
-        "revenueGrowth": "not verified",
-        "earningsTrend": "Not verified",
-        "growthQualified": "Not verified",
-        "fundamental": "not verified",
-        "verdict": "Avoid",
-        "risk": "Thesis invalidates on a break below 113.69; as a sovereign gilt ETF, it lacks asymmetric equity capital appreciation potential."
-      },
-      "ACUTAAS": {
-        "stage": "Stage 2 advancing",
-        "technical": "Classic Stage 2 leadership profile, consolidating within 1.5% of the 4,572.57 pivot. Price respects the Minervini trend template above rising 21, 50, and 200 moving averages. MACD is positive above the signal line and RSI at 72 highlights sustained institutional relative strength.",
-        "epsGrowth": [
-          "Q2 FY27 +73%",
-          "Q1 FY27 +70%",
-          "Q4 FY26 +113%"
-        ],
-        "revenueGrowth": "+43%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Exceptional CANSLIM fundamentals underpinned by pharmaceutical intermediates and battery chemical commercialization. Operating margins expanded to 36%, driving ROCE above 39% and ROE to 32.5%. Balance sheet is virtually debt-free with zero promoter pledge, reflecting high-quality institutional sponsorship and pricing power.",
-        "verdict": "Constructive",
-        "risk": "Thesis fails if price drops below 4,310.81 support; execute strict stop discipline given current broader market headwinds."
-      },
-      "AEGISLOG": {
-        "stage": "Stage 2 advancing",
-        "technical": "Forming a constructive Stage 2 base within 1.5% of the 1,581.58 trigger. Price action exhibits two aligned swing lows with supply drying up along the rising 21-EMA. Positioned cleanly above rising 50-DMA and 200-DMA with positive MACD momentum confirming accumulation.",
-        "epsGrowth": [
-          "Q2 FY27 +104%",
-          "Q1 FY27 +470%",
-          "Q4 FY26 +132%"
-        ],
-        "revenueGrowth": "+65%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Exceptional fundamental acceleration driven by record LPG throughput and liquid terminal capacity additions. Consolidated EBITDA margins widened to 24%, propelling triple-digit net profit expansion. ROE exceeds 20% and balance sheet leverage is minimal following debt retirement from terminal monetization.",
-        "verdict": "Constructive",
-        "risk": "Fails on a breakdown below 1,468.49 support; exit decisively to honor risk management parameters in a weak market."
-      },
-      "AEROFLEX": {
-        "stage": "Stage 2 advancing",
-        "technical": "Exceptional relative strength setup pressing against the 614.31 pivot on massive institutional volume expansion (9.07x 20-day average). Trend template is pristine across EMA21, SMA50, and SMA200. RSI at 59 offers significant headroom before overbought territory, fitting Darvas breakout dynamics.",
-        "epsGrowth": [
-          "Q2 FY27 +151%",
-          "Q1 FY27 +67%"
-        ],
-        "revenueGrowth": "+87%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Explosive operational momentum driven by high-margin metallic flow assemblies for aerospace and data center cooling. Net profit surged 157% YoY with EBITDA margins steady at 24.4%. Negligible leverage, strong cash flow conversion, and unencumbered promoter backing provide pristine CANSLIM support.",
-        "verdict": "Leading",
-        "risk": "Thesis fails on a reversal below the 564.62 stop; cut losses immediately to enforce strict capital preservation."
-      }
-    }
-  },
   "history": [
     {
       "sessionDate": "2026-12-20",
