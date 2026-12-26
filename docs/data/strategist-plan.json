@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T18:52:51.265Z",
+  "generatedAt": "2026-12-26T11:11:39.490Z",
   "sessionDate": "2026-12-26",
   "status": "ready",
   "scanGeneratedAt": "2026-12-25T18:03:08.893Z",
@@ -238,8 +238,8 @@
     }
   ],
   "previousSession": "2026-12-25",
-  "intelligenceGeneratedAt": "2026-12-25T17:46:00.501Z",
-  "commentary": "With Nifty falling 0.96% to 25,280 and breadth score deteriorating to 35, the broader market sits in an O'Neil distribution phase under heavy FII liquidation. Stan Weinstein stage discipline demands utmost conservatism when the market gate is WEAK: market headwinds suppress breakout follow-through across 75% of equities. Minervini progressive exposure dictates holding elevated cash and restricting new risk to fractional sizing. Only elite Stage 2 advancing candidates displaying pristine relative strength, volume explosions, and genuine triple-digit CANSLIM earnings acceleration deserve capital consideration. Respect the market trend, wait for high-volume pivot confirmation, and immediately cut losses if structural stops fail.",
+  "intelligenceGeneratedAt": "2026-12-26T11:10:29.497Z",
+  "commentary": "Market breadth is decidedly deteriorated at 35 with the deterministic gate registering WEAK following benchmark distribution. In classic Stan Weinstein fashion, when the tide turns and major averages violate short-term support, overall stage progression stalls, leaving late breakouts vulnerable to whipsaws. William O'Neil's CANSLIM discipline demands progressive exposure: preserve capital, avoid aggressive commitments into distribution, and demand elite C and A earnings performance. While select industrial and specialty chemical leaders demonstrate resilient relative strength and volume conviction, market conditions dictate defensive position sizing, tight stop discipline, and waiting for confirmed follow-through days before deploying fresh capital.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,95 +248,91 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "analyst": "Minervini SEPA & Weinstein Stage Analysis / O'Neil CANSLIM",
     "bySymbol": {
       "AARTIPHARM": {
         "stage": "Stage 2 advancing",
-        "technical": "Trading cleanly above EMA21, SMA50, and SMA200 within a double-bottom base with RSI 61. However, poking above the 1246.04 pivot and closing lower triggers a classic Livermore danger signal, indicating overhead selling pressure that requires base repair before actionable entry.",
+        "technical": "Price trades above 21-EMA, 50-SMA, and 200-SMA, attempting a double-bottom breakout. However, poking above the 1246 pivot and closing back below marks a classic Livermore danger signal, indicating supply overhead and an unconfirmed breakout.",
         "epsGrowth": [
-          "Q2 FY27 +112%",
           "Q1 FY27 +65%",
-          "Q4 FY26 +35%"
+          "Q2 FY26 -44%"
         ],
-        "revenueGrowth": "+45.8%",
+        "revenueGrowth": "+39%",
         "earningsTrend": "Accelerating",
-        "growthQualified": "Yes",
-        "fundamental": "Exceptional CANSLIM C+A profile with Q2 FY27 net profit surging 112.6% YoY on 45.8% top-line growth. Operating margins expanded to 22.25% with robust ROCE near 18%, manageable leverage, and 45% promoter backing supporting aggressive CDMO capacity expansion.",
+        "growthQualified": "Partial",
+        "fundamental": "Turnaround visible in Q1 FY27 with 65% PAT growth driven by Xanthine derivatives and CDMO margin expansion to 24.8%. However, historical return on equity remains modest at 12% with recent promoter dilution, requiring further quarterly consistency.",
         "verdict": "Watch",
-        "risk": "A close below 1136.97 breaks base support; enforce Minervini-style risk management and exit immediately."
+        "risk": "Thesis fails on a close below 1136.97. Minervini discipline mandates an immediate exit if false breakout weakness triggers further selling."
       },
       "ABDL": {
         "stage": "Stage 2 advancing",
-        "technical": "Maintains Stage 2 structure above rising 21-EMA, 50-DMA, and 200-DMA, printing a three-up swing off the 21-EMA. Moving average cushion is intact, but testing neckline resistance at 917.67 without a high-volume demand pocket limits near-term breakout conviction.",
+        "technical": "Constructive price action above key moving averages with a Vibha Jha 3-up continuation pattern off the rising 21-day EMA. The double-bottom structure exhibits contracting volatility, though overhead supply at the 918 trigger remains untested.",
         "epsGrowth": [
-          "Q2 FY27 +15%",
-          "Q1 FY27 -8%",
-          "Q4 FY26 -12%"
+          "Q2 FY27 +10%",
+          "Q1 FY27 +17%"
         ],
-        "revenueGrowth": "+15.9%",
+        "revenueGrowth": "+7%",
         "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Q2 FY27 revenue grew 15.9% YoY to ₹1,148 crore, but EPS growth of ~15% follows consecutive negative quarters, missing CANSLIM's 25% threshold. Operating margin remains modest at 12%, though 78.9% promoter holding and debt reduction provide balance-sheet cushion.",
+        "fundamental": "Revenue growth remains modest in single digits, trailing CANSLIM thresholds. Premiumization and post-IPO debt reduction provide tailwinds, but operating margins near 13% and decelerating bottom-line growth cap fundamental conviction.",
         "verdict": "Watch",
-        "risk": "Slipping below 849.75 stop violates 21-EMA and double-bottom support; cut loss immediately."
+        "risk": "Violating the 849.75 stop invalidates the moving-average reclaim. Cut losses without hesitation."
       },
       "ABGSEC": {
         "stage": "Unclear",
-        "technical": "Flat consolidation above short-term moving averages with RSI 56 near 115.72 trigger. However, as a sovereign debt gilt ETF, it lacks standard equity volume characteristics, relative strength momentum, and stage base dynamics required for growth trading.",
+        "technical": "Low-volatility fixed-income ETF tracking near 115 above moving averages. Lacks the dynamic volume expansion, relative strength, and stage characteristics required by Minervini SEPA or Darvas box structures.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "Not verified. ABGSEC is a target-maturity gilt ETF tracking the CRISIL Broad Based Gilt Index holding sovereign debt. It carries zero corporate earnings, sales, OPM, or ROE metrics, disqualifying it entirely from CANSLIM fundamental frameworks.",
+        "fundamental": "Aditya Birla Sun Life CRISIL Broad Based Gilt ETF holds sovereign government bonds. It has no corporate earnings, revenue growth, operating margins, or ROE to evaluate under CANSLIM.",
         "verdict": "Avoid",
-        "risk": "Violation of 113.69 breaches consolidation shelf; lack of equity upside makes it unsuitable for SEPA setups."
+        "risk": "Failure occurs if bond yields spike, dragging price below 113.69. Irrelevant for equity growth strategies."
       },
       "ACUTAAS": {
         "stage": "Stage 2 advancing",
-        "technical": "Prime Stage 2 institutional leader trading above 21-EMA, 50-DMA, and 200-DMA. Positioned within 1.5% of the 4572.57 pivot with RSI 72 and positive MACD histogram, showing standout relative strength against broad market weakness.",
+        "technical": "High-quality Stage 2 uptrend printing higher swing lows above rising 21-EMA and 50-SMA. Price is coiled within 1.5% of the 4572.57 pivot with positive MACD and persistent relative strength.",
         "epsGrowth": [
-          "Q2 FY27 +73%",
-          "Q1 FY27 +68%",
-          "Q4 FY26 +112%"
+          "Q2 FY27 +71%",
+          "Q1 FY27 +70%"
         ],
-        "revenueGrowth": "+42.8%",
+        "revenueGrowth": "+43%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Outstanding CANSLIM fundamentals with Q2 FY27 EPS up 73.3% and revenue expanding 42.8% YoY. Operating margins stand at an elite 36% driven by innovator CDMO contracts, complemented by ROCE exceeding 21% and a virtually debt-free balance sheet.",
+        "fundamental": "Superb CANSLIM metrics: consecutive 70%+ EPS growth and 43% revenue surge fueled by advanced pharma intermediates and semiconductor chemicals. Gross margins expanded to 56% alongside a strong balance sheet.",
         "verdict": "Leading",
-        "risk": "A drop below 4310.81 breaches the 21-EMA support shelf; cut losses quickly to preserve capital."
+        "risk": "Invalidated if price breaks down below 4310.81 stop. Respect the stop immediately to protect capital."
       },
       "AEGISLOG": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructive Stage 2 uptrend with stacked moving averages (EMA21 > SMA50 > SMA200) within 1.5% of the 1581.58 pivot. MACD sits above zero, but consolidation lacks a definitive VCP contraction and needs confirmation from expanding institutional volume.",
+        "technical": "Coiling constructively within 1.5% of the 1581.58 pivot above upward-sloping EMA21 and SMA50. MACD resides above the zero line confirming momentum, though broader volume participation is still needed.",
         "epsGrowth": [
-          "Q2 FY27 +31%",
-          "Q1 FY27 +212%",
-          "Q4 FY26 +35%"
+          "Q2 FY27 +32%",
+          "Q1 FY27 +212%"
         ],
         "revenueGrowth": "-3.5%",
         "earningsTrend": "Decelerating",
         "growthQualified": "Partial",
-        "fundamental": "Consolidated Q2 FY27 net profit rose 31.4% YoY, but revenue contracted 3.5% YoY, marking earnings deceleration from Q1's +212% surge. Operating margins of ~18% and ROCE near 16% remain healthy, but top-line contraction caps growth qualification.",
+        "fundamental": "H1 PAT expanded strongly via liquid logistics and LPG terminals, but topline contracted slightly YoY in Q2, missing the CANSLIM 15% sales hurdle. EPS growth deceleration warrants caution under disciplined criteria.",
         "verdict": "Watch",
-        "risk": "Breaching 1468.49 violates swing support and the 50-DMA cushion; trigger instant stop discipline."
+        "risk": "A breakdown below 1468.49 breaches swing structure. Enforce stop discipline per Minervini risk parameters."
       },
       "AEROFLEX": {
         "stage": "Stage 2 advancing",
-        "technical": "Exemplary Stage 2 continuation setup within 1.5% of the 614.31 pivot. Backed by a massive 9.07x 20-day average volume explosion and RSI 59. Price action is firmly supported by rising EMA21 and SMA50, signaling aggressive institutional accumulation.",
+        "technical": "Superb Stage 2 advance with explosive 9.07x volume expansion into the 614.31 pivot. Price trades comfortably above all key moving averages with pristine relative strength and tightening consolidation.",
         "epsGrowth": [
-          "Q2 FY27 +151%",
-          "Q1 FY27 +78%",
-          "Q4 FY26 +70%"
+          "Q2 FY27 +157%",
+          "Q1 FY27 +162%",
+          "Q4 FY26 +57%"
         ],
-        "revenueGrowth": "+87.0%",
+        "revenueGrowth": "+87%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Textbook CANSLIM C+A profile: Q2 FY27 EPS surged 151% YoY on an 87% sales explosion to ₹207 crore, powered by fast-growing liquid cooling solutions. Features 24% OPM, 18.9% ROCE, zero net debt, and 65.5% promoter ownership.",
+        "fundamental": "Stellar CANSLIM credentials: EPS up 157% YoY and sales soaring 87% YoY. Operates virtually debt-free with 19% ROCE, strong operational cash flow, and expanding global demand for flexible metallic solutions.",
         "verdict": "Leading",
-        "risk": "Close below 564.62 breaches the breakout base shelf and 21-EMA; execute immediate loss-cutting."
+        "risk": "Exit immediately on a breach of the 564.62 support. Never allow a breakout attempt to become a large loss."
       }
     }
   },
