@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T11:25:47.621Z",
+  "generatedAt": "2026-12-27T17:43:52.847Z",
   "sessionDate": "2026-12-27",
   "status": "ready",
-  "scanGeneratedAt": "2026-12-26T17:14:04.733Z",
+  "scanGeneratedAt": "2026-12-27T17:43:20.271Z",
   "gate": "WEAK",
   "breadthScore": 35,
   "verdict": "No new buys. Observe and protect capital.",
@@ -239,13 +239,102 @@
   ],
   "previousSession": "2026-12-26",
   "intelligenceGeneratedAt": "2026-12-27T11:19:25.939Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "commentary": "With market breadth at an anemic 35 and the gate rated WEAK, Stan Weinstein and William O'Neil mandate defensive capital preservation. Nifty 50's consolidation near 25,280 alongside persistent FII distribution signals a market under distribution where breakout failure rates escalate rapidly. Jesse Livermore's pivot discipline and Mark Minervini's progressive exposure rules require keeping cash reserves elevated. Only exceptional Stage 2 leaders showing authentic institutional volume, accelerating CANSLIM earnings, and tight base contractions warrant attention, while low-growth or decelerating names are strictly capped at Watch or Avoid.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "bySymbol": {
+      "AARTIPHARM": {
+        "stage": "Stage 2 advancing",
+        "technical": "Maintains Stage 2 trend above rising EMAs and 200-SMA within a double bottom. However, poking above 1,246 before closing lower represents a Livermore danger signal. RS remains constructive but requires tight consolidation.",
+        "epsGrowth": [
+          "Q2 FY27 +180%",
+          "Q1 FY27 +35%"
+        ],
+        "revenueGrowth": "+46.8%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Robust CANSLIM numbers driven by caffeine capacity expansion and CDMO scaling, with EBITDA margins expanding to 22.2%. However, promoter pledge rising to 12% and recent promoter dilution warrant caution.",
+        "verdict": "Watch",
+        "risk": "Thesis fails on a breakdown below base support at 1,136.97. Stop strictly enforced on a close below the 50-DMA."
+      },
+      "ABDL": {
+        "stage": "Stage 2 advancing",
+        "technical": "Constructive Stage 2 structure above rising key moving averages. Clean double bottom with a 3-up continuation off the 21-EMA, pressing the 917.67 neckline pivot with declining volume on pullbacks.",
+        "epsGrowth": [
+          "Q2 FY26 +35%",
+          "Q1 FY26 +20%"
+        ],
+        "revenueGrowth": "+11%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Premiumization strategy supports solid 35% PAT growth and 18.5% ROCE. Net debt to EBITDA is healthy at 1.7x, but top-line growth of 11% falls short of the CANSLIM 15% benchmark.",
+        "verdict": "Watch",
+        "risk": "Pattern failure occurs on a close below 849.75. Exit promptly if the rising 21-EMA support gives way."
+      },
+      "ABGSEC": {
+        "stage": "Unclear",
+        "technical": "Confined to a tight band above moving averages near 115.72. Being an ETF tracking government gilt debt, it lacks equity momentum, Stage 2 expansion characteristics, and CANSLIM volume accumulation.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "not verified",
+        "verdict": "Avoid",
+        "risk": "Thesis invalidates below 113.69. Debt ETF structure offers zero asymmetric growth upside or equity leadership."
+      },
+      "ACUTAAS": {
+        "stage": "Stage 2 advancing",
+        "technical": "Superb Stage 2 trend above all key EMAs and 200-SMA. Tight coil within 1.5% of 4,572.57 pivot with RSI 72 and bullish MACD confirming exceptional relative strength against a weak general market.",
+        "epsGrowth": [
+          "Q2 FY27 +71%",
+          "Q1 FY27 +70%"
+        ],
+        "revenueGrowth": "+42.7%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Elite fundamentals. Pharmaceutical intermediates and CDMO demand expanded EBITDA margin to 40.3% and PAT up 71.4%. ROCE stands at 32.5% and ROE at 25.7% with minimal leverage.",
+        "verdict": "Constructive",
+        "risk": "Pattern breaks down on violation of 4,310.81 base support. Enforce strict stop-loss on any breach of the 21-EMA."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Healthy Stage 2 uptrend above 21-EMA, 50-DMA, and 200-SMA. Price is coiling tightly within 1.5% of 1,581.58 pivot, exhibiting double-bottom neckline pressure with positive MACD momentum.",
+        "epsGrowth": [
+          "Q2 FY27 +45%",
+          "Q1 FY27 +212%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Terminal throughput expanded EBITDA margins to 19.6% and PAT by 32%, but negative sales growth and decelerating EPS momentum fail full CANSLIM criteria. Debt gearing is targeted below 0.6x.",
+        "verdict": "Watch",
+        "risk": "Thesis fails if price breaks below the 1,468.49 swing low. Cut losses immediately on breach of 50-DMA support."
+      },
+      "AEROFLEX": {
+        "stage": "Stage 2 advancing",
+        "technical": "Powerful Stage 2 breakout setup hovering within 1.5% of 614.31 pivot. A massive 9.07x average volume surge reflects heavy institutional buying demand with RSI at 59 showing strong non-extended momentum.",
+        "epsGrowth": [
+          "Q2 FY27 +167%",
+          "Q1 FY27 +162%"
+        ],
+        "revenueGrowth": "+87%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Textbook CANSLIM leadership. Net profit surged 167% and revenue rose 87% YoY on booming industrial flow solutions. Delivers a 28.3% ROE, robust operating cash flow, and low debt leverage.",
+        "verdict": "Leading",
+        "risk": "Breakout fails if price closes below key pivot cushion at 564.62. Cut exposure immediately if high-volume selling emerges."
+      }
+    }
+  },
   "history": [
     {
       "sessionDate": "2026-12-21",
