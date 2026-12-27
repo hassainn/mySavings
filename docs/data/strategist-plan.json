@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T17:14:22.191Z",
-  "sessionDate": "2026-12-26",
+  "generatedAt": "2026-12-27T11:20:57.266Z",
+  "sessionDate": "2026-12-27",
   "status": "ready",
   "scanGeneratedAt": "2026-12-26T17:14:04.733Z",
   "gate": "WEAK",
@@ -237,21 +237,107 @@
       "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-25",
-  "intelligenceGeneratedAt": "2026-12-26T11:10:29.497Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "previousSession": "2026-12-26",
+  "intelligenceGeneratedAt": "2026-12-27T11:19:25.939Z",
+  "commentary": "With market breadth scored at a defensive 35% and the deterministic gate flagged WEAK, William O'Neil's market-direction discipline dictates capital preservation. While the Nifty 50 maintains pivotal support near 25,250 amid domestic institutional absorption, Stan Weinstein's stage model warns against broad exposure in unconfirmed markets. A weak gate demands progressive exposure: stay in cash, avoid chasing extended moves, and enforce uncompromising CANSLIM C and A earnings filters. Only verified Stage 2 leaders with accelerating quarterly EPS, expanding operating margins, and dominant institutional volume deserve watchlist priority, while any false pivot break must be cut instantly without hesitation.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "bySymbol": {
+      "AARTIPHARM": {
+        "stage": "Stage 1 base",
+        "technical": "Price trades above primary moving averages in a double-bottom base, but an intraday push above the 1246.04 pivot closed back within the pattern. This classic Livermore danger signal indicates false breakout pressure, demanding caution until volume decisively reclaims the pivot.",
+        "epsGrowth": [
+          "Q2 FY26 -11%",
+          "Q1 FY26 +9%"
+        ],
+        "revenueGrowth": "-30.5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "No",
+        "fundamental": "Consolidated net profit fell 10.7% YoY in Q2 FY26 while revenue contracted 30.5% due to API pricing headwinds and restructuring. Despite resilient 24% operating margins, negative quarterly earnings momentum and falling revenues fail CANSLIM's strict growth threshold.",
+        "verdict": "Watch",
+        "risk": "Minervini discipline requires immediate liquidation on a close below 1136.97, neutralizing risk after a failed pivot test."
+      },
+      "ABDL": {
+        "stage": "Stage 2 advancing",
+        "technical": "Consolidates constructively above the rising 21-EMA and 50-DMA, forming a double-bottom base with a 3-up continuation. However, relative strength has yet to punch out to fresh highs, requiring a clean volume expansion through the 917.67 entry trigger to confirm Stage 2 continuation.",
+        "epsGrowth": [
+          "Q2 FY27 +11%",
+          "Q1 FY27 +35%"
+        ],
+        "revenueGrowth": "+10.9%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "No",
+        "fundamental": "Strong post-IPO margin expansion has slowed, with Q2 FY27 profit up 11.2% YoY and revenue rising 10.9%. Prestige segment volume salience paused at 45%. While debt has decreased meaningfully, single-digit growth rates fall short of CANSLIM's 25% acceleration threshold.",
+        "verdict": "Watch",
+        "risk": "Breakdown below the 21-day EMA and the 849.75 stop invalidates the pivot; cut quickly to safeguard principal."
+      },
+      "ABGSEC": {
+        "stage": "Unclear",
+        "technical": "Trades within 1.5% of its 115.72 pivot above major moving averages, but exhibits tight, low-volatility price behavior typical of debt funds rather than explosive SEPA growth patterns. Lacks CANSLIM volume accumulation and relative strength characteristics.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "Aditya Birla Sun Life CRISIL Broad Based Gilt ETF is a passive fixed-income vehicle holding Indian government securities. Corporate CANSLIM fundamentals including EPS acceleration, sales expansion, operating margins, and return on equity do not apply.",
+        "verdict": "Watch",
+        "risk": "Violation of the 113.69 stop signals rising sovereign yields; capital discipline dictates exit regardless of asset class."
+      },
+      "ACUTAAS": {
+        "stage": "Stage 2 advancing",
+        "technical": "Exceptional Stage 2 leader consolidating within 1.5% of its 4572.57 pivot. Price is strictly aligned above upward-sloping EMA21, SMA50, and SMA200. Robust RSI 72 confirms elite relative strength, while contracting volume on pullbacks establishes an institutional VCP footprint.",
+        "epsGrowth": [
+          "Q2 FY27 +73%",
+          "Q1 FY27 +70%",
+          "Q4 FY26 +144%"
+        ],
+        "revenueGrowth": "+42.7%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Spectacular CANSLIM profile: Q2 FY27 net profit surged 73.4% YoY on 42.7% revenue growth, backed by 84.6% operating profit growth. Operating margins exceed 40%, ROCE tops 30%, and balance sheet leverage is negligible (D/E 0.02) with strong CDMO tailwinds.",
+        "verdict": "Leading",
+        "risk": "Thesis fails on high-volume reversal below the pivot; hard stop at 4310.81 must be respected to preserve gains."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Stage 2 advance consolidating tightly within 1.5% of the 1581.58 pivot. Moving averages remain in bullish SEPA alignment with price above EMA21, SMA50, and SMA200. However, upside momentum has tapered near highs, warranting volume confirmation on any breakout attempt.",
+        "epsGrowth": [
+          "Q2 FY27 +31%",
+          "Q1 FY27 +211%",
+          "Q4 FY26 +43%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Operating profit jumped 49.4% YoY with Q2 FY27 PAT up 31.3% to ₹320.5 Cr on terminal expansions. However, revenue contracted 3.5% YoY due to volatile product trading, representing deceleration from Q1's triple-digit surge and yielding a partial CANSLIM qualification.",
+        "verdict": "Watch",
+        "risk": "Exit immediately on a break below 1468.49 support if trading deceleration spills into terminal cash flows."
+      },
+      "AEROFLEX": {
+        "stage": "Stage 2 advancing",
+        "technical": "Textbook Stage 2 continuation pressing against its 614.31 pivot. A massive 9.07x volume surge reflects aggressive institutional accumulation. Price action remains buoyant above rising 21-EMA and 50-DMA lines, with RSI 59 showing substantial unspent momentum.",
+        "epsGrowth": [
+          "Q2 FY27 +157%",
+          "Q1 FY27 +162%"
+        ],
+        "revenueGrowth": "+87.0%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Extraordinary CANSLIM momentum: Q2 FY27 net profit rocketed 156.9% YoY on 87% revenue growth, following a 162% profit jump in Q1. Operating margins expanded to 24.3% on surging AI data center liquid cooling demand and a virtually debt-free balance sheet.",
+        "verdict": "Leading",
+        "risk": "Close below 564.62 stop indicates institutional distribution and breakout failure; enforce disciplined capital exit."
+      }
+    }
+  },
   "history": [
-    {
-      "sessionDate": "2026-12-20",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-12-21",
       "gate": "WEAK",
@@ -279,6 +365,11 @@
     },
     {
       "sessionDate": "2026-12-26",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
+    },
+    {
+      "sessionDate": "2026-12-27",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital."
     }
