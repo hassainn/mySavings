@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T22:29:33.082Z",
+  "generatedAt": "2026-12-28T22:47:50.324Z",
   "sessionDate": "2026-12-29",
   "status": "ready",
   "scanGeneratedAt": "2026-12-28T21:49:10.326Z",
@@ -198,7 +198,7 @@
   "observations": [],
   "previousSession": "2026-12-28",
   "intelligenceGeneratedAt": "2026-12-28T22:28:27.253Z",
-  "commentary": "Dalal Street breadth sits severely compromised at 36%, signaling an adverse market climate under William O'Neil's market direction framework. With the Nifty 50 trapped in a low-volume, rangebound churn around 25,280 and institutional participation thinned by year-end flows, Stan Weinstein's Stage discipline commands complete defense. In a weak tape, pattern failure rates surge and distribution easily overwhelms fledgling bases. Mark Minervini's SEPA doctrine demands progressive de-risking: sitting tight in cash, restricting new allocations strictly to pilot sizes, and avoiding premature anticipation. Only leaders showing confirmed, accelerating earnings and tight constructive bases warrant inclusion on the primary watch list until a decisive market follow-through day validates renewed institutional accumulation.",
+  "commentary": "With Dalal Street breadth languishing at a weak score of 36 and the Nifty 50 trapped in a narrow 25,000–25,800 range, Stan Weinstein and William O'Neil demand rigorous capital preservation. In a WEAK market gate marked by year-end institutional rotation and anemic participation, breakout failure rates rise sharply. Mark Minervini's SEPA model dictates defensive positioning: progressive exposure must be dialed down, new commitments minimized, and cash treated as an active reserve. Although isolated Stage 2 setups with solid fundamentals are emerging in specialty chemicals and industrials, overhead index pressure necessitates trailing tight stops and demanding confirmed volume before committing capital.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -207,91 +207,90 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "SEPA / CANSLIM / Stage Analysis Composite",
+    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructing a double bottom base above rising 21-EMA, 50-SMA, and 200-SMA. RSI 58 reflects orderly digestion without froth. The reclaim of the 21-EMA signals constructive demand, but price remains beneath the 1298.20 pivot neckline awaiting definitive volume expansion.",
+        "technical": "Consolidating near 52-week highs above rising 21-EMA, 50-SMA, and 200-SMA. Double bottom trigger at 1298.20 with RSI at 58 shows constructive digestion, though breakout volume confirmation remains pending.",
         "epsGrowth": [
-          "Q2 FY27 -5.5%",
-          "Q1 FY27 +15.5%",
-          "Q4 FY26 +12.0%"
+          "Q2 FY27 -4.8%",
+          "Q1 FY27 +16.8%"
         ],
         "revenueGrowth": "+4.2%",
         "earningsTrend": "Negative",
         "growthQualified": "No",
-        "fundamental": "AUM expansion remains healthy with wealth recurring revenue up 27.5%, but Q2 consolidated net profit dipped 5.5% YoY due to mark-to-market treasury drags. ROE sits near 14.4% and debt is manageable, yet lack of CANSLIM 25%+ bottom-line expansion caps institutional momentum.",
+        "fundamental": "Wealth management ARR assets expand steadily, but Q2 FY27 net profit contracted 4.8% YoY on modest 4.2% revenue growth. Low promoter holding (5.9%) and sluggish earnings growth fail CANSLIM acceleration benchmarks.",
         "verdict": "Watch",
-        "risk": "Close below 1225.78 breaches base low and key moving averages; Minervini discipline requires immediate stop execution."
+        "risk": "Fails on a decisive close beneath the 1225.78 pivot low; cut immediately if selling breaks the 50-day moving average."
       },
       "ABB": {
         "stage": "Stage 2 advancing",
-        "technical": "Carving a double bottom / cup-with-handle pattern with a 5.6% handle in the upper half of the structure. Maintaining alignment above upward-sloping 21-EMA, 50-SMA, and 200-SMA with neutral RSI 57. Needs substantial volume thrust to clear 7815.81 pivot.",
+        "technical": "Constructing a cup with a 5.6% handle in the upper half of its base above rising 50 and 200-day moving averages. Double bottom trigger sits at 7815.81 with RSI at 57.",
         "epsGrowth": [
-          "Q3 CY26 +7.6%",
-          "Q2 CY26 +5.1%"
+          "Q2 FY27 +8.2%",
+          "Q1 FY27 +3.0%"
         ],
-        "revenueGrowth": "+12.4%",
+        "revenueGrowth": "+12.9%",
         "earningsTrend": "Accelerating",
         "growthQualified": "No",
-        "fundamental": "Virtually debt-free balance sheet with pristine ROCE of 29.9% and 11% net margins. Robust electrification and data center order books provide multi-year visibility, but single-digit EPS growth (+7.6%) and sub-15% sales fall short of true CANSLIM leadership thresholds.",
+        "fundamental": "Pristine balance sheet with zero debt, 29.9% ROCE, and 56% order intake growth. However, single-digit EPS growth (+8.2%) fails to satisfy CANSLIM's strict 25% minimum threshold, capping rating.",
         "verdict": "Watch",
-        "risk": "Failure below 7478.95 breaks handle support and 50-SMA, invalidating constructive structure."
+        "risk": "Pattern invalidates below the 7478.95 handle swing low; exit instantly to maintain strict Minervini risk-reward asymmetry."
       },
       "ABGSEC": {
         "stage": "Unclear",
-        "technical": "Open-ended gilt ETF tracking Indian government securities hovering tightly near 20-session pivot at 115.72 on 1.24x volume. Moving averages are compressed with RSI at 52, displaying minimal volatility typical of fixed-income instruments rather than equity momentum.",
+        "technical": "Hovering within 1.5% of its 20-session pivot above all key moving averages with RSI 52 and 1.24x volume. Lacks equity stage progression dynamics.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "not verified",
+        "fundamental": "Sovereign gilt exchange-traded fund holding Indian government securities; does not report corporate revenues, net profits, or operating margins. Instrument behaves as a duration-driven bond proxy.",
         "verdict": "Avoid",
-        "risk": "Breakdown below 113.83 invalidates pivot support; non-equity asset unsuitable for SEPA growth or CANSLIM strategies."
+        "risk": "Thesis fails if rising sovereign yields breach stop level at 113.83; exit immediately."
       },
       "ABSLLIQUID": {
         "stage": "Unclear",
-        "technical": "Overnight liquid ETF trading in a razor-thin tick range near 1006 pivot with RSI at 57. Moving averages and MACD indicate flat, non-trending cash substitute behavior with nonexistent equity momentum dynamics.",
+        "technical": "Ultra-low volatility cash management overnight vehicle trading tightly near 1006.00 pivot; technical indicators merely reflect money market yields rather than genuine price accumulation.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "not verified",
+        "fundamental": "Overnight liquid fund backed by collateralized borrowing and lending obligations with zero default risk. Completely devoid of equity growth metrics, margins, or balance sheet leverage.",
         "verdict": "Avoid",
-        "risk": "Slippage below 1005.97 violates cash equivalence peg; strictly a capital-parking instrument, not an actionable breakout."
+        "risk": "Stop triggers on any abnormal deviation below 1005.97 NAV floor; liquidate instantly."
       },
       "AEGISVOPAK": {
         "stage": "Stage 2 advancing",
-        "technical": "Forming a double bottom setup above rising 21-EMA, 50-SMA, and 200-SMA on 1.67x volume. RSI at 72 confirms robust relative strength near highs, but flags short-term extension. Entry pivot trigger rests at 333.18 neckline resistance.",
+        "technical": "Double bottom breakout attempts pivot at 333.18 backed by 1.67x volume expansion above 21-EMA, 50-SMA, and 200-SMA. RSI 72 demonstrates high relative strength but borders on short-term extension.",
         "epsGrowth": [
-          "Q2 FY27 -4.4%",
-          "Q1 FY27 -12.7%"
+          "Q2 FY27 -3.8%",
+          "Q1 FY27 +140.0%"
         ],
-        "revenueGrowth": "+16.6%",
-        "earningsTrend": "Negative",
-        "growthQualified": "No",
-        "fundamental": "Leading independent liquid and gas terminal operator with sturdy ~78% EBITDA margins and strong promoter holding at 86.9%. However, recent quarters exhibit negative net profit growth due to elevated finance costs from aggressive port capacity expansions.",
+        "revenueGrowth": "+16.8%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Liquid logistics infrastructure JV delivers robust 78% operating margins and 16.8% revenue expansion, but rising finance costs drove Q2 FY27 net profit down 3.8% YoY, triggering CANSLIM earnings deceleration cap.",
         "verdict": "Watch",
-        "risk": "Breakdown beneath 310.13 invalidates pivot demand; Minervini stops enforce cutting losses immediately if support fails."
+        "risk": "Breakout fails below 310.13 support pivot; trigger disciplined stop to avoid institutional distribution traps."
       },
       "AETHER": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructive double bottom consolidation with price trading cleanly above rising 21-EMA, 50-SMA, and 200-SMA. Relative strength confirmed by RSI 66 and positive MACD. Volume contraction during base building offers an asymmetric pivot entry at 2114.41.",
+        "technical": "Strong Stage 2 advance with price holding above rising 21, 50, and 200-day moving averages. Constructive double bottom base approaching 2114.41 trigger with RSI at 66 signaling institutional accumulation.",
         "epsGrowth": [
-          "Q2 FY27 +25.8%",
-          "Q1 FY27 +33.2%",
+          "Q2 FY27 +26.0%",
+          "Q1 FY27 +33.5%",
           "Q4 FY26 +7.4%"
         ],
         "revenueGrowth": "+26.2%",
-        "earningsTrend": "Decelerating",
+        "earningsTrend": "Steady",
         "growthQualified": "Yes",
-        "fundamental": "Robust specialty chemical intermediate demand drove Q2 revenue up 26.2% YoY with EPS up 25.8%. Operating margins remain healthy above 31% with promoter ownership at ~75%. Decelerating EPS growth rate from Q1's +33.2% caps rating per CANSLIM discipline.",
-        "verdict": "Watch",
-        "risk": "A break below 1969.96 breaches recent swing low support and 21-EMA, demanding swift stop execution."
+        "fundamental": "Specialty chemical leader expanding contract manufacturing with global energy majors. Consecutive 25%+ quarterly EPS expansion, 26.2% revenue growth, zero promoter pledge (74.9% held), and 31% operating margins confirm CANSLIM quality.",
+        "verdict": "Constructive",
+        "risk": "Setup invalidates on breakdown below 1969.96 swing low; enforce automated stop to protect capital."
       }
     }
   },
