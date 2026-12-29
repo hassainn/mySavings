@@ -1,7 +1,7 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-29T10:58:39.040Z",
+  "generatedAt": "2026-12-29T18:50:06.197Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Sideways",
@@ -23,32 +23,51 @@
         "text": "Market breadth is cautious — 37.6% of scanned NSE stocks advancing, 34.1% above their 50-DMA."
       },
       {
-        "tag": "Macro/flows",
-        "text": "Violates short-term 10-EMA support; swing traders should wait for price stabilization and volume contraction before entering base pullbacks."
+        "tag": "Order win",
+        "text": "Price failing to reward fresh order flow indicates tactical swing distribution; wait for a clear base test near prior breakout support before re-engaging."
       },
       {
-        "tag": "Macro/flows",
-        "text": "Shows decisive relative strength (RS) line surge during an index drawdown, setting up a high-probability continuation pivot above ₹3,270."
+        "tag": "Index change",
+        "text": "Clean moving-average bounce confirming institutional absorption of index exit supply; sets up a constructive low-risk pullback swing entry."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautious",
-  "marketSummary": "Indian benchmark indices faced selling pressure on Tuesday, December 29, 2026, with the Nifty 50 dropping below 25,300 and the Sensex losing over 335 points. The decline was spearheaded by PSU banking counters after heightened regulatory scrutiny over recent cybersecurity disruptions, alongside heavy profit-taking across defence heavyweights extending a four-session retracement. In contrast, select consumption and retail leaders exhibited relative strength, led by Trent holding positive momentum against broad market weakness.",
-  "dailyFocus": "Track support defenses at key moving averages in high-beta defence names (HAL, BEL, COCHINSHIP) while monitoring relative-strength consolidation breakouts in consumer discretionary and industrial equipment.",
+  "marketMood": "Cautious Consolidation",
+  "marketSummary": "Indian benchmark indices closed lower on Tuesday, December 29, 2026, as the Nifty 50 slipped 115.80 points (-0.46%) to settle at 25,274.85 and the BSE Sensex fell 337.10 points (-0.41%) to 82,181.98. Profit-taking weighed heavily on Defence, PSU Banks, and Metals counters amid firm crude oil prices near $91 per barrel and geopolitical headwinds. Conversely, selective strength emerged in Pharmaceuticals and Consumer Discretionary, with Tata Group retail flagship Trent and Sun Pharma demonstrating strong relative resilience against the broader market pullback.",
+  "dailyFocus": "Monitor high-momentum base defense setups following the Nifty pullback toward the 25,000-25,200 support pocket. Priority is placed on stocks absorbing institutional supply like Trent bouncing off key moving averages, fresh high-impact defense contract winners like Premier Explosives, and evaluating severe multi-day gap-downs in EMS counters like Cyient DLM after its aggressive guidance downgrade.",
   "sectors": [
     {
-      "name": "Retail & Discretionary",
+      "name": "Pharmaceuticals & Healthcare",
       "momentum": "Leading",
-      "score": 78,
-      "reason": "Demonstrating strong relative decoupling from index weakness with sustained institutional inflows into top-tier apparel and lifestyle franchises.",
+      "score": 82,
+      "reason": "Demonstrated sustained defensive relative strength and decoupled positively as benchmarks fell, supported by institutional rotation into export-oriented and steady-margin healthcare names.",
       "catalysts": [
-        "Festive and winter seasonal sales momentum",
-        "Defensive rotation into domestic demand leaders"
+        "Defensive sector rotation during broad market profit booking",
+        "Stable US generic pricing trends and firm domestic formulations demand"
       ],
       "risks": [
-        "Valuation stretch in premium retailers",
-        "Broader index drag dampening liquidity"
+        "US FDA regulatory inspection observations at domestic production facilities",
+        "Currency volatility impacting imported active pharmaceutical ingredient costs"
+      ],
+      "relatedStocks": [
+        "SUNPHARMA",
+        "CIPLA",
+        "DIVISLAB"
+      ]
+    },
+    {
+      "name": "Consumer Discretionary & Retail",
+      "momentum": "Improving",
+      "score": 71,
+      "reason": "Retail leaders are displaying notable swing absorption, recovering swiftly as passive reconstitution rebalancing flows clear out and festive/wedding demand trends stabilize.",
+      "catalysts": [
+        "Absorption of passive ETF rebalancing supply across index constituents",
+        "Footfall expansion and value fashion store additions driving revenue resilience"
+      ],
+      "risks": [
+        "Elevated price-to-earnings multiples limiting upside velocity in sideways markets",
+        "Competitive discounting in tier-2 and tier-3 apparel markets"
       ],
       "relatedStocks": [
         "TRENT",
@@ -57,62 +76,61 @@
       ]
     },
     {
-      "name": "Capital Goods & Power Infrastructure",
-      "momentum": "Improving",
-      "score": 66,
-      "reason": "Underlying order execution remains steady with base-building behavior near structural multi-week supports.",
+      "name": "Capital Goods & Power Equipment",
+      "momentum": "Mixed",
+      "score": 63,
+      "reason": "Multi-year structural capex visibility in grid equipment and data centers offsets near-term supply chain and margin headwinds in electronics sub-segments.",
       "catalysts": [
-        "Industrial capex expansions",
-        "Power transmission and electrification pipeline"
+        "Grid modernization tenders and high-capacity transformer demand",
+        "Semiconductor ATMP plant construction progress"
       ],
       "risks": [
-        "Margin compression from raw material volatility",
-        "Subdued institutional block execution"
+        "Supply chain bottlenecks for specialized critical components",
+        "Trading window closures ahead of Q3 FY27 earnings declarations"
       ],
       "relatedStocks": [
         "CGPOWER",
-        "LT",
-        "SIEMENS"
+        "SIEMENS",
+        "ABB"
       ]
     },
     {
       "name": "Defence & Aerospace",
       "momentum": "Weakening",
-      "score": 44,
-      "reason": "Facing a fourth consecutive session of profit-taking as short-term traders de-risk ahead of production rollout timelines and year-end book closing.",
+      "score": 48,
+      "reason": "Experiencing its fourth consecutive session of systematic profit taking as heavy valuations trigger institutional profit locking despite steady order award flows.",
       "catalysts": [
-        "Union Budget 2027 indigenous procurement allocations",
-        "Fifth-generation fighter aircraft production finalizations"
+        "Ministry of Defence procurement tenders and countermeasure contract inflows",
+        "Long-term multi-year order backlogs across prime contractors"
       ],
       "risks": [
-        "Extended multi-session mean reversion after multi-year highs",
-        "Stretched swing multiples"
+        "Extended valuation multiples forcing mean-reversion toward 50-DMA levels",
+        "Execution delays and quarterly margin compression"
       ],
       "relatedStocks": [
         "HAL",
         "BEL",
         "COCHINSHIP",
-        "BDL"
+        "PREMEXPLN"
       ]
     },
     {
-      "name": "Banking & Financial Services",
+      "name": "PSU Banking",
       "momentum": "Weakening",
-      "score": 36,
-      "reason": "Hit by heightened sector-wide risk aversion following disclosures of cybersecurity incidents across public and private lenders, prompting RBI scrutiny.",
+      "score": 39,
+      "reason": "Led sectoral declines alongside broader financial heavyweights due to credit-deposit ratio pressures, liquidity tightness, and FII outflow pressure.",
       "catalysts": [
-        "Potential regulatory clarification on operational safety protocols",
-        "Value buying near swing support shelves"
+        "Cheaper valuation ratios compared to private peer benchmarks",
+        "Clean asset quality balance sheets"
       ],
       "risks": [
-        "Regulatory compliance tightening and technical audit delays",
-        "Sustained institutional FII outflows"
+        "Compressed net interest margins due to sticky deposit costs",
+        "Persistent institutional offloading in banking bellwethers"
       ],
       "relatedStocks": [
-        "PNB",
-        "CANBK",
-        "HDFCBANK",
-        "BANDHANBNK"
+        "SBIN",
+        "BANKBARODA",
+        "PNB"
       ]
     }
   ],
@@ -120,144 +138,144 @@
     {
       "category": "stock",
       "symbol": "BEL",
-      "headline": "Bharat Electronics slides over 3% as defence basket extends four-day retracement",
-      "summary": "Shares of Bharat Electronics Limited (BEL) fell over 3% to around ₹400 on December 29, 2026, leading sectoral declines as the defence basket underwent profit-booking for the fourth consecutive session despite BEL reaching a 6-year winning streak in 2026.",
-      "sentiment": "Negative",
+      "headline": "BEL Declines 3.3% on Sectoral De-risking Despite ₹1,035 Crore Order Disclosures",
+      "summary": "Bharat Electronics Limited dropped 3.3% to ₹400 on December 29, leading benchmark Nifty laggards despite disclosing fresh contracts totaling ₹1,035 crore on December 24 and a ₹440 crore Indian Navy Shakti Electronic Warfare agreement on December 22. The price reaction underscores broad-based profit taking across the high-multiple defence PSU space.",
+      "sentiment": "Mixed",
       "importance": "High",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "Today",
-      "impact": "Violates short-term 10-EMA support; swing traders should wait for price stabilization and volume contraction before entering base pullbacks.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news",
-      "publishedAt": "2026-12-29T10:30:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "TRENT",
-      "headline": "Trent bucks broader market selloff to lead Nifty 50 gainers",
-      "summary": "Trent Ltd emerged as the top gainer in the Nifty 50 benchmark on December 29, 2026, gaining over 1.3% to trade above ₹3,250 on robust trading volumes while the wider market remained firmly in the red.",
-      "sentiment": "Positive",
-      "importance": "High",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "This week",
-      "impact": "Shows decisive relative strength (RS) line surge during an index drawdown, setting up a high-probability continuation pivot above ₹3,270.",
-      "sourceName": "HDFC Sky",
-      "sourceUrl": "https://hdfcsky.com/news/markets",
-      "publishedAt": "2026-12-29T10:00:00Z"
-    },
-    {
-      "category": "sector",
-      "symbol": "NIFTYPSUBANK",
-      "headline": "Nifty PSU Bank index drops 2% as RBI and government heighten cybersecurity vigil",
-      "summary": "State-owned lenders including PNB, Canara Bank, and Bank of Maharashtra dropped 2% to 3% on December 29, 2026, following reports that the Prime Minister's Office and RBI are assessing continuous monitoring frameworks after multiple banking tech disruptions.",
-      "sentiment": "Negative",
-      "importance": "High",
-      "catalystType": "Regulatory",
-      "timeHorizon": "This week",
-      "impact": "Negative catalyst breakdown invalidates near-term cup-and-handle setups across state banks until risk-audit overhang clears.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news",
-      "publishedAt": "2026-12-29T09:02:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "HAL",
-      "headline": "Hindustan Aeronautics under pressure as defence index corrects 2.1% intraday",
-      "summary": "HAL traded lower alongside BDL and BEL as the Nifty India Defence index dropped 2.1% to 9,555 points on December 29, 2026, driven by positioning adjustments around delays in advanced combat aircraft execution programs.",
-      "sentiment": "Negative",
-      "importance": "High",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "This week",
-      "impact": "Price testing the lower band of its recent consolidation rectangle; watch for high-volume absorption candle to signal swing reversal.",
-      "sourceName": "Upstox",
-      "sourceUrl": "https://upstox.com/news/market-news",
-      "publishedAt": "2026-12-29T08:35:00Z"
-    },
-    {
-      "category": "market",
-      "symbol": "NIFTY50",
-      "headline": "Sensex and Nifty falter on expiry day as financial and energy heavyweights drag",
-      "summary": "The NSE Nifty 50 slipped below key short-term moving averages to under 25,300 on December 29, 2026, pulled down by Reliance Industries and banking names during the monthly derivatives unwinding session.",
-      "sentiment": "Negative",
-      "importance": "Medium",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "Today",
-      "impact": "Broad market risk-off environment suggests tightening stop losses and sizing down fresh long swing breakout attempts.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets",
-      "publishedAt": "2026-12-29T10:20:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "INTERARCH",
-      "headline": "Interarch Building Solutions bags ₹116 crore Karnataka manufacturing contract",
-      "summary": "Interarch Building Solutions disclosed on December 29, 2026, that it won a ₹116 crore domestic contract for the engineering, supply, and erection of pre-engineered steel buildings at Tumkur, Karnataka, with completion slated in 10-12 months.",
-      "sentiment": "Positive",
-      "importance": "Medium",
       "catalystType": "Order win",
       "timeHorizon": "This week",
-      "impact": "Fresh order replenishment reinforces revenue visibility, offering swing long potential on any intraday base breakout above supply pivots.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news",
+      "impact": "Price failing to reward fresh order flow indicates tactical swing distribution; wait for a clear base test near prior breakout support before re-engaging.",
+      "sourceName": "Upstox",
+      "sourceUrl": "https://upstox.com/news/market-news/stocks/hal-bel-bdl-shares-decline-up-to-6-defence-stocks-fall-for-4th-day",
       "publishedAt": "2026-12-29T10:15:00Z"
     },
     {
       "category": "stock",
-      "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard trades heavy amid broad shipbuilder consolidation",
-      "summary": "Cochin Shipyard tracked peer weakness across naval and defence counters on December 29, 2026, continuing its cool-off following earlier multi-week advances and option open-interest repositioning ahead of the month-end expiry.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "Watch",
-      "impact": "Consolidation in a wide base; maintain watchlist status until price clears overhead resistance with expanding volume.",
+      "symbol": "TRENT",
+      "headline": "Trent Rallies 2% to Lead Nifty 50 Gainers as Post-Rebalancing Overhang Clears",
+      "summary": "Trent emerged as the top gainer on the Nifty 50 on December 29, advancing past ₹3,230. The retail heavyweight is rebounding off its 40-day moving average after absorbing estimated passive index outflows of approximately ₹1,000 crore caused by its December 21 BSE Sensex exclusion. The company has also closed its trading window from December 25 ahead of Q3 FY27 results.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Index change",
+      "timeHorizon": "This week",
+      "impact": "Clean moving-average bounce confirming institutional absorption of index exit supply; sets up a constructive low-risk pullback swing entry.",
       "sourceName": "Livemint",
-      "sourceUrl": "https://www.livemint.com/market",
-      "publishedAt": "2026-12-29T09:45:00Z"
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/trent-share-price-today-29-dec-2026",
+      "publishedAt": "2026-12-29T07:49:00Z"
     },
     {
       "category": "stock",
-      "symbol": "INDIGO",
-      "headline": "Emkay upgrades InterGlobe Aviation to Buy with 30% target hike",
-      "summary": "Emkay Global upgraded InterGlobe Aviation (IndiGo) to Buy on December 29, 2026, raising its target price by 30% citing sustained capacity leadership, international network expansion, and robust operational yields.",
-      "sentiment": "Positive",
-      "importance": "Medium",
-      "catalystType": "Rating change",
+      "symbol": "CYIENTDLM",
+      "headline": "Cyient DLM Plunges 35% in Two Sessions Following Aggressive FY27 Guidance Cut",
+      "summary": "Cyient DLM shares tumbled 18% on December 29 to ₹610.20 after hitting a 20% lower circuit on December 28, following a corporate exchange update that downgraded FY27 revenue growth guidance to 20-25% (down from 25-30%) and reduced EBITDA margin targets to 7.5-8.0% (down from 9-10%) due to persistent raw material shortages and supply disruptions.",
+      "sentiment": "Negative",
+      "importance": "High",
+      "catalystType": "Guidance",
       "timeHorizon": "This week",
-      "impact": "Analyst upgrade can trigger institutional accumulation off the 50-DMA, favoring a retest of 52-week highs near ₹5,350.",
+      "impact": "Severe multi-gap breakdown violating all swing structural supports; invalidates base structures until margin bottoming is confirmed in Q4.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/cyient-dlm-shares-tank-18-extend-losing-streak-to-3rd-day-what-triggered-the-sharp-selloff/articleshow",
+      "publishedAt": "2026-12-29T06:36:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "PREMEXPLN",
+      "headline": "Premier Explosives Bags ₹374.84 Crore MoD Countermeasures Contract",
+      "summary": "Premier Explosives received domestic purchase orders aggregating ₹374.84 crore (inclusive of GST) from the Ministry of Defence on December 28, 2026, for the procurement of countermeasures (chaffs and flares) to be executed within 12 months. The contract represents approximately 89.6% of its trailing twelve-month revenue, triggering a 13% intraday volume surge.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "Today",
+      "impact": "High-volume breakout attempt out of a multi-month accumulation zone backed by an order win equal to nearly 90% of annual revenue.",
       "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news",
-      "publishedAt": "2026-12-29T08:52:00Z"
+      "sourceUrl": "https://www.business-standard.com/markets/news/premier-explosives-rallies-13-on-securing-defence-orders-worth-375-crore",
+      "publishedAt": "2026-12-29T05:25:00Z"
+    },
+    {
+      "category": "market",
+      "symbol": "NIFTY50",
+      "headline": "Nifty 50 Closes Below 25,300 as PSU Banks and Metals Face Selling Pressure",
+      "summary": "The Nifty 50 ended down 0.46% at 25,274.85 on Tuesday, December 29, closing below the 25,300 threshold. Weakness was concentrated in PSU banks, metals, and realty counters, driven by elevated crude prices near $91 per barrel and FII net sales. Technical analysts pinpoint 25,000 as the next major psychological support anchor.",
+      "sentiment": "Negative",
+      "importance": "Medium",
+      "catalystType": "Macro/flows",
+      "timeHorizon": "This week",
+      "impact": "Benchmark index remains in a corrective retracement phase; swing traders should tighten stop-losses and avoid buying premature unconfirmed breakouts.",
+      "sourceName": "The Economic Times",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stock-market-highlights-sensex-settles-337-pts-lower-post-cas-nifty-below-25250/articleshow",
+      "publishedAt": "2026-12-29T09:36:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "APOLLOPP",
+      "headline": "Apollo Pipes Sees Substantial Multi-Entity Bulk Transactions on NSE",
+      "summary": "Exchange bulk deal disclosures for December 28, 2026, revealed heavy two-way institutional and proprietary turnover in Apollo Pipes. Algocore Trading LLP, Microcurves Trading, Junomoneta Finsol, and NK Securities traded blocks of over 4.5 lakh to 10.1 lakh shares each at an average price band of ₹430.64 to ₹433.24.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Block deal",
+      "timeHorizon": "This week",
+      "impact": "Significant liquidity transfer and algorithmic block volume establishes ₹425-₹433 as a defined near-term volume-weighted support shelf.",
+      "sourceName": "India Infoline",
+      "sourceUrl": "https://www.indiainfoline.com/markets/bulk-and-block-deals",
+      "publishedAt": "2026-12-28T13:45:00Z"
     },
     {
       "category": "stock",
       "symbol": "CGPOWER",
-      "headline": "CG Power consolidates tightly near ₹780 base support",
-      "summary": "CG Power and Industrial Solutions held steady around ₹780 in sideways trade on December 29, 2026, defending its primary support band between ₹772 and ₹776 while option open interest showed dense put underwriting at the ₹780 strike.",
+      "headline": "CG Power Closes Trading Window From December 31 Ahead of Q3 FY27 Results",
+      "summary": "CG Power and Industrial Solutions notified stock exchanges on December 28 that its insider trading window will close on December 31, 2026, until 48 hours post the release of unaudited Q3 FY27 results. The stock closed firm around ₹780, supported by recent global semiconductor expansion through its new Singapore subsidiary CG Semi Pte. Ltd.",
       "sentiment": "Neutral",
       "importance": "Medium",
-      "catalystType": "Other",
-      "timeHorizon": "This week",
-      "impact": "Tight multi-session price contraction (VCP pattern) forming on declining volume; a breakout above ₹785 offers a clean risk-defined swing entry.",
-      "sourceName": "Alphave",
-      "sourceUrl": "https://alphave.in",
-      "publishedAt": "2026-12-28T10:00:00Z"
+      "catalystType": "Corporate action",
+      "timeHorizon": "Watch",
+      "impact": "Price consolidating inside a tight multi-week channel; trading window closure signals upcoming earnings catalyst with ₹800 as the pivot trigger.",
+      "sourceName": "BSE India",
+      "sourceUrl": "https://www.bseindia.com/corporates/ann.aspx?scrip=500093",
+      "publishedAt": "2026-12-28T11:02:00Z"
     },
     {
       "category": "stock",
-      "symbol": "IOC",
-      "headline": "NSE implements IOC F&O strike and futures price adjustment for ₹3 dividend",
-      "summary": "National Stock Exchange notified an adjustment in Indian Oil Corporation (IOC) derivatives contracts, resetting strike prices and futures settlement by ₹3 per share effective December 30, following the December 29 cum-dividend close.",
+      "symbol": "COCHINSHIP",
+      "headline": "Cochin Shipyard Consolidates Around ₹1,700 Backed by ₹21,900 Crore Order Pipeline",
+      "summary": "Cochin Shipyard is consolidating recent gains above the ₹1,700 technical support shelf, supported by order book visibility exceeding ₹21,900 crore. Operations are progressing across commercial vessel export contracts and its green marine electrification joint venture, Green Maritime Propulsion, with HBL Engineering.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Constructive sideways base formation above the 50-EMA; look for contraction in daily trading volumes prior to a secondary breakout trigger.",
+      "sourceName": "Maritime Gateway",
+      "sourceUrl": "https://www.maritimegateway.com/cochin-shipyard-completes-23-conoship-acquisition-and-advances-marine-electrification-with-hbl",
+      "publishedAt": "2026-12-20T10:30:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "HAL",
+      "headline": "HAL Extends Pullback for Fourth Session as Defence Space Undergoes Mean Reversion",
+      "summary": "Hindustan Aeronautics Limited extended losses alongside sector peers on December 29, retreating toward key support zones. While HAL maintains a record order backlog exceeding ₹1.10 lakh crore and recently secured a ₹650 crore Dornier EO/IR upgrade deal, near-term price action remains constrained by valuation adjustments and quarterly execution scrutiny.",
+      "sentiment": "Neutral",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Extended correction toward 50-day moving average presents a potential secondary buy-the-dip base setup once sector-wide selling volume recedes.",
+      "sourceName": "Finblage",
+      "sourceUrl": "https://finblage.com/news/hal-650-crore-defence-order-adds-pipeline-execution-key",
+      "publishedAt": "2026-12-20T08:00:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "OLECTRA",
+      "headline": "Olectra Greentech Logs Institutional Bulk Deal Activity on NSE at ₹1,025",
+      "summary": "According to official NSE exchange data on December 28, 2026, a bulk deal transaction involving 5,77,024 shares of Olectra Greentech was executed at an average weighted price of ₹1,025.19 per share, indicating institutional portfolio positioning as the counter holds above psychological four-digit mark.",
       "sentiment": "Neutral",
       "importance": "Low",
-      "catalystType": "Corporate action",
+      "catalystType": "Block deal",
       "timeHorizon": "Watch",
-      "impact": "Mechanical derivative reset requires traders to calibrate option strikes and carry positions without changing underlying trend structure.",
-      "sourceName": "Zerodha",
-      "sourceUrl": "https://zerodha.com/marketintel/bulletin",
-      "publishedAt": "2026-12-24T12:00:00Z"
+      "impact": "Bulk block execution near ₹1,025 provides confirmation of immediate institutional interest around psychological support.",
+      "sourceName": "Trendlyne",
+      "sourceUrl": "https://trendlyne.com/equity/bulk-block-deals",
+      "publishedAt": "2026-12-28T14:10:00Z"
     }
   ],
-  "disclaimer": "This research intelligence report is prepared solely for educational and swing-trading analytical purposes and does not constitute financial, investment, or trading advice. Alpha Swing AI is not a SEBI-registered advisory entity. Market participants should conduct independent due diligence and consult certified financial planners before executing trades.",
+  "disclaimer": "Alpha Swing AI is a financial data and analytical research service designed solely for educational and informational purposes. Nothing herein constitutes investment advice, financial guidance, or a recommendation to buy, sell, or hold any security. Indian equity and derivatives markets involve substantial risk of capital loss. Market participants must perform independent due diligence and consult SEBI-registered investment advisers before executing trades.",
   "sources": []
 }
