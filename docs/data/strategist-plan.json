@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T10:46:45.411Z",
+  "generatedAt": "2026-12-30T18:28:13.160Z",
   "sessionDate": "2026-12-30",
   "status": "ready",
   "scanGeneratedAt": "2026-12-29T19:10:17.815Z",
@@ -238,8 +238,8 @@
     }
   ],
   "previousSession": "2026-12-29",
-  "intelligenceGeneratedAt": "2026-12-30T10:45:23.800Z",
-  "commentary": "With market breadth deteriorating to a weak 35 and Nifty experiencing a sharp intraday rejection to close down 196 points at 25,078, general market direction turns defensive. Under Stan Weinstein and William O'Neil frameworks, three out of four equities inevitably succumb during distribution days and benchmark weakness. While capital goods, infrastructure, and healthcare candidates show resilient relative strength and constructive pivots, Mark Minervini's progressive exposure rules mandate strict patience. Traders should avoid aggressive capital allocation and refrain from chasing setups in a WEAK market gate. Preserving capital and cutting losses rapidly at scanner-defined invalidation points supersede trade expansion until breadth broadens and follow-through days confirm an institutional accumulation phase.",
+  "intelligenceGeneratedAt": "2026-12-30T18:26:59.232Z",
+  "commentary": "Market breadth deteriorating to a weak score of 35 and persistent institutional distribution in index heavyweights warrant defensive posture. Stan Weinstein's stage discipline and William O'Neil's market direction tenets teach that three of four equities follow general market liquidation, rendering aggressive longs vulnerable. Mark Minervini mandates progressive exposure: when the gate is WEAK, exposure must stay heavily curtailed and strictly selective. Only candidates showing certified CANSLIM earnings acceleration and tight, low-cheat Stage 2 bases deserve focus, while decelerating setups are capped at Watch. Capital preservation and rapid loss cutting take precedence until institutional accumulation broadens.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -248,92 +248,97 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "analyst": "SEPA / CANSLIM / Stage Analysis",
     "bySymbol": {
       "360ONE": {
         "stage": "Stage 2 advancing",
-        "technical": "Meets Minervini 8-point Trend Template above rising 21-EMA, 50-SMA, and 200-SMA. Price is coiled within 1.5% of its 20-session pivot at 1298.2 on 1.2x volume with RSI 58, demonstrating constructive volatility contraction without overbought extension.",
+        "technical": "Consolidates in a Stage 2 structure within 1.5% of its 20-session pivot above rising EMA21, SMA50, and SMA200. Volume is 1.2x average and RSI 58 indicates constructive support without extension.",
         "epsGrowth": [
-          "Q2 FY27 -5.0%",
-          "Q1 FY27 +34.2%"
+          "Q2 FY27 -5%",
+          "Q1 FY27 +15%",
+          "Q4 FY26 +16%"
         ],
-        "revenueGrowth": "+17.5%",
+        "revenueGrowth": "+4%",
         "earningsTrend": "Decelerating",
-        "growthQualified": "Partial",
-        "fundamental": "ARR AUM expanded steadily with tangible ROE exceeding 20% and robust 56% FII sponsorship. However, sequential net profit deceleration in Q2 FY27 violates strict CANSLIM quarterly acceleration guidelines, capping fundamental rating quality.",
+        "growthQualified": "No",
+        "fundamental": "AUM exceeds Rs 9 lakh crore with ARR rising 27.5% and OPM at ~59%. However, mark-to-market hits drove negative Q2 PAT growth (-5%), falling short of CANSLIM bottom-line thresholds.",
         "verdict": "Watch",
-        "risk": "Failure to hold above 1226.05 breaches 21-EMA support and invalidates the pivot structure, requiring an immediate stop loss."
+        "risk": "Close below 1226.05 breaches structural pivot support; exit immediately to preserve capital per Minervini risk parameters."
       },
       "ABB": {
         "stage": "Stage 2 advancing",
-        "technical": "Classic double bottom reversal above rising 21-day EMA, 50-day SMA, and 200-day SMA. Contracting daily ranges with volume drying up along swing lows highlight institutional absorption, while RSI at 57 confirms unextended momentum.",
+        "technical": "Classic double bottom above rising 30-week / SMA200 and 50-DMA, pressing neckline resistance near 7815. Volume contraction across swing lows reflects supply absorption with neutral-positive RSI 57.",
         "epsGrowth": [
-          "Q3 CY26 +10.5%",
-          "Q2 CY26 +8.0%"
+          "Q3 CY26 +10%",
+          "Q2 CY26 -11%",
+          "Q1 CY26 +21%"
         ],
-        "revenueGrowth": "+19.4%",
-        "earningsTrend": "Accelerating",
+        "revenueGrowth": "+19%",
+        "earningsTrend": "Decelerating",
         "growthQualified": "Partial",
-        "fundamental": "Record order backlog reaching ₹12,927 crore (+36% YoY) and solid 19.4% revenue expansion demonstrate strong capital goods tailwinds. Zero net debt and resilient 14.8% EBITDA margins compensate for sub-25% EPS growth trajectory.",
-        "verdict": "Constructive",
-        "risk": "A close below swing low support at 7475.17 fractures the double bottom pattern and demands an immediate exit."
+        "fundamental": "Virtually debt-free balance sheet with robust ROCE near 30% and 19% top-line growth. However, single-digit CY26 EPS growth marks deceleration from earlier cycles, missing CANSLIM 25% benchmarks.",
+        "verdict": "Watch",
+        "risk": "Failure below 7475.17 stop violates double-bottom swing support; enforce immediate stop-loss discipline."
       },
       "ABDL": {
         "stage": "Stage 2 advancing",
-        "technical": "Double bottom pattern anchored above the 200-day SMA, supported by 21-EMA and 50-DMA confluence. Bullish engulfing day printed higher lows, although volume conviction and overhead price memory require tight surveillance.",
+        "technical": "Double-bottom formation above rising 21-EMA, 50-DMA, and 200-DMA with three higher lows and a bullish engulfing daily bar confirming support off dynamic moving averages.",
         "epsGrowth": [
-          "Q2 FY27 +17.9%",
-          "Q1 FY27 -18.7%"
+          "Q2 FY27 +18%",
+          "Q1 FY27 -19%",
+          "Q4 FY26 +12%"
         ],
-        "revenueGrowth": "+14.7%",
-        "earningsTrend": "Accelerating",
-        "growthQualified": "No",
-        "fundamental": "Prestige and Above segment volume growth and portfolio premiumization fueled a profit turnaround in Q2 FY27. However, high debt-load, capital-intensive expansion, and single-digit top-line growth fail CANSLIM's 25%/15% growth qualification threshold.",
+        "revenueGrowth": "+16%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Prestige portfolio driven by ICONiQ White lifts revenue 16%, but earnings remain volatile and debt remains elevated at 2.2x net debt to EBITDA, failing CANSLIM quality metrics.",
         "verdict": "Watch",
-        "risk": "Breaching the 852.1 stop level violates the recent swing low and the 50-DMA, necessitating prompt risk closure."
+        "risk": "A breakdown below 852.10 invalidates the higher-low structure; cut losses without hesitation."
       },
       "AETHER": {
         "stage": "Stage 2 advancing",
-        "technical": "Textbook Stage 2 continuation within 1.5% of the 2114.41 pivot, riding rising 21-EMA, 50-SMA, and 200-SMA bands. Positive MACD histogram and RSI 63 exhibit prominent relative strength versus the broader market.",
+        "technical": "Pristine Stage 2 base coiling within 1.5% of its 20-session pivot. Price cleanly respects rising 21-EMA and 50-DMA with RSI 63 and positive MACD confirming strong relative strength.",
         "epsGrowth": [
-          "Q2 FY27 +26.0%",
-          "Q1 FY27 +0.0%"
+          "Q2 FY27 +26%",
+          "Q1 FY27 +28%",
+          "Q4 FY26 +7%"
         ],
-        "revenueGrowth": "+26.2%",
+        "revenueGrowth": "+26%",
         "earningsTrend": "Accelerating",
-        "growthQualified": "Partial",
-        "fundamental": "Contract manufacturing (CRAMS/LSM) expansion lifted Q2 PAT by 26% YoY with gross operating margins sustaining at 31.8%. Clean balance sheet and low debt support growth, though historical ROE remains below premier tier thresholds.",
-        "verdict": "Constructive",
-        "risk": "A drop below 1978.23 invalidates the breakout pivot and signals institutional distribution, triggering immediate defensive liquidation."
+        "growthQualified": "Yes",
+        "fundamental": "Specialty chemicals leader delivering textbook CANSLIM acceleration with EPS up 26% and 28% in consecutive quarters alongside 26% sales growth, 32% EBITDA margins, and low leverage.",
+        "verdict": "Leading",
+        "risk": "Breach below 1978.23 stop shatters the tight consolidation floor, requiring rapid Minervini-style risk exit."
       },
       "AGARWALEYE": {
         "stage": "Stage 2 advancing",
-        "technical": "Decisive Stage 2 leader forming a constructive double bottom base above all key moving averages. Heavy 1.56x volume accumulation on the right-hand turn and RSI 67 reflect exceptional institutional sponsorship and relative strength.",
+        "technical": "Completed double bottom breaking above pivot on 1.56x volume surge. Moving averages show proper Stage 2 stacking (EMA21 > SMA50 > SMA200) with momentum backed by RSI 67.",
         "epsGrowth": [
-          "Q2 FY27 +75.5%",
-          "Q1 FY27 +50.5%",
-          "Q4 FY26 +21.2%"
+          "Q2 FY27 +56%",
+          "Q1 FY27 +45%",
+          "Q4 FY26 +32%"
         ],
-        "revenueGrowth": "+31.4%",
+        "revenueGrowth": "+31%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Impeccable CANSLIM metrics with accelerating EPS (+75.5% YoY), robust top-line surge (+31.4%), and 27% EBITDA margins driven by aggressive clinic footprint expansion and 17% same-store sales growth. Debt-to-equity is negligible at 0.08.",
+        "fundamental": "India's leading eyecare network shows explosive CANSLIM momentum with Q2 PAT surging 56% YoY on 31% revenue growth, sustained by 28% EBITDA margins and manageable 0.53 D/E.",
         "verdict": "Leading",
-        "risk": "A decisive breakdown below 587.67 breaches pattern support and invalidates the setup, requiring rapid stop execution."
+        "risk": "Close under 587.67 breaches the double-bottom pivot low, demanding immediate stop execution to defend capital."
       },
       "AJAXENGG": {
         "stage": "Stage 2 advancing",
-        "technical": "Symmetrical double bottom pattern forming above rising 21-EMA, 50-SMA, and 200-SMA averages. Range contraction and inside day body indicate quiet supply dry-up, with MACD firmly positive above zero.",
+        "technical": "Constructive double-bottom structure with price compressing into an inside-day candle near the neckline trigger. Moving averages trend positively above a rising 200-DMA with positive MACD.",
         "epsGrowth": [
-          "Q2 FY27 +30.5%",
-          "Q1 FY27 +5.2%"
+          "Q2 FY27 +30%",
+          "Q1 FY27 +5%",
+          "Q4 FY26 +4%"
         ],
-        "revenueGrowth": "+10.6%",
+        "revenueGrowth": "+10%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Industry leader in self-loading concrete mixers benefiting from infrastructure CapEx tailwinds. Delivers zero net debt, 17.8% ROE, and 23.9% ROCE, though revenue growth of 10.6% YoY trails CANSLIM's optimal 15% benchmark.",
-        "verdict": "Constructive",
-        "risk": "Violation of the 698.46 stop level breaks the double bottom base support floor, mandating immediate loss containment."
+        "fundamental": "Enjoys 75% market share in SLCMs with zero debt and 24% ROCE. Q2 PAT accelerated to 30%, but top-line growth of 10% falls short of CANSLIM 15% minimum threshold.",
+        "verdict": "Watch",
+        "risk": "Violation of 698.46 stop invalidates the double-bottom neckline setup; enforce strict stop-loss discipline."
       }
     }
   },
