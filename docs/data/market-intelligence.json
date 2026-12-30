@@ -1,281 +1,415 @@
 {
   "status": "live",
   "method": "gemini-grounded",
-  "generatedAt": "2026-12-29T18:50:06.197Z",
+  "generatedAt": "2026-12-30T10:45:23.800Z",
   "model": "gemini-3.8-flash",
   "marketDirection": {
     "direction": "Sideways",
-    "changePct": 0.44,
-    "close": 25391,
-    "asOf": "2026-12-28",
+    "changePct": -0.46,
+    "close": 25275,
+    "asOf": "2026-12-29",
     "headline": "Indian market is range-bound today.",
     "reasons": [
       {
         "tag": "Index",
-        "text": "Nifty 50 closed +0.44% at 25,391, below its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
+        "text": "Nifty 50 closed -0.46% at 25,275, below its 20-DMA, above the 50-DMA (rising), above the 200-DMA."
       },
       {
         "tag": "Trend",
-        "text": "The index is down 1.3% over the last five sessions — no clear directional edge (range-bound)."
+        "text": "The index is down 1.1% over the last five sessions — no clear directional edge (range-bound)."
       },
       {
         "tag": "Breadth",
-        "text": "Market breadth is cautious — 37.6% of scanned NSE stocks advancing, 34.1% above their 50-DMA."
+        "text": "Market breadth is defensive — 37% of scanned NSE stocks advancing, 32.1% above their 50-DMA."
       },
       {
-        "tag": "Order win",
-        "text": "Price failing to reward fresh order flow indicates tactical swing distribution; wait for a clear base test near prior breakout support before re-engaging."
+        "tag": "Macro/flows",
+        "text": "Signals distribution at upper range resistance, shifting the broader swing-trade stance toward defensive cash conservation and strict stop losses."
       },
       {
-        "tag": "Index change",
-        "text": "Clean moving-average bounce confirming institutional absorption of index exit supply; sets up a constructive low-risk pullback swing entry."
+        "tag": "Corporate action",
+        "text": "Demonstrates decisive counter-trend relative strength, confirming strong institutional accumulation on pullbacks near ₹3,200."
       }
     ],
     "disclaimer": "A rules-based read of index price, market breadth and headline flow — not a forecast or trading advice."
   },
-  "marketMood": "Cautious Consolidation",
-  "marketSummary": "Indian benchmark indices closed lower on Tuesday, December 29, 2026, as the Nifty 50 slipped 115.80 points (-0.46%) to settle at 25,274.85 and the BSE Sensex fell 337.10 points (-0.41%) to 82,181.98. Profit-taking weighed heavily on Defence, PSU Banks, and Metals counters amid firm crude oil prices near $91 per barrel and geopolitical headwinds. Conversely, selective strength emerged in Pharmaceuticals and Consumer Discretionary, with Tata Group retail flagship Trent and Sun Pharma demonstrating strong relative resilience against the broader market pullback.",
-  "dailyFocus": "Monitor high-momentum base defense setups following the Nifty pullback toward the 25,000-25,200 support pocket. Priority is placed on stocks absorbing institutional supply like Trent bouncing off key moving averages, fresh high-impact defense contract winners like Premier Explosives, and evaluating severe multi-day gap-downs in EMS counters like Cyient DLM after its aggressive guidance downgrade.",
+  "marketMood": "Cautious & Range-Bound",
+  "marketSummary": "The Indian equity market witnessed a severe intraday reversal on December 30, with Nifty 50 surrendering early morning highs of 25,496 to slide 196.20 points (-0.78%) and close at 25,078.65, while the Sensex declined 635.56 points (-0.77%) to 81,546.42. Thin year-end liquidity, sharp pullbacks in banking, financial services, and metals, along with global macroeconomic caution, triggered heavy overhead supply across large-caps. Despite broad benchmark weakness, strong relative strength and selective swing breakouts were visible in Defence, Capital Goods, and select Infrastructure names on the back of major multi-year domestic and export order awards.",
+  "dailyFocus": "Prioritise defensive capital-allocation setups and swing pullbacks towards defined pivot supports. Capitalise on specific order-win catalysts in defence electronics, aerospace, and metro infrastructure while avoiding high-beta financials and breakdown setups vulnerable to year-end institutional de-risking.",
   "sectors": [
     {
-      "name": "Pharmaceuticals & Healthcare",
-      "momentum": "Leading",
-      "score": 82,
-      "reason": "Demonstrated sustained defensive relative strength and decoupled positively as benchmarks fell, supported by institutional rotation into export-oriented and steady-margin healthcare names.",
-      "catalysts": [
-        "Defensive sector rotation during broad market profit booking",
-        "Stable US generic pricing trends and firm domestic formulations demand"
-      ],
-      "risks": [
-        "US FDA regulatory inspection observations at domestic production facilities",
-        "Currency volatility impacting imported active pharmaceutical ingredient costs"
-      ],
-      "relatedStocks": [
-        "SUNPHARMA",
-        "CIPLA",
-        "DIVISLAB"
-      ]
-    },
-    {
-      "name": "Consumer Discretionary & Retail",
-      "momentum": "Improving",
-      "score": 71,
-      "reason": "Retail leaders are displaying notable swing absorption, recovering swiftly as passive reconstitution rebalancing flows clear out and festive/wedding demand trends stabilize.",
-      "catalysts": [
-        "Absorption of passive ETF rebalancing supply across index constituents",
-        "Footfall expansion and value fashion store additions driving revenue resilience"
-      ],
-      "risks": [
-        "Elevated price-to-earnings multiples limiting upside velocity in sideways markets",
-        "Competitive discounting in tier-2 and tier-3 apparel markets"
-      ],
-      "relatedStocks": [
-        "TRENT",
-        "TITAN",
-        "DMART"
-      ]
-    },
-    {
-      "name": "Capital Goods & Power Equipment",
-      "momentum": "Mixed",
-      "score": 63,
-      "reason": "Multi-year structural capex visibility in grid equipment and data centers offsets near-term supply chain and margin headwinds in electronics sub-segments.",
-      "catalysts": [
-        "Grid modernization tenders and high-capacity transformer demand",
-        "Semiconductor ATMP plant construction progress"
-      ],
-      "risks": [
-        "Supply chain bottlenecks for specialized critical components",
-        "Trading window closures ahead of Q3 FY27 earnings declarations"
-      ],
-      "relatedStocks": [
-        "CGPOWER",
-        "SIEMENS",
-        "ABB"
-      ]
-    },
-    {
       "name": "Defence & Aerospace",
-      "momentum": "Weakening",
-      "score": 48,
-      "reason": "Experiencing its fourth consecutive session of systematic profit taking as heavy valuations trigger institutional profit locking despite steady order award flows.",
+      "momentum": "Leading",
+      "score": 88,
+      "reason": "Structural multi-year order flows and significant export mandates continue to offer earnings visibility and insulate the sector from broad market selling pressure.",
       "catalysts": [
-        "Ministry of Defence procurement tenders and countermeasure contract inflows",
-        "Long-term multi-year order backlogs across prime contractors"
+        "Government clearance for Tejas Mk1A induction",
+        "Substantial defence export awards and ongoing domestic modernisation tenders"
       ],
       "risks": [
-        "Extended valuation multiples forcing mean-reversion toward 50-DMA levels",
-        "Execution delays and quarterly margin compression"
+        "Supply-chain bottlenecks for sub-components and elevated valuation multiples"
       ],
       "relatedStocks": [
         "HAL",
         "BEL",
-        "COCHINSHIP",
-        "PREMEXPLN"
+        "SOLARINDS",
+        "COCHINSHIP"
       ]
     },
     {
-      "name": "PSU Banking",
-      "momentum": "Weakening",
-      "score": 39,
-      "reason": "Led sectoral declines alongside broader financial heavyweights due to credit-deposit ratio pressures, liquidity tightness, and FII outflow pressure.",
+      "name": "Capital Goods & Power Infrastructure",
+      "momentum": "Improving",
+      "score": 76,
+      "reason": "Strong order intake in power transmission equipment, global data centre expansion packages, and turnkey industrial generation packages.",
       "catalysts": [
-        "Cheaper valuation ratios compared to private peer benchmarks",
-        "Clean asset quality balance sheets"
+        "Global data centre transformer export opportunities",
+        "National grid expansion and BESS package execution"
       ],
       "risks": [
-        "Compressed net interest margins due to sticky deposit costs",
-        "Persistent institutional offloading in banking bellwethers"
+        "Raw material inflation and execution delays in large-scale EPC turnkey contracts"
       ],
       "relatedStocks": [
-        "SBIN",
-        "BANKBARODA",
-        "PNB"
+        "CGPOWER",
+        "BHEL",
+        "LT"
+      ]
+    },
+    {
+      "name": "Infrastructure & Construction",
+      "momentum": "Mixed",
+      "score": 62,
+      "reason": "State urban transport and transit contracts provide relief bounces, but broader balance sheet leverage and revenue contraction keep swings choppy.",
+      "catalysts": [
+        "Urban MRTS metro and expressway Letter of Acceptance issuances"
+      ],
+      "risks": [
+        "Stiff working capital requirements and high execution timelines over 36 months"
+      ],
+      "relatedStocks": [
+        "ASHOKA",
+        "LT"
+      ]
+    },
+    {
+      "name": "Retail & Consumer Discretionary",
+      "momentum": "Mixed",
+      "score": 58,
+      "reason": "Selective resilience displayed by market leaders despite broader retail margin scrutiny and index reconstitution overhangs.",
+      "catalysts": [
+        "Tier-2 value fashion footprint additions and store format modernisation"
+      ],
+      "risks": [
+        "Moderation in like-for-like store productivity and post-festive consumption slowdown"
+      ],
+      "relatedStocks": [
+        "TRENT"
+      ]
+    },
+    {
+      "name": "Banking & Financial Services",
+      "momentum": "Weakening",
+      "score": 35,
+      "reason": "Persistent deposit-growth friction, cybersecurity disruptions, and prominent selling pressure in heavyweights dragging benchmark indices.",
+      "catalysts": [
+        "Potential liquidity interventions or regulatory clarifications"
+      ],
+      "risks": [
+        "Foreign institutional outflows and net interest margin compression"
+      ],
+      "relatedStocks": [
+        "HDFCBANK",
+        "JIOFIN",
+        "SHRIRAMFIN"
       ]
     }
   ],
   "news": [
     {
-      "category": "stock",
-      "symbol": "BEL",
-      "headline": "BEL Declines 3.3% on Sectoral De-risking Despite ₹1,035 Crore Order Disclosures",
-      "summary": "Bharat Electronics Limited dropped 3.3% to ₹400 on December 29, leading benchmark Nifty laggards despite disclosing fresh contracts totaling ₹1,035 crore on December 24 and a ₹440 crore Indian Navy Shakti Electronic Warfare agreement on December 22. The price reaction underscores broad-based profit taking across the high-multiple defence PSU space.",
-      "sentiment": "Mixed",
+      "category": "market",
+      "symbol": "NIFTY",
+      "headline": "Nifty Reverses 400 Points From Intraday High to Close Below 25,100",
+      "summary": "The Nifty 50 slipped 196.20 points (-0.78%) to finish at 25,078.65 after touching an intraday peak of 25,496.30. Heavy de-risking in metals, FMCG, and banking erased intraday gains as domestic indices logged back-to-back down sessions.",
+      "sentiment": "Negative",
       "importance": "High",
-      "catalystType": "Order win",
+      "catalystType": "Macro/flows",
       "timeHorizon": "This week",
-      "impact": "Price failing to reward fresh order flow indicates tactical swing distribution; wait for a clear base test near prior breakout support before re-engaging.",
-      "sourceName": "Upstox",
-      "sourceUrl": "https://upstox.com/news/market-news/stocks/hal-bel-bdl-shares-decline-up-to-6-defence-stocks-fall-for-4th-day",
-      "publishedAt": "2026-12-29T10:15:00Z"
+      "impact": "Signals distribution at upper range resistance, shifting the broader swing-trade stance toward defensive cash conservation and strict stop losses.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/stock-market-close-sensex-nifty-december-30-2026-126123000542_1.html",
+      "publishedAt": "2026-12-30T10:35:00Z"
     },
     {
       "category": "stock",
       "symbol": "TRENT",
-      "headline": "Trent Rallies 2% to Lead Nifty 50 Gainers as Post-Rebalancing Overhang Clears",
-      "summary": "Trent emerged as the top gainer on the Nifty 50 on December 29, advancing past ₹3,230. The retail heavyweight is rebounding off its 40-day moving average after absorbing estimated passive index outflows of approximately ₹1,000 crore caused by its December 21 BSE Sensex exclusion. The company has also closed its trading window from December 25 ahead of Q3 FY27 results.",
+      "headline": "Trent Shows Strong Relative Strength to Lead Nifty Gainers Amid Trading Window Closure",
+      "summary": "Trent gained 1.62% to finish as the top Nifty 50 gainer on December 30, outperforming benchmark declines. The company recently closed its trading window from December 25 ahead of Q3 FY27 results and rolled out its specialised 'Westside Edit' format.",
       "sentiment": "Positive",
       "importance": "High",
-      "catalystType": "Index change",
+      "catalystType": "Corporate action",
       "timeHorizon": "This week",
-      "impact": "Clean moving-average bounce confirming institutional absorption of index exit supply; sets up a constructive low-risk pullback swing entry.",
-      "sourceName": "Livemint",
-      "sourceUrl": "https://www.livemint.com/market/stock-market-news/trent-share-price-today-29-dec-2026",
-      "publishedAt": "2026-12-29T07:49:00Z"
+      "impact": "Demonstrates decisive counter-trend relative strength, confirming strong institutional accumulation on pullbacks near ₹3,200.",
+      "sourceName": "The Times of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/markets/stock-markets/stock-market-today-highlights-sensex-nifty-share-price-live-updates-30-december-2026/liveblog/137152000.cms",
+      "publishedAt": "2026-12-30T09:19:00Z"
     },
     {
       "category": "stock",
-      "symbol": "CYIENTDLM",
-      "headline": "Cyient DLM Plunges 35% in Two Sessions Following Aggressive FY27 Guidance Cut",
-      "summary": "Cyient DLM shares tumbled 18% on December 29 to ₹610.20 after hitting a 20% lower circuit on December 28, following a corporate exchange update that downgraded FY27 revenue growth guidance to 20-25% (down from 25-30%) and reduced EBITDA margin targets to 7.5-8.0% (down from 9-10%) due to persistent raw material shortages and supply disruptions.",
+      "symbol": "DIXON",
+      "headline": "Dixon Technologies Hits Lower Circuit Bands After Scrapping HKC Joint Venture",
+      "summary": "Shares of Dixon Technologies came under severe technical pressure on December 30 after the contract manufacturer announced the termination of its proposed display module joint venture agreement with HKC.",
       "sentiment": "Negative",
       "importance": "High",
-      "catalystType": "Guidance",
-      "timeHorizon": "This week",
-      "impact": "Severe multi-gap breakdown violating all swing structural supports; invalidates base structures until margin bottoming is confirmed in Q4.",
-      "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/cyient-dlm-shares-tank-18-extend-losing-streak-to-3rd-day-what-triggered-the-sharp-selloff/articleshow",
-      "publishedAt": "2026-12-29T06:36:00Z"
+      "catalystType": "Corporate action",
+      "timeHorizon": "Today",
+      "impact": "Breaks key structural support levels, requiring swing traders to avoid catching falling knives until an orderly accumulation base emerges.",
+      "sourceName": "Mint",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-falls-hkc-jv-termination-11767078800000.html",
+      "publishedAt": "2026-12-30T05:40:00Z"
     },
     {
       "category": "stock",
-      "symbol": "PREMEXPLN",
-      "headline": "Premier Explosives Bags ₹374.84 Crore MoD Countermeasures Contract",
-      "summary": "Premier Explosives received domestic purchase orders aggregating ₹374.84 crore (inclusive of GST) from the Ministry of Defence on December 28, 2026, for the procurement of countermeasures (chaffs and flares) to be executed within 12 months. The contract represents approximately 89.6% of its trailing twelve-month revenue, triggering a 13% intraday volume surge.",
+      "symbol": "ASHOKA",
+      "headline": "Ashoka Buildcon JV Bags ₹2,758 Crore Jaipur Metro Phase II EPC Orders",
+      "summary": "Ashoka Buildcon announced that its joint venture, ABL-SAM India JV, has received Letters of Acceptance from Rajasthan Metro Rail Corporation for two EPC packages under Jaipur Metro Phase II worth ₹2,758.31 crore, with a 36-month execution horizon.",
       "sentiment": "Positive",
       "importance": "High",
       "catalystType": "Order win",
       "timeHorizon": "Today",
-      "impact": "High-volume breakout attempt out of a multi-month accumulation zone backed by an order win equal to nearly 90% of annual revenue.",
-      "sourceName": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/premier-explosives-rallies-13-on-securing-defence-orders-worth-375-crore",
-      "publishedAt": "2026-12-29T05:25:00Z"
-    },
-    {
-      "category": "market",
-      "symbol": "NIFTY50",
-      "headline": "Nifty 50 Closes Below 25,300 as PSU Banks and Metals Face Selling Pressure",
-      "summary": "The Nifty 50 ended down 0.46% at 25,274.85 on Tuesday, December 29, closing below the 25,300 threshold. Weakness was concentrated in PSU banks, metals, and realty counters, driven by elevated crude prices near $91 per barrel and FII net sales. Technical analysts pinpoint 25,000 as the next major psychological support anchor.",
-      "sentiment": "Negative",
-      "importance": "Medium",
-      "catalystType": "Macro/flows",
-      "timeHorizon": "This week",
-      "impact": "Benchmark index remains in a corrective retracement phase; swing traders should tighten stop-losses and avoid buying premature unconfirmed breakouts.",
+      "impact": "Triggers an impulsive volume breakout off long-term base lows, though overhead resistance requires swift multi-session confirmation.",
       "sourceName": "The Economic Times",
-      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/stock-market-highlights-sensex-settles-337-pts-lower-post-cas-nifty-below-25250/articleshow",
-      "publishedAt": "2026-12-29T09:36:00Z"
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/ashoka-buildcon-shares-rally-8-after-receiving-two-rajasthan-metro-projects-worth-rs-2758-crore/articleshow/137150000.cms",
+      "publishedAt": "2026-12-30T05:29:00Z"
     },
     {
       "category": "stock",
-      "symbol": "APOLLOPP",
-      "headline": "Apollo Pipes Sees Substantial Multi-Entity Bulk Transactions on NSE",
-      "summary": "Exchange bulk deal disclosures for December 28, 2026, revealed heavy two-way institutional and proprietary turnover in Apollo Pipes. Algocore Trading LLP, Microcurves Trading, Junomoneta Finsol, and NK Securities traded blocks of over 4.5 lakh to 10.1 lakh shares each at an average price band of ₹430.64 to ₹433.24.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
-      "catalystType": "Block deal",
-      "timeHorizon": "This week",
-      "impact": "Significant liquidity transfer and algorithmic block volume establishes ₹425-₹433 as a defined near-term volume-weighted support shelf.",
-      "sourceName": "India Infoline",
-      "sourceUrl": "https://www.indiainfoline.com/markets/bulk-and-block-deals",
-      "publishedAt": "2026-12-28T13:45:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "CGPOWER",
-      "headline": "CG Power Closes Trading Window From December 31 Ahead of Q3 FY27 Results",
-      "summary": "CG Power and Industrial Solutions notified stock exchanges on December 28 that its insider trading window will close on December 31, 2026, until 48 hours post the release of unaudited Q3 FY27 results. The stock closed firm around ₹780, supported by recent global semiconductor expansion through its new Singapore subsidiary CG Semi Pte. Ltd.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
-      "catalystType": "Corporate action",
-      "timeHorizon": "Watch",
-      "impact": "Price consolidating inside a tight multi-week channel; trading window closure signals upcoming earnings catalyst with ₹800 as the pivot trigger.",
-      "sourceName": "BSE India",
-      "sourceUrl": "https://www.bseindia.com/corporates/ann.aspx?scrip=500093",
-      "publishedAt": "2026-12-28T11:02:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "COCHINSHIP",
-      "headline": "Cochin Shipyard Consolidates Around ₹1,700 Backed by ₹21,900 Crore Order Pipeline",
-      "summary": "Cochin Shipyard is consolidating recent gains above the ₹1,700 technical support shelf, supported by order book visibility exceeding ₹21,900 crore. Operations are progressing across commercial vessel export contracts and its green marine electrification joint venture, Green Maritime Propulsion, with HBL Engineering.",
-      "sentiment": "Neutral",
-      "importance": "Medium",
+      "symbol": "SOLARINDS",
+      "headline": "Solar Industries Secures ₹3,400 Crore Multi-Year Defence Export Orders",
+      "summary": "Solar Industries India and its subsidiary received export contracts valued at ₹3,400 crore to supply defence products to international clients over an execution timeline of 5 years. The award expands the company's export order pipeline without involving related-party transactions.",
+      "sentiment": "Positive",
+      "importance": "High",
       "catalystType": "Order win",
-      "timeHorizon": "Watch",
-      "impact": "Constructive sideways base formation above the 50-EMA; look for contraction in daily trading volumes prior to a secondary breakout trigger.",
-      "sourceName": "Maritime Gateway",
-      "sourceUrl": "https://www.maritimegateway.com/cochin-shipyard-completes-23-conoship-acquisition-and-advances-marine-electrification-with-hbl",
-      "publishedAt": "2026-12-20T10:30:00Z"
+      "timeHorizon": "Today",
+      "impact": "High-volume breakout catalyst offering strong upside drift and support buffer above recent multi-day consolidation levels.",
+      "sourceName": "Mint",
+      "sourceUrl": "https://www.livemint.com/market/company-results/solar-industries-wins-rs-3-400-crore-defence-export-orders-what-investors-need-to-know-11767073238711.html",
+      "publishedAt": "2026-12-30T04:30:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "BEL",
+      "headline": "Bharat Electronics Consolidates Above Key Support Following ₹1,035 Crore Order Wins",
+      "summary": "Navratna defence major BEL disclosed ₹1,035 crore in additional orders covering electronic warfare, communication systems, and tank subsystems. The counter held above the ₹392-₹412 technical support shelf despite broader market profit taking.",
+      "sentiment": "Neutral",
+      "importance": "High",
+      "catalystType": "Order win",
+      "timeHorizon": "This week",
+      "impact": "Constructive base retest underway; a decisive breakout above ₹430 on expanding volume will reactivate multi-week bullish momentum.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/bel-bags-fresh-orders-worth-rs-1035-crore-since-december-10-disclosure-126122400244_1.html",
+      "publishedAt": "2026-12-24T06:00:00Z"
     },
     {
       "category": "stock",
       "symbol": "HAL",
-      "headline": "HAL Extends Pullback for Fourth Session as Defence Space Undergoes Mean Reversion",
-      "summary": "Hindustan Aeronautics Limited extended losses alongside sector peers on December 29, retreating toward key support zones. While HAL maintains a record order backlog exceeding ₹1.10 lakh crore and recently secured a ₹650 crore Dornier EO/IR upgrade deal, near-term price action remains constrained by valuation adjustments and quarterly execution scrutiny.",
+      "headline": "HAL Issues New Tooling Tender for Artouste Engines as IAF Clears Tejas Mk1A Induction",
+      "summary": "Hindustan Aeronautics published an RFQ on GeM on December 30 for specialised Artouste IIIB engine maintenance tools, closely following the Indian Air Force's operational clearance to induct the initial batch of Tejas Mk1A fighter jets.",
+      "sentiment": "Positive",
+      "importance": "High",
+      "catalystType": "Regulatory",
+      "timeHorizon": "This week",
+      "impact": "Clears a pivotal execution overhang, strengthening structural base support near ₹5,500 for continuation swing setups.",
+      "sourceName": "ET Manufacturing",
+      "sourceUrl": "https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/hal-shares-rally-over-7-as-iaf-clears-tejas-mk1a-for-induction-brokerages-see-positive-catalyst/136913031",
+      "publishedAt": "2026-12-21T20:01:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "BHEL",
+      "headline": "BHEL Executes ₹2,000-₹2,500 Crore International Gas Turbine Export Project",
+      "summary": "Bharat Heavy Electricals signed a major export contract with Dangote Projects valued between ₹2,000 crore and ₹2,500 crore to supply and supervise nine gas turbine generator packages across Nigeria and Ethiopia over a 32-month period.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Supports constructive basing action above the ₹215–₹220 technical band, positioning the stock for momentum on quarterly order inflow updates.",
+      "sourceName": "ANI News",
+      "sourceUrl": "https://www.aninews.in/news/business/bhel-bags-rs-2000-2500-crore-international-order-for-nine-gas-turbine-generators20261211183500/",
+      "publishedAt": "2026-12-11T13:05:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "COCHINSHIP",
+      "headline": "Cochin Shipyard Advances Navy Refits and Multi-Ship Commercial Vessel Deliveries",
+      "summary": "Cochin Shipyard is actively executing its ₹500 crore Indian Navy refit contract alongside a ₹22,000+ crore total order backlog. The yard has launched multiple commercial vessels while positioning for India's upcoming second indigenous aircraft carrier tender.",
+      "sentiment": "Positive",
+      "importance": "Medium",
+      "catalystType": "Order win",
+      "timeHorizon": "Watch",
+      "impact": "Maintains an orderly higher-low swing structure, with upcoming naval capital budget sanctions acting as medium-term breakout triggers.",
+      "sourceName": "NDTV Profit",
+      "sourceUrl": "https://www.ndtvprofit.com/business/cochin-shipyard-shows-capability-with-multi-ship-launch-as-it-eyes-second-aircraft-carrier-order",
+      "publishedAt": "2026-12-09T04:30:00Z"
+    },
+    {
+      "category": "stock",
+      "symbol": "CGPOWER",
+      "headline": "CG Power Consolidates Gains From ₹900 Crore US Data Centre Transformer Order",
+      "summary": "CG Power and Industrial Solutions continues executing its landmark ₹900 crore ($99.2M) export contract for hyperscale data centre transformers from Tallgrass Integrated Logistics, providing robust execution visibility through FY27.",
       "sentiment": "Neutral",
       "importance": "Medium",
       "catalystType": "Order win",
       "timeHorizon": "Watch",
-      "impact": "Extended correction toward 50-day moving average presents a potential secondary buy-the-dip base setup once sector-wide selling volume recedes.",
-      "sourceName": "Finblage",
-      "sourceUrl": "https://finblage.com/news/hal-650-crore-defence-order-adds-pipeline-execution-key",
-      "publishedAt": "2026-12-20T08:00:00Z"
-    },
-    {
-      "category": "stock",
-      "symbol": "OLECTRA",
-      "headline": "Olectra Greentech Logs Institutional Bulk Deal Activity on NSE at ₹1,025",
-      "summary": "According to official NSE exchange data on December 28, 2026, a bulk deal transaction involving 5,77,024 shares of Olectra Greentech was executed at an average weighted price of ₹1,025.19 per share, indicating institutional portfolio positioning as the counter holds above psychological four-digit mark.",
-      "sentiment": "Neutral",
-      "importance": "Low",
-      "catalystType": "Block deal",
-      "timeHorizon": "Watch",
-      "impact": "Bulk block execution near ₹1,025 provides confirmation of immediate institutional interest around psychological support.",
-      "sourceName": "Trendlyne",
-      "sourceUrl": "https://trendlyne.com/equity/bulk-block-deals",
-      "publishedAt": "2026-12-28T14:10:00Z"
+      "impact": "Price is forming a high-level consolidation base near ₹600; needs volume expansion over swing resistance to initiate the next impulse leg.",
+      "sourceName": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/cg-power-shares-soar-8-on-rs-900-crore-data-centre-order-details-here-126011900220_1.html",
+      "publishedAt": "2026-01-19T05:38:00Z"
     }
   ],
-  "disclaimer": "Alpha Swing AI is a financial data and analytical research service designed solely for educational and informational purposes. Nothing herein constitutes investment advice, financial guidance, or a recommendation to buy, sell, or hold any security. Indian equity and derivatives markets involve substantial risk of capital loss. Market participants must perform independent due diligence and consult SEBI-registered investment advisers before executing trades.",
-  "sources": []
+  "disclaimer": "This market brief is prepared exclusively for technical and swing-trading analytical purposes by Alpha Swing AI. It does not constitute financial advice, an investment recommendation, or a formal solicitation to buy or sell any security. All stock market investments and derivative trades involve substantial capital risk. Past performance does not guarantee future results.",
+  "sources": [
+    {
+      "title": "business-standard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYbH4x6Ja6oPJZZwJywEbhSEAHxLXDUtKjf2IH2wBM4f-YEntuOrLctLAWctF7RUT7s8V0c4s_WQWHFZsLXdoL3mOJ3sbFO0UXLY9ewHwyTTD42gbPq16KrzgHhcjvVE4F-yXQOswwaEBdWk8hmVgFiIx-KhRToNww19-rpMC4BFThjpR-hIk4rG4X4IyPiwh8QUojXFmnzOuhtK-qjBL-RKrUceOvxjpBm20d6iPSGu_-CDeI8OQoP7n7l74KCpBHHOzY-njNISOTxBWJnS0WgVAU3jbW8J16eyWg3c8zEjIezawVORNRd4Co9p6QsA=="
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB0ipRAdXo4f9OVl5eZW_MrGp9oECAl-gpNkavVXqcVvIrjFOg63TtV8sjbdn--ZLkoug2milSRp8-3WtJ-1BHQgVtWwa2GrtlJdSHuXr2FLRKHIzScCbqNH8QU1F6nj21K7IorvIMB-Eyt_fbS18slS7TQbbk9HOc1QNClAKtX_03V3PlmkZpYGKF5RYcFKiJ4_SQnUWDC3AdfU7WVhQ7nYLYP0tel4rsg-dQ2Iy6N9AXK3F7aKbXd9l9F04jGcQOD1rTxm4vb7bxwikKablpo-faLNFgRFcas3EVu09pDX9v7KIlRc7nJJyDFXUujqnCbydYV3dwCQXAK351u8YhsFkp9GbfmpiGgg=="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfI3ndbGYBsUsjp0V4FY3DVrejdEA-eGUlbIJ22CKhsOwir9o7-P48u38DHUuyyadNqC7wsmWP2tP0lb8wkXVcFufVv-p47xA3zuK4u__kGPWiZLSjWRBXAAWLnSbVlxQLRn_OHVfJpjqzudRrag=="
+    },
+    {
+      "title": "aninews.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGum0z5_pdM6SIXIUFZm1CjJAIsRbVD0tjWz7f0PI6m9i5sFQsDQyckot9v2h9mJrPFd0_N_YmVigbHdnUBeoAXEy3GejwFvwNy1pOyR8ANzaKPforcy0xOj0ogTZzZskibi80UpRlKBvcb7Wahr1ex2ZCRWdXtkTxruc0Flgaoj-pQ1E20aK82HMBJAaBv90u_fREGjV6MzZrBSW3yeVwmUaNZNs1N95wIUZ6_LfcR8e05R0V7Q0vzo0WNvYEtUv_ZOsyCeDUaN6q97rs="
+    },
+    {
+      "title": "ndtv.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2Q5yX0xOaVBMeSM_BuLigUOGcIO1dQ0JcpOxQsYBdtbL-4ZVsJh9EH1OaRr3vfdvCAGkBW3aE3MNgqxn_4fThlQR3jDFit-9hWXw4oK3adysNaqJ1aoipAFZw_IO4Oom2XMV1qWur2JsFp-U67mnbiVuUDKKllCbiTgj_cvOulMQAOVYxnYFNo1sTYfL6zM1VTQNykm7GxeiZWQgRWT-rYvO_LmJx1KRhDBzl2l61_ia4HzMSwyCuRQ=="
+    },
+    {
+      "title": "livemint.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-yA-ymA5jvH6yF4McD50cV0QqEPTXYyOHmrh5_lPB3G_HO7Q66Np9RR8BKYSZNb-xEnTNIjhyGYJyfNFaOfS-q_WNxc1n-rGEKGQ1Vf0FXD8J4r13eWIh6XSz4rQc5fvBnmLcersctlNqtNgEeQYUQeK7Bg4RoS4KuTCJeCk1Pd5CrgQqqh0mGie1YqJLpkudfw7u1AK6JtTJGlqeR5NbU4ZIo8dT5FvPBPHhVt4Q-PnC9WXLqCiQxYMO8MoiZJgJCisKog=="
+    },
+    {
+      "title": "livemint.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYYAC9IJL05axb9ITvec3LD2ojFem_R0wqkirWofdSgd9nvosiJSqYshYZssO2v5SUoLxZhJiGGPWGQj3Q3F3cJ4rRChKsxLVDrltdE9yw2fekMxSwUYGw4mEPN0DXz-rkP3kdOk95NFSCYcKnfv9oxb9PO1YQCk384MK2S7y-xhhuuToBcPzkkjYOQktzi0pFVkCST4TdrXCAkgzrbSPvlSt-B0Ik9O7WGySx10QX2L5D-G4wwRmi8UYxefcaIoX05oScYeKOtsqvNRPJFiJbrtf4nAiufNLUu9POAHo="
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_ASLflp_8uwAo7MQMLZQXiP4rknWuxnNAJVHf_5FkI9JKXtmOIwr1eI4nObWHorcMBWhNQrf-v_fmm6T-u7N7q6Y0tRZ-kjMz7w_rTB_YKKzjtMLbyPYWpwi9mlzVdui40zZA8UdKUKo10oEAHusxyKOvEYpoOyIeXdAGIDK8LLYsdkJat6V8C2FGIlWlMyT-5xw50rM_zMKpCVYzq0LI7AWCt-77cDbCP1ZVBC9R5xBkl9-RUEQOW93-5nR-Ut69coJ7_a9q5eFIGVl8RPpqTw_zCZ2fAx24xl0tFCNbNrMRVh90iFx5VA=="
+    },
+    {
+      "title": "indiastrategic.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH0IShV-6N7k59S6p9rGm_AEEYoz-1XfcdCGIXp2KK2XVfXVFh6frNlB30xHxwE6ZFYBsXHPtxz59bSuPqgR-wi1FZnVB1Pt8-jPVZlKsBXqFeCJMx_O_rKWANcCmbSdUnbCnhBwk89XdXgVAqYpPTCF2qr6j_nup90mACmYGYus1irzxqMNLJU-Eh40iMaubivAt53SHrQc0sIB3lYftIvGCOoQnewljpenHn2_FMEOR1esTqsM_Gfw=="
+    },
+    {
+      "title": "perplexity.ai",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEywZq7af_nJaPQUTjfzUrROTN-zdpr4ZhNyh9SFXl4rAMj_8YHxXg1P3pXNDgHnjGhrI3ymJaUTjFKwXt-mJs6lsSQr1wRjFl-7uL_fzRaOVvgOQPr5v6BTnci0S7mdzig6RE_LYzW0rx8KEgoPWUDrE4WwH6-Bfq_X5cpmLUpojjmwi3k7MpPnHcOsYh8EgZo60TFO5sO5wcZvzrgpvCDwi7ubKmtee-_StdOQzQ3kaAFkvKN9meGV-o="
+    },
+    {
+      "title": "business-standard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUzIbLMca0DFNMB4wx28BPUT6sv36MHVPTIke0Cgt7zstybuH5gyKvvId4JBkldJYm6yWgYzJbR-UdjU2kS8pfpzi0uyRrdcs6QJEf_d2di5wdCv8XwFm-QiMshDfJNB5Rw_8rWSTgGxIwpoXawFEDE4MZzUwiuKBabQ-JxqHeC-Vlzp-P6jlfVxhNq-n2uR2vcXZhDbysVNnFXfIYE_urqgEl1EeYWMA6mIsHGFGXMqJSjCpp6nbsIbEberCwj48="
+    },
+    {
+      "title": "business-standard.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHppoGePxUnOCIgrt9L3s2iFnSA6Vq7vErndP-SVO0Zs3hXhZAnj_A6wsFd65VcqEBSGOjGSMJTGh9m_d3qd53lQJSn0owQws7LGEOc_9c8Wt6Z4v7m29hcpXTo7vgIgrvbYCgT9nNZ3zjwldwYncA2BGdH-e9cbx42Ksw8nVSH61KiSK0A0hSyDTgJwQkzTQ5mlnVY5VS7XeVdyNM4J7YUKsnmgHAu2rLV5VuBCYYLiu8u570cnf9_9rVaRLcnKrmqSTs="
+    },
+    {
+      "title": "aninews.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoRPHrSDKIOs8f-9RZACVJr3v5PpeIbqAJaq-9Og02uISg0BmwNqafpJQErqjkxwS7G7Ol1EKhSpon4Ze4V_Qv0xxGyUvvuXW41shgywID2vRKPUV1NGMVw6atcv3vEtvS2Y1HriMpERKFR7JEJmdodPHO0MfQ9CrN1zbYDUpfZW7BXxuCCNn5Uusy2vT_Ojq687dwrLrfunVyZK_1J2ugcwt9qShDAQYhI8VjJEk5eD3EjCMAZMG_kX4="
+    },
+    {
+      "title": "arthneeti.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHz-u0FkOMqeiAr8p2NLMXDfXlRFQhOiqMX8fUsUYbESWf90P53WQwk9RhY6XO2-vENOrhJMMxzfP16brLu_uYbZDkh1hunp0cAu7cSj9KpCrCmAqSkpNWSbulHELi3yHlKtu9c4xIFuJOrDaZy5ueHD9JKEIwmebSENypnwmOg8rDiisBUFftGcBf8LkFKWiLOuwa6xcN1uxms1dk__pZxzu0lfmZ4nzdq3pHX3rNAie2wB9-dsU="
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGDfmjZxLDh1J6zZ6ieHMk0T85WwSUTgeP4dKsY45cTEt8PY0-JcZM6fGQZK71Deq_SFt5onKggdIBqNffRRFVBkrXnw_N9idBSuwWMMXKOE_Ddi6DA0HTXxQ0p7_HdJfbH6FVvoOv8LDWTpLOFlZL7s8ZfwX38pNt0F8WmagCKWQZTYnJC5TKW53Zjh821EOXI3-QfzCAjRDKFJO-zvsmbxuy40oh4xoWbocwdPvUWk5C35mhJ-ZyDJrOlyPlzVJPGlm0Vw=="
+    },
+    {
+      "title": "dailyhunt.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlV2YxLXFU1Y58kI4NeBAALuqAjvryp7XXnmzueJnqjN2GJzRslcs6dCpiERuvsWwOLwC01NQV71dtnWdvzSi4nj3-xfyQ__9n1G-nXTu8jpIUjaYiBN4A4q8HpzN23jpsoSI7WCEXBLep7SD6fYzXIDh6scI2yufz4jpSqjY2it96vFyaTiEQUXLLccyjTeGWPIznbdq3VOPup1Mi1WdlQejNvhdDV-J1K5JSQDDFiT7sqIEb7MFt97-bcFrFfH08p0k71Wm4bK9um-7WylG1M4e7i2AwmBb6"
+    },
+    {
+      "title": "economictimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxAp673aGbuwyBiu41-dVtttMKRhD4iqg5GqdL7c8cETDkPln0kL_RE0nac49uHZNu6v9qVMl6rLj_FXxQr1AQ5OFFizM3-LAVlBejK8_rMHzxbKTlt4aPdycn6QV7tadMvl6-csJ-5zbzoH1zeLowjGjiWjHy9Ij9yFUt0qkv1rodPA0g2zlyjsnp2qeWbEJfTaeFPCxheoswQqIhAoHVtHorHLmBLSe5QVVcrj43h-TwnD2xHTQrJ2IWkt2XqGaf8MdR6aK2DBaARvCTuUhbSgUe9IXGZQRoeIGhofcJ-g=="
+    },
+    {
+      "title": "tradebrains.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBoogzVL4eBkWSWIW9Kv1RO2u4a5PiKP_wU7yOli8u3yf_O5tGHtqVezMVAgLiA5IxmPt2QzQGajonRiyFkdzc87GT6ZdeytzgLaIbsE1eDZHgJLzs09S07a9WYGKFWZ-Dx1jNYjgcVx55-gKhJeqI-2-l8PCjufI9wBJxmOVHdtohzo2axCBWyPtNmDwp-8ScBHj-ZpjgQv5QnaRs2wDXXPMLg3o1MljVi7Alh2soLldWET0LEFvuf-iaCgOZKzpEGdIYYm6fBYjzjMc5MBKh7eirdtBOYpqAJMDvq8nj"
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtYA8lm5BKPgiL0QgWU-cqxiM5vqDly0KghwdTfiIW-uv7G-j9ybQywliads9-tf4RwVW2J0oAJUvtRjo2jfRnbSVH1PEvuJIVcEphmxaM7W8OVxyPjwtvBsytOjw43KmJIpqrfGuAQy3iPuOErdZGgMQYFlMlpD3MKcFe7_Myh1KkiElYt5xcB-9u4LoviA77QvN4pTHuhdIW08O2OwSE2e9ts9JUrkQtxzXJGbmmC-rRsto="
+    },
+    {
+      "title": "trendlyne.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNyA4vDhIaR2tqqh4BaGSPNuZopj9mCGEToXE_DKtzjzcYTmGv774IPGhy8rhS1c5tOxOxtE8N2jMV6WyUeL2cwa3nlKXPg01E3_9ebCPGeDcJRWZZDUfs8NTinSMY5qeWvvB9RDkm4etIN68="
+    },
+    {
+      "title": "nuvamawealth.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5nviEqT7jnCA2l-Uh0CNcyZoc6fcPQjc-zsrWlhYCSyYgpLXkk-h3E_ckaGMfstxoBCWjYuwqT4I5N_QkMA1jI7YPds81uws_z2VWZ6OH_4K5eSaipQ1jl22skdSNqxXebS7Pd0fIbYt1hKGSbg=="
+    },
+    {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU0m69ek6bwPiH5DrAlpunO8rGLgOSIA_WW61lXKGFPtR_WDY3J0gU3pXtBYf64HQHES6c1SSsHHGOtADvKHHg0X20HLkO7GrEy0qDT5TbCD7apxwQhqhyzvumysHjGl4="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuX9_iU8OlGErnto6l76csgEOwGTE0YT7tvBc7I1BOggy853WbFbXeLa5vHtoIq-Ofd7JJmY6QMZkZIZhjCV4IKYsdKL1elf0R5Na6k_omfGZJb1NSG1RYCMwg_0bDHTzmSwvNC_iRzFzcQIRN"
+    },
+    {
+      "title": "businesstoday.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVDt1f8JB9KF4D9n4U2pG2duilo8KQxVyvX7hgP5kH83QxQccSOFPordesjXP-c_5MqMVE-tzR-RES60YZMkyDwHj8zyysLLMTHYsWB8wTPk4FjIyssdsyYcxP5QUnbXaPsS-aL2iE8Gil2iyqoRlatHQyj0lY83UeWRbtKZ8kUAVnZ8wEpIup66nWL10cDH8wsMrWB1ZzC1qyqKx0CZzIxu3G1Vmq9w7vlSqfo5dbyXeUEcOsQ7jmvw=="
+    },
+    {
+      "title": "indiatimes.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJRlJ5hRH6Q4VkDWXzCZ5NgMdQyASUkC0Rd4D2h0VM45cldrIjW31bEZK7J0tg-dxJ4XAZ2ADqzpq0xFs6_WwwPgbyM3usxuA0Wc_Agz699WdRjBdZ9f0iDhYzSVa_lip50flOLQO8u_WnQF4rnzv6haN9GTZnUwnOiNlAUyO6VEm2YMNKvqOTt9FB9eydTl8_35uTcjqEqFfAj5tuyX2SyQGml-lUvPO7EtdZ4E3sPvtzba_8TfRha9l5btNWmVY8Wt5vC9TcDiLWl-nD-downyeQVh0xTwJVtHF-dv4="
+    },
+    {
+      "title": "tradingview.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTXMhkaplW4Z7WGtfy4KcfnaeDTkbdlg3bUK_5LjMCTamlcsHvNZDmVPwZyPPYZ7QO1c1RTBbC-L3PQd1rKWQQhDDEPoHm6TKKfg1PLK0Uo6Es9r-Uo6N1bCB9m7J6ee6LNruYaUgh9f54JLhsdBmIqDj3qO5ejYzaUPlV7cHpWTh4j0riwcE9yOodGnhPZAnaU5Nj6e3sPVaabrRrBL1Nw4Mtq6eoPuUOVh8TbAndoji8dN0AwJfaGsF6NKJ1zoycfviF7lMBccCJwX5tBWQrgU9avhoQ"
+    },
+    {
+      "title": "idrw.org",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvb20Cij5a_odmOPZ8oxKDCOo8VdFJ5WhucSLbV55nb2SMoh1K_DFrSO7E6ZRVhpbaJGEAbxxajyDTFdRLdhjl-OvUlyj5qjbbz1n5GXcuGAJCISJveKR_5UD-z20ClbzO-fTSN3-rvPyrikc2s3kuDuwA8zCjh0A="
+    },
+    {
+      "title": "bel-india.in",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELy6pd4sxhS2QNBY9uu_rJNzh3FEYIdtzcVLafbehOd2aVI4IJ6kQNUOZl8kIP-QDcEhY3LO6rVZMYNYdR7-2s-dRg1nBmjH1S5TgcMPl0N3U7PlwEx8qQcX4OrHMSX93d7AbRLtrB654muqWoo8XoAkLnzetiU0mX7To="
+    },
+    {
+      "title": "finvezto.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmTU1pJp36NY05RHLjb7gon-jV_NgioUQwE5dYXOGkC9XZsF_KqI8HfzW0pAZZDQQV0tjKTfiR0-BFQTC6MqYN1N1i6litTHRoXHaOSenAJvw1VvG_LE5zQu0iNJiwZaEPyxq6Q3cG6rUrkxcriOohG15Y5AIJYgS14IQ="
+    },
+    {
+      "title": "stockgro.club",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECtAP33ytzaVrjqoiviAFLOPKRXmcS8xk9dMbiMy39Q1BwU9a0AShcJ3iprtixkVeRRdP3SjVqa6gO35E09IO3ekpIsv4_-U2-aQ5-wEiWd8EN4o4Ynp5E_VIxcRd4CEr785tiuCOl_-Kjs4fUZRWE_Aao22M7Z3Mo-_7OvJcGtfO0IegN-bZqej9Szqi_325-9_t3kzgDS_FlTavAPFw7tOeXoNshEj7tiRdMiFRRlQlYt0QYGo_8xR20tZm0qx6J"
+    },
+    {
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTJEqq63QNFWhI259Pwj88BcBYhEx9gnhk6lD3p8u3HCnkzvPDg4xYX_vsCCcLv_Q2FOye0or29vAWRhZFkZ3JTUaCmzS3uVxHWbwAalpAgm_b_PRoiS4qkEVnor7HiUY="
+    },
+    {
+      "title": "valueeducator.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHozkqQXk73uWUSLkm3HdNv6B5fVmkQrzmY4DTdU7-JhTEkvUQ5Xwf9t1-D4Fht7L_WoYjsEfYyIgJkmto_0BCJv_vSC_YvXrohuX9DDYpfsSH01-4IktBo4ve3dS11ueThv6DbN-HIPkYF-0XuLUndTw646m_0tuRGCT71U1PT1d4pVfTGmkLs4WJYfpFr3g=="
+    },
+    {
+      "title": "ndtvprofit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuQCaI1pFcL5rgy7LN8AGF_XKur4PoDk25GIC_TzebAwre5NZddcPW_psbj8H9ftPDsCCEBNoUtGhO2UwCsPicXQZNSX5jmMznN9FtC2L2jMEjopfqsn447krTB3jLFuaAkwfABXpasWvi3qaVaWJud56kpbf2ErBlsOBR1MziiEiC602UlYHPuR6EpxbAfcg02otn5prxrwErfO5rOOHkwAMe7cWN8Q7wpiNpQjp9Qzc1LZGom2U5_R1Us257GcxZ1Ic="
+    },
+    {
+      "title": "mathrubhumi.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDPI22Vx2FWD6pQ5cZghKPQwo7zli8ugYqPZEhqKB7v7s3J06INRzp1b2wl8eQyk2uIiLrTkGrgpNHv4kQZyoFyapSKyHjXWd5Zz87pnoioWMSoBs3KDKT6I0rJKPyBXV33UmJpkCAXbh5oEEz7ElH6xEHuwMu6ZcllkUegBi49DAt-TaP5XxPIMH243cuvegCAcrI4NUaQX0="
+    },
+    {
+      "title": "indiainfoline.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkzpi4aqwoUCWe9OgW9vyYzM8ZGbFo90-ko14Mv9mJo25WM81WXOUWjuCbH3t1bETMPmDeAOFTfwKiStQdlA59T61TTq1za07hjKkdH_zv4eTrPQTayVyIzNzGc3pZ_0NzmCl4UHXr6eHAXt1hVJw1JjEmUEscMzXb0dtkZ4-dHiXD0H218InSO2SuI5GscyI4MhbeVEXKclgJDapsS7rzNN0mBjQ="
+    },
+    {
+      "title": "ndtvprofit.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ5AOWcZbJcRm0jZv1vgO2XW7VvJ04uUOL1_yHvRlWZlaBBRwQ-_1Z8mFsLIaHZaUxGlc0mzdfr4gj17Tc6SFvQYbXD2RNR01FldcG4ZHZUOH3NqPYgbmJvK-F7UXmwgN6eVjJNcXKvmUlRUmzNefpchsHIYMCDiW9D7GKVq2Uy1MaUg0ny-lIgI0f74PzfIenPMQNvWZ4J1Y7ZsYQwmz9IQ_lanh-MQ=="
+    }
+  ]
 }
