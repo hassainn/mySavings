@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T18:47:34.096Z",
+  "generatedAt": "2026-12-30T19:46:17.261Z",
   "sessionDate": "2026-12-31",
   "status": "ready",
   "scanGeneratedAt": "2026-12-30T18:47:16.594Z",
@@ -239,13 +239,103 @@
   ],
   "previousSession": "2026-12-30",
   "intelligenceGeneratedAt": "2026-12-30T18:26:59.232Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "commentary": "Market breadth is severely deteriorated at 28%, triggering a WEAK gate as the Nifty slips below short-term support amid heavyweight banking and metals liquidations. In William O'Neil's CANSLIM system, market direction is the 'M' that dictates exposure; three out of four stocks mirror the general market tide. Stan Weinstein similarly mandates aggressive defense when indices face distribution. While select defensive and healthcare names display Stage 2 relative strength, Mark Minervini's progressive exposure rules demand that capital remain largely parked in cash. Any exploratory setups require strict execution, maintaining tight stops at 1R to 2R while awaiting genuine institutional follow-through and breadth expansion.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box",
+    "bySymbol": {
+      "ABGSEC": {
+        "stage": "Unclear",
+        "technical": "Price holds a tight 30-session box above EMA21, SMA50, and SMA200, pressing near its 115.72 trigger. However, as a fixed-income gilt ETF, it lacks standard equity volume contraction and momentum dynamics.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "Not verified. ABGSEC is a sovereign debt exchange-traded fund tracking the CRISIL Broad Based Gilt Index, possessing no operating corporate revenues, earnings per share, profit margins, or ROE/ROCE metrics.",
+        "verdict": "Avoid",
+        "risk": "Thesis fails on break below the 113.77 support floor. Minervini discipline mandates avoiding non-equity instruments during equity momentum scans."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Superb SEPA breakout clearing a 20-session high to reach new 52-week highs on 2.02x volume. Moving averages are aligned in classic Stage 2 uptrend, displaying strong relative strength.",
+        "epsGrowth": [
+          "Q2 FY27 +31%",
+          "Q1 FY27 +212%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Consolidated Q2 FY27 PAT rose 31.4% YoY to ₹320.5 Cr, but top-line revenue dipped -3.5% YoY to ₹2,213 Cr. ROE sits at 16.5% with virtually zero net debt, yet revenue stagnation caps leadership qualification.",
+        "verdict": "Watch",
+        "risk": "Failure occurs if price undercuts the 1473.47 stop. Minervini requires rapid exit if the new-high breakout reverses back into the base."
+      },
+      "AETHER": {
+        "stage": "Stage 2 advancing",
+        "technical": "Constructive consolidation within 1.5% of its 2114.41 pivot, respecting EMA21, SMA50, and SMA200. RSI 63 and positive MACD confirm underlying accumulation, forming a clean multi-week launchpad.",
+        "epsGrowth": [
+          "Q2 FY27 +26%",
+          "Q1 FY27 +33%"
+        ],
+        "revenueGrowth": "+26.2%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Robust specialty chemical demand drove Q2 FY27 revenue up 26.2% YoY to ₹347 Cr and PAT up 26.0% YoY to ₹68 Cr. EBITDA margins exceed 31% with low leverage, though EPS growth moderated slightly.",
+        "verdict": "Watch",
+        "risk": "Invalidated on a drop below 1978.23 support. Cut immediately if selling volume spikes through the 50-day moving average."
+      },
+      "AGARWALEYE": {
+        "stage": "Stage 2 advancing",
+        "technical": "Forms a textbook double bottom base above rising 21 EMA, 50 SMA, and 200 SMA. Surging volume (1.56x) and RSI 67 demonstrate high relative strength against a declining broader tape.",
+        "epsGrowth": [
+          "Q2 FY27 +58%",
+          "Q1 FY27 +45%"
+        ],
+        "revenueGrowth": "+31.4%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Exceptional CANSLIM C+A acceleration: Q2 FY27 consolidated PAT jumped 58.3% YoY to ₹57 Cr on 31.4% revenue expansion to ₹655 Cr, powered by hospital network expansion and 22% surgery volume gains.",
+        "verdict": "Leading",
+        "risk": "Thesis fails on breakdown beneath 587.67 stop. Minervini discipline enforces cutting losses fast if the pivot breakout lacks institutional follow-through."
+      },
+      "ANTHEM": {
+        "stage": "Stage 2 advancing",
+        "technical": "Forms a double bottom pattern above all key moving averages with volume expanding 1.81x on the right side. RSI 60 shows healthy momentum, though recent listing base lacks multi-month consolidation.",
+        "epsGrowth": [
+          "Q2 FY27 +22%",
+          "Q1 FY27 -23%"
+        ],
+        "revenueGrowth": "+8.0%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "No",
+        "fundamental": "Q2 FY27 consolidated revenue grew just 8% YoY to ₹594 Cr with PAT rising 22% to ₹211 Cr, following a -23% PAT slump in Q1. High ROCE (30%) is offset by sub-15% top-line growth.",
+        "verdict": "Watch",
+        "risk": "Pattern fails if price breaks under the 1054.48 swing low. Exit without hesitation if volume heavy distribution emerges."
+      },
+      "ASTRAMICRO": {
+        "stage": "Stage 2 advancing",
+        "technical": "Double bottom setup above key moving averages with neckline pressure near 1953.45 on 1.19x volume. RSI 59 and positive MACD confirm constructive momentum approaching prior highs.",
+        "epsGrowth": [
+          "Q2 FY27 +114%",
+          "Q1 FY27 -25%",
+          "Q4 FY26 +45%"
+        ],
+        "revenueGrowth": "+22.5%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Q2 FY27 showed a sharp turnaround with PAT up 114% YoY to ₹51 Cr and sales up 22.5% to ₹263 Cr on record 51% gross margins, though lumpy Q1 defense contracting weighs on annual consistency.",
+        "verdict": "Constructive",
+        "risk": "Thesis breaks if price violates the 1798.04 stop. Minervini rule enforces immediate sale on any sudden distribution breakdown."
+      }
+    }
+  },
   "history": [
     {
       "sessionDate": "2026-12-25",
