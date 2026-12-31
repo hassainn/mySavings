@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T10:57:10.722Z",
-  "sessionDate": "2026-12-31",
+  "generatedAt": "2026-12-31T18:47:19.258Z",
+  "sessionDate": "2027-01-01",
   "status": "ready",
   "scanGeneratedAt": "2026-12-30T18:47:16.594Z",
   "gate": "WEAK",
@@ -197,19 +197,14 @@
   ],
   "observations": [
     {
-      "symbol": "360ONE",
+      "symbol": "ABGSEC",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "ABB",
+      "symbol": "AEGISLOG",
       "previousState": "Watch",
-      "observation": "Latest scanned close 7421; scanner state Caution. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "ABDL",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 852.4; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "AETHER",
@@ -222,36 +217,129 @@
       "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "AJAXENGG",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 736; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "ALIVUS",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 1530.6; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
       "symbol": "ANTHEM",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1075.1; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ASTRAMICRO",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "BAJAJHCARE",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-30",
-  "intelligenceGeneratedAt": "2026-12-31T10:55:55.664Z",
-  "commentary": null,
-  "commentaryStatus": "unavailable",
+  "previousSession": "2026-12-31",
+  "intelligenceGeneratedAt": "2026-12-31T18:46:03.633Z",
+  "commentary": "With market breadth suppressed at 28 and the gate flagged WEAK, discipline dictates capital preservation over aggressive deployment. While benchmark indexes mounted a relief rally above 25,300, O'Neil market-direction rules emphasize that sustainable breakouts rarely succeed without expanding institutional participation. Weinstein stage framework cautions against aggressive positioning when market internals deteriorate, as breakout failure rates multiply. In this environment, progressive exposure must be strictly enforced. Capital should be limited to premier Stage 2 candidates showing verified, accelerating earnings and tight structural pivots. Candidates showing top-line deceleration or non-equity structures must be curtailed to watchlists or avoided, while open risk is strictly capped via predefined stop-loss orders.",
+  "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
     "Price levels are scanner references, not live quotes.",
     "No broker orders are submitted."
   ],
+  "model": "gemini-3.8-flash",
+  "analysis": {
+    "analyst": "Minervini SEPA, O'Neil CANSLIM & Weinstein Stage Analysis",
+    "bySymbol": {
+      "ABGSEC": {
+        "stage": "Unclear",
+        "technical": "Trading in a tight 30-session box above its EMA21, SMA50, and SMA200, within 1.5% of its 115.72 trigger. However, as a sovereign bond ETF, price movements mirror interest rate cycles rather than institutional equity accumulation or Stage 2 momentum.",
+        "epsGrowth": [
+          "not verified"
+        ],
+        "revenueGrowth": "not verified",
+        "earningsTrend": "Not verified",
+        "growthQualified": "Not verified",
+        "fundamental": "Aditya Birla Sun Life CRISIL Broad Based Gilt ETF holds sovereign debt instruments rather than operating corporate business models. Equity fundamentals including EPS growth, net margins, and ROCE are not applicable. CANSLIM and SEPA require corporate earnings power, disqualifying debt vehicles from growth consideration.",
+        "verdict": "Avoid",
+        "risk": "Failure to hold 113.77 stop invalidates setup. Sovereign debt ETFs cannot deliver asymmetric equity risk-reward."
+      },
+      "AEGISLOG": {
+        "stage": "Stage 2 advancing",
+        "technical": "Executed a SEPA breakout clearing 20-session and 52-week highs at 1,599.60 on 2.02x volume expansion. Price trades constructively above rising EMA21, SMA50, and SMA200, confirming solid Stage 2 momentum, though recent vertical extension warrants caution.",
+        "epsGrowth": [
+          "Q2 FY27 +31%",
+          "Q1 FY27 +211%",
+          "Q4 FY26 +43%"
+        ],
+        "revenueGrowth": "-3.5%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Q2 FY27 net profit rose 31% YoY to ₹320.5 Cr, but decelerated sharply from Q1's 211% surge. Consolidated revenue contracted 3.5% YoY. While ROCE of 13.3% and ROE of 16.5% remain solid, top-line contraction fails O'Neil's strict C-criterion confirmation.",
+        "verdict": "Watch",
+        "risk": "Close below 1,473.47 stop breaks 20-day support. High-volume reversal on decelerating growth signals institutional distribution."
+      },
+      "AETHER": {
+        "stage": "Stage 2 advancing",
+        "technical": "Consolidating within 1.5% of its 2,114.41 pivot, respecting the rising EMA21, SMA50, and SMA200. RSI at 63 and positive MACD show constructive coiling without immediate momentum exhaustion, setting up a potential multi-week base breakout.",
+        "epsGrowth": [
+          "Q2 FY27 +19%",
+          "Q1 FY27 +33%"
+        ],
+        "revenueGrowth": "+24%",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Specialty chemicals producer reported solid 24% YoY revenue expansion to ₹347 Cr, but EPS growth decelerated to 19% YoY. Operating margins remain robust at 32%, but ROCE of 11.4% and net debt of ₹6.69B fall short of elite CANSLIM standards.",
+        "verdict": "Watch",
+        "risk": "Decisive drop below 1,978.23 stop breaches the 50-day moving average, signaling base breakdown."
+      },
+      "AGARWALEYE": {
+        "stage": "Stage 2 advancing",
+        "technical": "Double bottom pattern breaking out through the 618.92 neckline on 1.56x volume expansion. Price is well aligned above rising EMA21, SMA50, and SMA200, while RSI at 67 confirms leadership relative strength without severe extension.",
+        "epsGrowth": [
+          "Q2 FY27 +54%",
+          "Q1 FY27 +45%",
+          "Q4 FY26 +28%"
+        ],
+        "revenueGrowth": "+31%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Yes",
+        "fundamental": "Eye care chain exhibits textbook CANSLIM acceleration: Q2 FY27 net profit climbed 54% YoY to ₹57 Cr alongside 31% revenue growth to ₹655 Cr. Operating margins remain steady near 27%, and minimal balance sheet debt supports expansion.",
+        "verdict": "Leading",
+        "risk": "Violation of 587.67 stop invalidates double bottom pivot, signaling false breakout amid weak market breadth."
+      },
+      "ANTHEM": {
+        "stage": "Stage 2 advancing",
+        "technical": "Constructing a double bottom base near the 1,110.11 neckline on 1.81x volume, holding support above its rising EMA21, SMA50, and SMA200. RSI at 60 confirms steady accumulation off base lows.",
+        "epsGrowth": [
+          "Q2 FY27 +22%",
+          "Q1 FY27 -29%",
+          "Q4 FY26 +31%"
+        ],
+        "revenueGrowth": "+8.0%",
+        "earningsTrend": "Steady",
+        "growthQualified": "No",
+        "fundamental": "CRDMO provider saw Q2 FY27 net profit rebound 22% YoY to ₹211.5 Cr, but revenue grew only 8% YoY to ₹594 Cr after a negative Q1. While ROCE is stellar at 30.4%, single-digit sales growth misses CANSLIM thresholds.",
+        "verdict": "Watch",
+        "risk": "Close below 1,054.48 stop breaches base support. Weak sales growth limits institutional accumulation potential."
+      },
+      "ASTRAMICRO": {
+        "stage": "Stage 2 advancing",
+        "technical": "Double bottom breakout testing the 1,953.45 pivot on 1.19x volume. Trend template is fully intact with price holding above rising EMA21, SMA50, and SMA200. RSI at 59 and positive MACD confirm underlying accumulation.",
+        "epsGrowth": [
+          "Q2 FY27 +127%",
+          "Q1 FY27 -38%",
+          "Q4 FY26 +93%"
+        ],
+        "revenueGrowth": "+20%",
+        "earningsTrend": "Accelerating",
+        "growthQualified": "Partial",
+        "fundamental": "Defense electronics player posted explosive Q2 FY27 profit growth (+127% YoY) on 20% revenue expansion to ₹263 Cr, supported by a robust order book. ROCE stands at 19.5%, though high debtor days (216 days) remain a working capital overhang.",
+        "verdict": "Constructive",
+        "risk": "Breach of 1,798.04 stop cracks base support. High receivables and defense lumpy cash flows represent key risks."
+      }
+    }
+  },
   "history": [
-    {
-      "sessionDate": "2026-12-25",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-12-26",
       "gate": "WEAK",
@@ -279,6 +367,11 @@
     },
     {
       "sessionDate": "2026-12-31",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
+    },
+    {
+      "sessionDate": "2027-01-01",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital."
     }
