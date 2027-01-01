@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T10:16:22.313Z",
+  "generatedAt": "2027-01-01T11:06:25.149Z",
   "sessionDate": "2027-01-01",
   "status": "ready",
   "scanGeneratedAt": "2026-12-31T19:02:53.264Z",
@@ -234,8 +234,8 @@
     }
   ],
   "previousSession": "2026-12-31",
-  "intelligenceGeneratedAt": "2026-12-31T18:46:03.633Z",
-  "commentary": "With breadth at 44% and our market gate reading WEAK, Weinstein stage discipline commands defense over aggression. Jesse Livermore reminded us that trading without broad market tailwinds invites severe chop, as three out of four stocks follow the market tide. While Nifty's rebound from 25,000 is constructive, overhead supply demands strict progressive exposure. Cash preservation takes priority until leaders cleanly break out on decisive volume. We avoid non-equity proxies like debt ETFs entirely, demand accelerating CANSLIM earnings profiles, and strictly cap candidates with decelerating bottom lines or subpar sales growth at Watch. Risk must be capped at 7-8% maximum, taking only pristine Stage 2 setups.",
+  "intelligenceGeneratedAt": "2027-01-01T11:05:14.671Z",
+  "commentary": "With market breadth flagged at a subpar 44 and the overall gate assessed as WEAK, discipline dictates capital preservation over aggressive deployment. Benchmarks are consolidating around 25,300 with subdued rollover statistics, signaling a market environment prone to false breakouts and whipsaws. In the tradition of Stan Weinstein and William O'Neil, leadership requires indisputable Stage 2 momentum combined with verifiable 25%+ quarterly earnings acceleration. When underlying breadth softens, progressive exposure is the only defense: keep position sizes modest, bypass non-equity vehicles and sluggish earners, and strictly cut losses at prior swing lows or the designated stops.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -244,91 +244,93 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA / O'Neil CANSLIM / Weinstein Stage Analysis",
+    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box, Livermore Discipline",
     "bySymbol": {
       "AAREYDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Clearing major moving averages with a double bottom near 123.91. Volume contracted favorably on pullbacks, but the base lacks decisive institutional accumulation signatures typical of premier market leaders.",
+        "technical": "Trading above rising 21-EMA, 50-SMA, and 200-SMA, forming a double-bottom base. Recent pullback absorbed on lighter volume with 21-EMA reclaim, but overhead supply remains a hurdle.",
         "epsGrowth": [
           "Q2 FY27 +34.0%",
-          "Q1 FY27 not verified"
+          "Q1 FY27 -10.0%",
+          "Q4 FY26 +12.0%"
         ],
         "revenueGrowth": "+5.3%",
-        "earningsTrend": "Steady",
-        "growthQualified": "Partial",
-        "fundamental": "Bulk chemical trading dominates operations, resulting in thin 1.5% operating margins and a weak 3.1% ROE. Elevated P/E near 80x lacks institutional CANSLIM backing, requiring cautious observation.",
+        "earningsTrend": "Decelerating",
+        "growthQualified": "No",
+        "fundamental": "Operating margins remain thin at 2.4% with weak 3-year ROE of 3.1% and erratic quarterly results. Lacks the institutional CANSLIM quality required for leadership.",
         "verdict": "Watch",
-        "risk": "Failure below 111.06 breaches swing support; execute stop-loss discipline immediately to protect trading capital."
+        "risk": "Failure to hold 111.06 swing low breaks double bottom; exit immediately to preserve capital."
       },
       "ABBOTINDIA": {
         "stage": "Stage 2 advancing",
-        "technical": "Stage 2 advance displaying exceptional volume surge (5.35x average) into the 28,648.62 double-bottom trigger. Consistently finds support along rising 21-EMA and 50-SMA with three higher lows.",
+        "technical": "Classic Stage 2 posture above rising 21-EMA, 50-SMA, and 200-SMA. Clean double bottom with strong 5.35x volume expansion and a 3-up sequence off key moving average support.",
         "epsGrowth": [
           "Q2 FY27 +9.2%",
-          "Q1 FY27 +17.1%",
-          "Q4 FY26 +7.6%"
+          "Q1 FY27 +8.1%",
+          "Q4 FY26 +9.7%"
         ],
-        "revenueGrowth": "+11.0%",
-        "earningsTrend": "Decelerating",
+        "revenueGrowth": "+10.5%",
+        "earningsTrend": "Steady",
         "growthQualified": "No",
-        "fundamental": "Top-tier balance sheet with zero debt, high 34.4% ROE, and 27% operating margins. However, EPS growth slowed to 9.2% and revenue rose 11%, failing CANSLIM's 25% hurdle.",
+        "fundamental": "Pristine MNC balance sheet with zero debt, 35%+ ROE, and 23% net margins. However, steady 9-10% EPS and sales growth miss CANSLIM 25% velocity standards.",
         "verdict": "Watch",
-        "risk": "Break below 27,547.19 violates moving average support and invalidates the double-bottom pattern."
+        "risk": "Close below 27547.19 violates 50-DMA support and invalidates the double-bottom pivot."
       },
       "ABCAPITAL": {
         "stage": "Stage 2 advancing",
-        "technical": "Constructive Stage 2 structure printing a 22% cup with a tight 7.7% handle above key averages. Range contraction and volume dry-up set up a viable pivot at 427.88.",
+        "technical": "Superb Stage 2 cup-and-handle structure above all key moving averages. 22% cup with a tight 7.7% handle in upper half, accompanied by constructive volume dry-up near pivot.",
         "epsGrowth": [
           "Q2 FY27 +44.0%",
-          "Q1 FY27 +17.2%"
+          "Q1 FY27 +40.0%",
+          "Q4 FY26 +13.6%"
         ],
-        "revenueGrowth": "+37.0%",
+        "revenueGrowth": "+32.2%",
         "earningsTrend": "Accelerating",
-        "growthQualified": "Partial",
-        "fundamental": "Strong financial services conglomerate reporting robust 37% revenue expansion and accelerating 44% EPS growth. Return on equity sits near 10%, though promoter pledging (~61%) requires risk monitoring.",
-        "verdict": "Constructive",
-        "risk": "Breakdown below 409.03 violates handle integrity; cut losses immediately per strict SEPA risk management."
+        "growthQualified": "Yes",
+        "fundamental": "Superb CANSLIM acceleration across lending, insurance, and AMC segments. Q2 net profit jumped 50.6% on 32% top-line growth, backed by high institutional sponsorship and equity expansion.",
+        "verdict": "Leading",
+        "risk": "Break below 409.03 violates handle support; trigger strict Minervini stop discipline immediately."
       },
       "ABGSEC": {
-        "stage": "Stage 1 base",
-        "technical": "Tight 30-session box consolidation near 115.72 with negligible volatility. Lacks relative strength expansion and momentum characteristics essential for equity swing or breakout frameworks.",
+        "stage": "Unclear",
+        "technical": "Consolidating in a tight 30-session box above moving averages. However, as a sovereign gilt ETF, it lacks standard equity supply-demand characteristics and relative-strength leadership.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "Sovereign Gilt debt ETF tracking CRISIL broad-based gilt index. Corporate earnings, margins, sales growth, and ROE metrics are fundamentally non-applicable.",
+        "fundamental": "not verified",
         "verdict": "Avoid",
-        "risk": "Decline below 113.77 indicates NAV deterioration; debt vehicles offer poor asymmetric swing trading potential."
+        "risk": "Breach of 113.77 breaks range; fixed income vehicle unsuitable for growth breakout strategies."
       },
       "ABSLLIQUID": {
         "stage": "Unclear",
-        "technical": "Completely flat price structure pegged to liquid NAV around 1,006. Offers zero equity volatility, pattern dynamics, or volume expansion required for momentum systems.",
+        "technical": "Displays flatline volatility above moving averages. Overnight liquid debt instrument lacks equity accumulation signatures, Stage 2 momentum, or actionable breakout mechanics.",
         "epsGrowth": [
           "not verified"
         ],
         "revenueGrowth": "not verified",
         "earningsTrend": "Not verified",
         "growthQualified": "Not verified",
-        "fundamental": "Overnight liquid debt ETF utilized exclusively for capital parking. Financial statement ratios, operating earnings growth, and equity valuation criteria are entirely non-applicable.",
+        "fundamental": "not verified",
         "verdict": "Avoid",
-        "risk": "A move below 1,005.97 implies NAV slippage; exit promptly as upside potential is negligible."
+        "risk": "Slippage below 1005.97 negates yield buffer; improper instrument for equity trend trading."
       },
       "ACE": {
         "stage": "Stage 2 advancing",
-        "technical": "Pristine Stage 2 leader clearing 21-EMA, 50-SMA, and 200-SMA. Constructive double bottom pattern with RSI 55 and strong bullish candle structure approaching entry pivot at 1,408.41.",
+        "technical": "Textbook Stage 2 uptrend above rising 21-EMA, 50-SMA, and 200-SMA. Double-bottom pattern shows constructive reversal with RSI at 55 and strong bullish candle reclaim on support.",
         "epsGrowth": [
-          "Q2 FY27 +82.3%",
+          "Q2 FY27 +56.9%",
           "Q1 FY27 +22.3%",
-          "Q4 FY26 +15.0%"
+          "Q4 FY26 +7.1%"
         ],
         "revenueGrowth": "+19.1%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "World leader in pick-and-carry cranes (63% market share) with superior 31.6% ROCE and negligible debt. Operating margins expanded near 15% alongside accelerating 82.3% EPS growth.",
+        "fundamental": "Dominant 63% crane market share, near debt-free balance sheet, and 26%+ ROE. Robust capex drives explosive 57% net profit expansion on 19% sales growth.",
         "verdict": "Constructive",
-        "risk": "Thesis invalidates on a break below 1,312.75 pivot support; enforce strict Minervini stop discipline."
+        "risk": "Breach of 1312.75 invalidates the double-bottom support base; cut losses ruthlessly."
       }
     }
   },
