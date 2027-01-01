@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:06:25.149Z",
-  "sessionDate": "2027-01-01",
+  "generatedAt": "2027-01-01T18:53:53.831Z",
+  "sessionDate": "2027-01-02",
   "status": "ready",
   "scanGeneratedAt": "2026-12-31T19:02:53.264Z",
   "gate": "WEAK",
@@ -193,49 +193,49 @@
   ],
   "observations": [
     {
+      "symbol": "AAREYDRUGS",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ABBOTINDIA",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ABCAPITAL",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
       "symbol": "ABGSEC",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ABSLLIQUID",
+      "previousState": "Watch",
+      "observation": "No newer scan observation; outcome unknown."
+    },
+    {
+      "symbol": "ACE",
       "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
       "symbol": "AEGISLOG",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1660.6; scanner state Triggered. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "AETHER",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 2109.7; scanner state Caution. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "AGARWALEYE",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 583.15; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "ANTHEM",
-      "previousState": "Watch",
       "observation": "No newer scan observation; outcome unknown."
     },
     {
-      "symbol": "ASTRAMICRO",
+      "symbol": "AIROLAM",
       "previousState": "Watch",
-      "observation": "Latest scanned close 1870.7; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 1922.6; scanner state Armed. This is not an executed trade or an intraday stop/target check."
-    },
-    {
-      "symbol": "BAJAJHCARE",
-      "previousState": "Watch",
-      "observation": "Latest scanned close 489.25; scanner state Armed. This is not an executed trade or an intraday stop/target check."
+      "observation": "No newer scan observation; outcome unknown."
     }
   ],
-  "previousSession": "2026-12-31",
-  "intelligenceGeneratedAt": "2027-01-01T11:05:14.671Z",
-  "commentary": "With market breadth flagged at a subpar 44 and the overall gate assessed as WEAK, discipline dictates capital preservation over aggressive deployment. Benchmarks are consolidating around 25,300 with subdued rollover statistics, signaling a market environment prone to false breakouts and whipsaws. In the tradition of Stan Weinstein and William O'Neil, leadership requires indisputable Stage 2 momentum combined with verifiable 25%+ quarterly earnings acceleration. When underlying breadth softens, progressive exposure is the only defense: keep position sizes modest, bypass non-equity vehicles and sluggish earners, and strictly cut losses at prior swing lows or the designated stops.",
+  "previousSession": "2027-01-01",
+  "intelligenceGeneratedAt": "2027-01-01T18:52:08.859Z",
+  "commentary": "With the deterministic gate rated WEAK and market breadth subdued at 44, William O'Neil's market direction discipline demands defensive capital preservation. Although the Nifty 50 holds the 25,250 support zone on GST resilience and robust auto dispatches, crude surging toward $90 creates distribution risk. Stan Weinstein's stage analysis warns against committing capital when broad participation lags. In an unconfirmed market, Minervini and Livermore prescribe strict progressive exposure: sit tight, keep stops inviolable, and demand confirmed CANSLIM earnings acceleration out of pristine volatility contraction pivots before scaling risk.",
   "commentaryStatus": "available",
   "limitations": [
     "Daily scan observations are not fills or performance results.",
@@ -244,56 +244,56 @@
   ],
   "model": "gemini-3.8-flash",
   "analysis": {
-    "analyst": "Minervini SEPA, O'Neil CANSLIM, Weinstein Stage Analysis, Darvas Box, Livermore Discipline",
+    "analyst": "SEPA, CANSLIM, Stage Analysis, Darvas Box & Livermore Market Discipline",
     "bySymbol": {
       "AAREYDRUGS": {
         "stage": "Stage 2 advancing",
-        "technical": "Trading above rising 21-EMA, 50-SMA, and 200-SMA, forming a double-bottom base. Recent pullback absorbed on lighter volume with 21-EMA reclaim, but overhead supply remains a hurdle.",
+        "technical": "Price holds above the 21-EMA, 50-SMA, and 200-SMA, attempting a double-bottom neckline breakout at 123.91. Pullback volume receded constructively during consolidation, but overhead supply persists and relative strength remains mediocre compared to leading pharmaceutical peers.",
         "epsGrowth": [
-          "Q2 FY27 +34.0%",
-          "Q1 FY27 -10.0%",
-          "Q4 FY26 +12.0%"
+          "Q2 FY27 +34.3%",
+          "Q1 FY27 -16.3%",
+          "Q4 FY26 +231.9%"
         ],
         "revenueGrowth": "+5.3%",
         "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Operating margins remain thin at 2.4% with weak 3-year ROE of 3.1% and erratic quarterly results. Lacks the institutional CANSLIM quality required for leadership.",
+        "fundamental": "Operating margins remain paper-thin at 2.4%, while 3-year ROE sits at an anemic 3.2%. Q2 sales grew merely 5.3% YoY. Promoters own 41.5% unpledged, but borrowings expanded to ₹56 crore with weak coverage, failing CANSLIM standards.",
         "verdict": "Watch",
-        "risk": "Failure to hold 111.06 swing low breaks double bottom; exit immediately to preserve capital."
+        "risk": "Failure to hold the 111.06 stop or a break below the rising 50-SMA terminates the setup; cut immediately on volume spikes."
       },
       "ABBOTINDIA": {
         "stage": "Stage 2 advancing",
-        "technical": "Classic Stage 2 posture above rising 21-EMA, 50-SMA, and 200-SMA. Clean double bottom with strong 5.35x volume expansion and a 3-up sequence off key moving average support.",
+        "technical": "The stock trades in Stage 2 above rising 21-EMA, 50-SMA, and 200-SMA lines. A high-volume push of 5.35x average triggered a 3-up swing toward the 28,648.62 double-bottom pivot, though broader base overhead resistance remains to be cleared.",
         "epsGrowth": [
           "Q2 FY27 +9.2%",
-          "Q1 FY27 +8.1%",
-          "Q4 FY26 +9.7%"
+          "Q1 FY27 +16.8%",
+          "Q4 FY26 +12.0%"
         ],
-        "revenueGrowth": "+10.5%",
-        "earningsTrend": "Steady",
+        "revenueGrowth": "+11.0%",
+        "earningsTrend": "Decelerating",
         "growthQualified": "No",
-        "fundamental": "Pristine MNC balance sheet with zero debt, 35%+ ROE, and 23% net margins. However, steady 9-10% EPS and sales growth miss CANSLIM 25% velocity standards.",
+        "fundamental": "Boasts pristine institutional quality with zero debt, 34.4% ROE, and 75% promoter holding. However, EPS growth slowed to 9.2% YoY on 11% sales growth, falling well below CANSLIM's 25% accelerating earnings hurdle.",
         "verdict": "Watch",
-        "risk": "Close below 27547.19 violates 50-DMA support and invalidates the double-bottom pivot."
+        "risk": "A close below the 27,547.19 stop breaches key moving average support and invalidates the double-bottom reversal structure."
       },
       "ABCAPITAL": {
         "stage": "Stage 2 advancing",
-        "technical": "Superb Stage 2 cup-and-handle structure above all key moving averages. 22% cup with a tight 7.7% handle in upper half, accompanied by constructive volume dry-up near pivot.",
+        "technical": "Strong Stage 2 structure comfortably positioned above rising 21-EMA, 50-SMA, and 200-SMA averages. Formed a classic 22.1% cup with a tight 7.7% handle showing volume dry-up, testing pivot resistance at 427.88 with superior relative strength.",
         "epsGrowth": [
-          "Q2 FY27 +44.0%",
-          "Q1 FY27 +40.0%",
-          "Q4 FY26 +13.6%"
+          "Q2 FY27 +40.9%",
+          "Q1 FY27 +28.5%",
+          "Q4 FY26 +25.2%"
         ],
-        "revenueGrowth": "+32.2%",
+        "revenueGrowth": "+31.5%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Yes",
-        "fundamental": "Superb CANSLIM acceleration across lending, insurance, and AMC segments. Q2 net profit jumped 50.6% on 32% top-line growth, backed by high institutional sponsorship and equity expansion.",
+        "fundamental": "Excellent CANSLIM credentials with revenue surging 31.5% and net profit accelerating 40.9% YoY. Rapid lending and insurance segment expansion underpins steady margins. Promoters hold 68.8% with zero pledge and strong institutional backing.",
         "verdict": "Leading",
-        "risk": "Break below 409.03 violates handle support; trigger strict Minervini stop discipline immediately."
+        "risk": "A break below the 409.03 handle stop breaches 21-EMA support, requiring immediate loss cutting without hesitation."
       },
       "ABGSEC": {
         "stage": "Unclear",
-        "technical": "Consolidating in a tight 30-session box above moving averages. However, as a sovereign gilt ETF, it lacks standard equity supply-demand characteristics and relative-strength leadership.",
+        "technical": "Price is holding a 30-session tight consolidation near 115.72 above smooth averages. However, this is a sovereign gilt debt ETF without equity accumulation traits, Darvas volume dynamics, or VCP stage characteristics.",
         "epsGrowth": [
           "not verified"
         ],
@@ -302,11 +302,11 @@
         "growthQualified": "Not verified",
         "fundamental": "not verified",
         "verdict": "Avoid",
-        "risk": "Breach of 113.77 breaks range; fixed income vehicle unsuitable for growth breakout strategies."
+        "risk": "Driven by benchmark yield shifts rather than earnings; exit below the 113.77 stop to eliminate non-equity capital drag."
       },
       "ABSLLIQUID": {
         "stage": "Unclear",
-        "technical": "Displays flatline volatility above moving averages. Overnight liquid debt instrument lacks equity accumulation signatures, Stage 2 momentum, or actionable breakout mechanics.",
+        "technical": "Trades in a near-zero volatility flat band around 1,006. Standard stage analysis, moving average templates, and equity volume breakouts do not apply to overnight cash-equivalent ETF instruments.",
         "epsGrowth": [
           "not verified"
         ],
@@ -315,31 +315,26 @@
         "growthQualified": "Not verified",
         "fundamental": "not verified",
         "verdict": "Avoid",
-        "risk": "Slippage below 1005.97 negates yield buffer; improper instrument for equity trend trading."
+        "risk": "Carries no equity upside; dipping below 1,005.97 represents cash-yield opportunity cost rather than equity base failure."
       },
       "ACE": {
         "stage": "Stage 2 advancing",
-        "technical": "Textbook Stage 2 uptrend above rising 21-EMA, 50-SMA, and 200-SMA. Double-bottom pattern shows constructive reversal with RSI at 55 and strong bullish candle reclaim on support.",
+        "technical": "Classic Stage 2 uptrend above rising 21-EMA, 50-SMA, and 200-SMA. A double-bottom base with a bullish engulfing reclaim candle positions the stock near the 1,408.41 pivot. RSI at 55 reflects non-extended, constructive momentum.",
         "epsGrowth": [
-          "Q2 FY27 +56.9%",
+          "Q2 FY27 +82.4%",
           "Q1 FY27 +22.3%",
-          "Q4 FY26 +7.1%"
+          "Q4 FY26 +18.5%"
         ],
         "revenueGrowth": "+19.1%",
         "earningsTrend": "Accelerating",
         "growthQualified": "Partial",
-        "fundamental": "Dominant 63% crane market share, near debt-free balance sheet, and 26%+ ROE. Robust capex drives explosive 57% net profit expansion on 19% sales growth.",
+        "fundamental": "Commanding 63% domestic mobile crane market share. Q2 net profit jumped 82.4% YoY on 19.1% revenue growth, backed by an exceptional 31.6% ROCE, zero debt, and 65.4% unpledged promoter ownership.",
         "verdict": "Constructive",
-        "risk": "Breach of 1312.75 invalidates the double-bottom support base; cut losses ruthlessly."
+        "risk": "Violating the 1,312.75 stop invalidates the double-bottom neckline and violates the 50-SMA, dictating an immediate defensive exit."
       }
     }
   },
   "history": [
-    {
-      "sessionDate": "2026-12-26",
-      "gate": "WEAK",
-      "verdict": "No new buys. Observe and protect capital."
-    },
     {
       "sessionDate": "2026-12-27",
       "gate": "WEAK",
@@ -367,6 +362,11 @@
     },
     {
       "sessionDate": "2027-01-01",
+      "gate": "WEAK",
+      "verdict": "No new buys. Observe and protect capital."
+    },
+    {
+      "sessionDate": "2027-01-02",
       "gate": "WEAK",
       "verdict": "No new buys. Observe and protect capital."
     }
